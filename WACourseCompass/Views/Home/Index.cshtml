@@ -1,28 +1,10 @@
+@inject CourseStore Store
+
 @{
+    ///The old courses are in appdata
     ViewData["Title"] = "Find your course";
-    var courses = new[] {
-        new { Title = "Computer Science", School = "University of the Philippines", Strand = "STEM", Category = "Technology", Description = "Build software, explore artificial intelligence, and learn how computers solve real-world problems.", Careers = "software developer programmer artificial intelligence data scientist technology", Duration = "4 years", Icon = "⌘", Color = "violet" },
-        new { Title = "Information Technology", School = "Polytechnic University of the Philippines", Strand = "STEM", Category = "Technology", Description = "Create practical technology solutions, from networks and cybersecurity to modern web applications.", Careers = "IT support cybersecurity web developer network administrator programmer", Duration = "4 years", Icon = "⌘", Color = "blue" },
-        new { Title = "Nursing", School = "University of Santo Tomas", Strand = "STEM", Category = "Health & Medicine", Description = "Prepare for a hands-on career caring for patients and supporting healthier communities.", Careers = "nurse healthcare doctor medicine patient", Duration = "4 years", Icon = "+", Color = "mint" },
-        new { Title = "Psychology", School = "Ateneo de Manila University", Strand = "HUMSS", Category = "Social Sciences", Description = "Understand human behavior and develop the skills to support people and organizations.", Careers = "psychologist counselor guidance mental health human behavior", Duration = "4 years", Icon = "◉", Color = "peach" },
-        new { Title = "Accountancy", School = "De La Salle University", Strand = "ABM", Category = "Business", Description = "Learn financial reporting, auditing, and analysis for a career in business and finance.", Careers = "accountant finance auditor business analyst CPA", Duration = "4 years", Icon = "₱", Color = "yellow" },
-        new { Title = "Architecture", School = "University of the Philippines", Strand = "STEM", Category = "Arts & Design", Description = "Combine creative design and technical thinking to shape buildings and the spaces around us.", Careers = "architect designer urban planning construction art", Duration = "5 years", Icon = "⌂", Color = "peach" },
-        new { Title = "Hospitality Management", School = "University of the Philippines", Strand = "TVL", Category = "Hospitality & Tourism", Description = "Build the practical and leadership skills to manage hotels, events, and guest experiences.", Careers = "chef hotel event manager tourism restaurant", Duration = "4 years", Icon = "✳", Color = "mint" },
-        new { Title = "Mechanical Engineering", School = "Mapúa University", Strand = "STEM", Category = "Engineering", Description = "Design, build, and improve the machines and systems that move the world forward.", Careers = "engineer robotics automotive manufacturing mathematics", Duration = "5 years", Icon = "⚙", Color = "blue" },
-        new { Title = "Communication", School = "University of the Philippines", Strand = "HUMSS", Category = "Arts & Design", Description = "Explore journalism, media production, public relations, and the power of clear storytelling.", Careers = "journalist writer media content creator public relations", Duration = "4 years", Icon = "✳", Color = "violet" },
-        new { Title = "Education", School = "Philippine Normal University", Strand = "HUMSS", Category = "Education", Description = "Develop your teaching practice and help learners grow in a subject you care about.", Careers = "teacher educator school counselor tutor", Duration = "4 years", Icon = "✎", Color = "yellow" },
-        new { Title = "Civil Engineering", School = "University of Santo Tomas", Strand = "STEM", Category = "Engineering", Description = "Plan and develop infrastructure like bridges, buildings, and reliable water systems.", Careers = "civil engineer construction structural design mathematics", Duration = "5 years", Icon = "⚙", Color = "peach" },
-        new { Title = "Agriculture", School = "Central Luzon State University", Strand = "AGRI-FISHERY", Category = "Agriculture & Environment", Description = "Explore sustainable food systems, crop science, and solutions for rural communities.", Careers = "agriculture farmer environmental scientist biology plants", Duration = "4 years", Icon = "✿", Color = "mint" },
-        new { Title = "Political Science", School = "University of the Philippines", Strand = "GAS", Category = "Social Sciences", Description = "Explore government, public policy, and international relations while building skills in research and civic leadership.", Careers = "public service policy analyst diplomat lawyer government", Duration = "4 years", Icon = "§", Color = "violet" },
-        new { Title = "Environmental Science", School = "Ateneo de Manila University", Strand = "GAS", Category = "Agriculture & Environment", Description = "Study ecosystems, climate, and sustainability to help communities respond to environmental challenges.", Careers = "environmental scientist conservation climate researcher sustainability", Duration = "4 years", Icon = "✿", Color = "mint" },
-        new { Title = "Tourism Management", School = "University of the Philippines", Strand = "GAS", Category = "Hospitality & Tourism", Description = "Learn about tourism planning, destinations, and visitor experiences in a growing global industry.", Careers = "tourism officer travel consultant tour operator events", Duration = "4 years", Icon = "✳", Color = "peach" },
-        new { Title = "Development Studies", School = "University of the Philippines", Strand = "GAS", Category = "Social Sciences", Description = "Understand social and economic change and learn to design programs that support communities.", Careers = "community development policy researcher NGO project officer", Duration = "4 years", Icon = "◉", Color = "yellow" },
-        new { Title = "Public Administration", School = "Pamantasan ng Lungsod ng Maynila", Strand = "GAS", Category = "Social Sciences", Description = "Prepare for public service by learning about government, public management, and community programs.", Careers = "public administrator government officer policy analyst community development", Duration = "4 years", Icon = "§", Color = "blue" },
-        new { Title = "Tourism Management", School = "Polytechnic University of the Philippines", Strand = "GAS", Category = "Hospitality & Tourism", Description = "Study tourism planning and operations at PUP's Sta. Mesa campus in Manila.", Careers = "tourism officer travel consultant tour operator events", Duration = "4 years", Icon = "✳", Color = "peach" },
-        new { Title = "Social Science Education", School = "Philippine Normal University", Strand = "GAS", Category = "Education", Description = "Build subject knowledge and teaching skills to educate learners in the social sciences.", Careers = "social studies teacher educator curriculum developer", Duration = "4 years", Icon = "✎", Color = "yellow" },
-        new { Title = "Psychology", School = "Eulogio Amang Rodriguez Institute of Science and Technology", Strand = "GAS", Category = "Social Sciences", Description = "Explore human behavior and psychological principles at a public university in Manila.", Careers = "psychologist counselor human resources researcher", Duration = "4 years", Icon = "◉", Color = "violet" },
-        new { Title = "Entrepreneurship", School = "Technological University of the Philippines", Strand = "GAS", Category = "Business", Description = "Learn how to develop a business idea and manage a venture; TUP lists GAS among its preferred strands for this program.", Careers = "entrepreneur business owner product manager startup founder", Duration = "4 years", Icon = "₱", Color = "yellow" },
-    };
+    var isEditor = Context.User.IsInRole("Editor");
+    var courses = Store.All();
 }
 
 <div class="app-shell">
@@ -39,24 +21,134 @@
     </aside>
 
     <main class="main-area">
-        <header class="topbar"><div class="breadcrumb">Explore <span>/</span> <strong>Find a course</strong></div><div class="top-actions"><span class="today-label">Your future starts here</span><button class="help-button" type="button" aria-label="Help">?</button></div></header>
+        <header class="topbar"><div class="breadcrumb">Explore <span>/</span> <strong>Find a course</strong></div><div class="top-actions">
+            @if (isEditor)
+            {
+                <span class="editor-badge"><i></i> Editor mode <button type="button" id="exit-editor">Exit</button></span>
+            }
+            <span class="today-label">Your future starts here</span><button class="help-button" type="button" aria-label="Help">?</button></div></header>
         <section class="welcome"><div class="welcome-copy"><div class="eyebrow"><span></span> YOUR JOURNEY, YOUR WAY</div><h1>Find a course that<br>feels like <span>you.</span></h1><p>Explore what you love. Discover where it could take you.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-star">✳</span><span class="art-spark">✦</span></div></section>
 
         <section class="search-panel" aria-label="Search courses"><div class="search-row"><label class="search-box"><span class="search-icon">⌕</span><input id="course-search" type="search" placeholder="Try “helping people”, “design”, or “doctor”…" autocomplete="off"><kbd>⌕</kbd></label><button class="search-button" id="search-button" type="button">Find my path <span>→</span></button></div><div class="popular-searches"><span>POPULAR:</span><button type="button" data-query="technology">Technology</button><i>·</i><button type="button" data-query="health">Healthcare</button><i>·</i><button type="button" data-query="creative">Creative work</button><i>·</i><button type="button" data-query="business">Business</button></div></section>
 
-        <section class="results-area" id="courses"><div class="section-heading"><div><div class="eyebrow results-eyebrow">A WORLD OF POSSIBILITY</div><h2>Courses to explore <span id="result-count"></span></h2></div><div class="heading-actions"><button class="add-course-button" type="button" id="open-add-course"><span>＋</span> Add a course</button><label class="sort-select">Sort by <select id="course-sort" aria-label="Sort courses"><option value="recommended">Recommended</option><option value="az">Course name</option></select></label></div></div>
+        <section class="results-area" id="courses"><div class="section-heading"><div><div class="eyebrow results-eyebrow">A WORLD OF POSSIBILITY</div><h2>Courses to explore <span id="result-count"></span></h2></div><div class="heading-actions">
+            @if (isEditor)
+            {
+                <button class="add-course-button" type="button" id="open-add-course"><span>＋</span> Add a course</button>
+            }
+            <label class="sort-select">Sort by <select id="course-sort" aria-label="Sort courses"><option value="recommended">Recommended</option><option value="az">Course name</option></select></label></div></div>
             <div class="discovery-layout"><aside class="filters"><div class="filter-heading">Refine your search <button type="button" id="clear-filters">Clear all</button></div><label class="filter-caption" for="strand-filter">YOUR SHS STRAND</label><select id="strand-filter" class="filter-select"><option value="">All strands</option><option>STEM</option><option>ABM</option><option>HUMSS</option><option>TVL</option><option>GAS</option><option>Arts & Design</option><option>AGRI-FISHERY</option></select><div class="filter-divider"></div><div class="filter-caption">AREAS OF INTEREST</div><div class="interest-list"><label><input type="checkbox" value="Technology"> <span>Technology</span></label><label><input type="checkbox" value="Health & Medicine"> <span>Health &amp; medicine</span></label><label><input type="checkbox" value="Engineering"> <span>Engineering</span></label><label><input type="checkbox" value="Business"> <span>Business</span></label><label><input type="checkbox" value="Arts & Design"> <span>Arts &amp; design</span></label><label><input type="checkbox" value="Social Sciences"> <span>Social sciences</span></label><label><input type="checkbox" value="Education"> <span>Education</span></label><label><input type="checkbox" value="Agriculture & Environment"> <span>Agriculture &amp; environment</span></label><label><input type="checkbox" value="Hospitality & Tourism"> <span>Hospitality &amp; tourism</span></label></div><div class="filter-hint"><span>✦</span> The right course is the one that sparks your curiosity.</div></aside>
             <div class="course-results"><div class="course-grid" id="course-grid">
                 @foreach (var course in courses)
                 {
+                    var careerWords = course.Careers.Split(new[] { ' ', ',' }, StringSplitOptions.RemoveEmptyEntries).Take(2);
                     <article class="course-card" data-title="@course.Title" data-school="@course.School" data-strand="@course.Strand" data-category="@course.Category" data-careers="@course.Careers" data-description="@course.Description">
                         <div class="card-cover cover-@course.Color"><span class="cover-symbol">@course.Icon</span><button class="bookmark-button" type="button" aria-label="Save @course.Title" aria-pressed="false">♡</button><span class="strand-chip">@course.Strand</span><span class="course-index">COURSE <span></span></span></div>
-                        <div class="card-body"><div class="course-school"><span>⌂</span> @course.School</div><h3>@course.Title</h3><p class="course-description">@course.Description</p><div class="course-careers"><span>CAN LEAD TO</span><p>@course.Careers.Split(' ')[0] · @course.Careers.Split(' ')[1] · more</p></div><div class="card-footer"><span class="duration"><span>◷</span> @course.Duration</span><button class="remove-button" type="button" aria-label="Remove @course.Title course from this list" title="Remove from course list">×</button></div></div>
+                        <div class="card-body"><div class="course-school"><span>⌂</span> @course.School</div><h3>@course.Title</h3><p class="course-description">@course.Description</p><div class="course-careers"><span>CAN LEAD TO</span><p>@(string.Join(" · ", careerWords)) · more</p></div><div class="card-footer"><span class="duration"><span>◷</span> @course.Duration</span><button class="remove-button" type="button" aria-label="Remove @course.Title course from this list" title="Remove from course list">×</button></div></div>
                     </article>
                 }
             </div><div class="empty-state" id="empty-state" hidden><span>⌕</span><h3>No courses found</h3><p>Try another keyword or clear your filters to see more courses.</p><button type="button" id="empty-clear">Clear search &amp; filters</button></div><div class="results-footnote" id="saved-courses"><span>✦</span> Your saved courses stay on this device, ready whenever you are.</div></div></div>
         </section>
-        <dialog class="course-dialog" id="add-course-dialog" aria-labelledby="add-course-title"><form id="add-course-form"><div class="dialog-heading"><div><div class="eyebrow results-eyebrow">GROW THE CATALOG</div><h2 id="add-course-title">Add a course</h2></div><button type="button" class="dialog-close" id="close-add-course" aria-label="Close">×</button></div><p class="dialog-intro">Add a course for students to discover. It will be saved in this browser.</p><label class="form-field">Course name <input name="title" required maxlength="80" placeholder="e.g. Environmental Science"></label><label class="form-field">College or university <input name="school" required maxlength="100" placeholder="e.g. University of the Philippines"></label><div class="form-row"><label class="form-field">SHS strand<select name="strand" required><option value="">Choose a strand</option><option>STEM</option><option>ABM</option><option>HUMSS</option><option>TVL</option><option>GAS</option><option>Arts &amp; Design</option><option>AGRI-FISHERY</option></select></label><label class="form-field">Area of interest<select name="category" required><option value="">Choose an area</option><option>Technology</option><option>Health &amp; Medicine</option><option>Engineering</option><option>Business</option><option>Arts &amp; Design</option><option>Social Sciences</option><option>Education</option><option>Agriculture &amp; Environment</option><option>Hospitality &amp; Tourism</option></select></label></div><label class="form-field">Course description <textarea name="description" required maxlength="240" rows="3" placeholder="What will students learn? What makes this course interesting?"></textarea></label><label class="form-field">Related careers or keywords <input name="careers" required maxlength="120" placeholder="e.g. researcher, sustainability, climate"></label><div class="dialog-actions"><button type="button" class="cancel-button" id="cancel-add-course">Cancel</button><button type="submit" class="save-course-button">Add course <span>→</span></button></div></form></dialog>
+
+        @* Add-course dialog: only rendered for authorized editors *@
+        @if (isEditor)
+        {
+            <dialog class="course-dialog" id="add-course-dialog" aria-labelledby="add-course-title"><form id="add-course-form">@Html.AntiForgeryToken()<div class="dialog-heading"><div><div class="eyebrow results-eyebrow">GROW THE CATALOG</div><h2 id="add-course-title">Add a course</h2></div><button type="button" class="dialog-close" id="close-add-course" aria-label="Close">×</button></div><p class="dialog-intro">Add a course for students to discover. It will be saved for all visitors.</p><label class="form-field">Course name <input name="title" required maxlength="80" placeholder="e.g. Environmental Science"></label><label class="form-field">College or university <input name="school" required maxlength="100" placeholder="e.g. University of the Philippines"></label><div class="form-row"><label class="form-field">SHS strand<select name="strand" required><option value="">Choose a strand</option><option>STEM</option><option>ABM</option><option>HUMSS</option><option>TVL</option><option>GAS</option><option>Arts &amp; Design</option><option>AGRI-FISHERY</option></select></label><label class="form-field">Area of interest<select name="category" required><option value="">Choose an area</option><option>Technology</option><option>Health &amp; Medicine</option><option>Engineering</option><option>Business</option><option>Arts &amp; Design</option><option>Social Sciences</option><option>Education</option><option>Agriculture &amp; Environment</option><option>Hospitality &amp; Tourism</option></select></label></div><label class="form-field">Course description <textarea name="description" required maxlength="240" rows="3" placeholder="What will students learn? What makes this course interesting?"></textarea></label><label class="form-field">Related careers or keywords <input name="careers" required maxlength="120" placeholder="e.g. researcher, sustainability, climate"></label><div class="form-row">
+    <label class="form-field">Duration <input name="duration" required maxlength="30" value="4 years" placeholder="e.g. 4 years"></label>
+    <label class="form-field">Icon
+        <select name="icon" required>
+            <option value="✦">✦ Spark</option>
+            <option value="⌘">⌘ Technology</option>
+            <option value="+">+ Health</option>
+            <option value="◉">◉ People</option>
+            <option value="₱">₱ Business</option>
+            <option value="⌂">⌂ Building</option>
+            <option value="✳">✳ Star</option>
+            <option value="⚙">⚙ Engineering</option>
+            <option value="✎">✎ Education</option>
+            <option value="✿">✿ Nature</option>
+            <option value="§">§ Law</option>
+            <option value="▦">▦ Grid</option>
+        </select>
+    </label>
+    <label class="form-field">Color
+        <select name="color" required>
+            <option value="violet">Violet</option>
+            <option value="blue">Blue</option>
+            <option value="mint">Mint</option>
+            <option value="peach">Peach</option>
+            <option value="yellow">Yellow</option>
+        </select>
+    </label>
+</div>
+<div class="dialog-actions"><button type="button" class="cancel-button" id="cancel-add-course">Cancel</button><button type="submit" class="save-course-button">Add course <span>→</span></button></div></form></dialog>
+        }
+
         <footer class="page-footer"><span>A little exploring today can open up a world of possibilities tomorrow.</span><a href="mailto:hello@coursecompass.example">Need a hand? <span>We're here →</span></a></footer>
     </main>
 </div>
+
+@* Editor authorization dialog: always rendered so visitors can enter the code *@
+<dialog class="course-dialog" id="editorAuthDialog">
+    <form id="editorAuthForm">
+        @Html.AntiForgeryToken()
+        <h2>Authorize editor access</h2>
+        <label class="form-field">Access code
+            <input type="password" id="editorCode" autocomplete="off" required />
+        </label>
+        <p id="editorAuthMsg" role="alert"></p>
+        <div class="dialog-actions">
+            <button type="button" class="cancel-button" id="editorAuthCancel">Cancel</button>
+            <button type="submit" class="save-course-button">Authorize <span>→</span></button>
+        </div>
+    </form>
+</dialog>
+
+<script>
+(function () {
+  const sequence = ['h','a','l','a','e','d','i','t'];
+  const dialog = document.getElementById('editorAuthDialog');
+  const form = document.getElementById('editorAuthForm');
+  const msg = document.getElementById('editorAuthMsg');
+  let pos = 0, timer;
+
+  document.addEventListener('keydown', (e) => {
+    if (e.target.closest('input, textarea, select, [contenteditable]')) return;
+    const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (key === sequence[pos]) {
+      pos++;
+      if (pos === sequence.length) { pos = 0; dialog.showModal(); }
+    } else {
+      pos = (key === sequence[0]) ? 1 : 0;
+    }
+    clearTimeout(timer);
+    timer = setTimeout(() => pos = 0, 2000);
+  });
+
+  document.getElementById('editorAuthCancel').onclick = () => dialog.close();
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.textContent = '';
+    const token = form.querySelector('input[name="__RequestVerificationToken"]').value;
+    const res = await fetch('/editor/authorize', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'RequestVerificationToken': token },
+      body: JSON.stringify({ code: document.getElementById('editorCode').value })
+    });
+    if (res.ok) { dialog.close(); location.reload(); }
+    else msg.textContent = res.status === 429 ? 'Too many attempts. Try later.' : 'Invalid code.';
+  });
+})();
+</script>
+
+@if (isEditor)
+{
+    <script>
+    document.getElementById('exit-editor').addEventListener('click', async () => {
+        const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+        await fetch('/editor/logout', { method: 'POST', headers: { 'RequestVerificationToken': token } });
+        location.reload();
+    });
+    </script>
+}

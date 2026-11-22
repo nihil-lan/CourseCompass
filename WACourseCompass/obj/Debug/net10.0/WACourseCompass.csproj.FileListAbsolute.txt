@@ -21,9 +21,7 @@
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/scopedcss/bundle/WACourseCompass.styles.css
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/scopedcss/projectbundle/WACourseCompass.bundle.scp.css
-/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/75kkudzg9g-{0}-b9sayid5wm-b9sayid5wm.gz
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/zx3gsjjchd-{0}-61n19gt1b8-61n19gt1b8.gz
-/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/i60pyj4dx6-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/1nibmf1oc3-{0}-bqjiyaj88i-bqjiyaj88i.gz
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/70uhh2z9rf-{0}-c2jlpeoesf-c2jlpeoesf.gz
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/5uxtl7i84o-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -95,3 +93,7 @@
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/WACourseCompass.pdb
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/WACourseCompass.genruntimeconfig.cache
 /Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/ref/WACourseCompass.dll
+/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/WACourseCompass.sourcelink.json
+/Users/admin/Desktop/CourseCompass/WACourseCompass/bin/Debug/net10.0/App_Data/courses.json
+/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/75kkudzg9g-{0}-i5pv0qp0wr-i5pv0qp0wr.gz
+/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/i60pyj4dx6-{0}-xd63eodfql-xd63eodfql.gz

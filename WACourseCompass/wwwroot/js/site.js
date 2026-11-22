@@ -2,7 +2,7 @@
   const grid = document.querySelector("#course-grid");
   if (!grid) return;
 
-  let cards = [...grid.querySelectorAll(".course-card")];
+  const cards = [...grid.querySelectorAll(".course-card")];
   const search = document.querySelector("#course-search");
   const strand = document.querySelector("#strand-filter");
   const categoryInputs = [...document.querySelectorAll(".interest-list input")];
@@ -10,9 +10,9 @@
   const empty = document.querySelector("#empty-state");
   const resultCount = document.querySelector("#result-count");
   const savedCount = document.querySelector("#saved-count");
+  const isEditor = !!document.querySelector("#open-add-course");
   const removedKey = "coursecompass.removedCourses";
   const savedKey = "coursecompass.savedCourses";
-  const addedKey = "coursecompass.addedCourses";
 
   const readSet = (key) => {
     try {
@@ -23,34 +23,8 @@
     }
   };
   const writeSet = (key, values) => localStorage.setItem(key, JSON.stringify([...values]));
-  const readAddedCourses = () => {
-    try {
-      const courses = JSON.parse(localStorage.getItem(addedKey) || "[]");
-      return Array.isArray(courses) ? courses : [];
-    } catch {
-      return [];
-    }
-  };
   let removed = readSet(removedKey);
   let saved = readSet(savedKey);
-
-  const escapeHtml = (value) => value.replace(/[&<>"']/g, (character) => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-  })[character]);
-  const createCourseCard = (course, index) => {
-    const card = document.createElement("article");
-    card.className = "course-card";
-    card.dataset.title = course.title;
-    card.dataset.school = course.school;
-    card.dataset.strand = course.strand;
-    card.dataset.category = course.category;
-    card.dataset.careers = course.careers;
-    card.dataset.description = course.description;
-    card.innerHTML = `<div class="card-cover cover-${course.color}"><span class="cover-symbol">${course.icon}</span><button class="bookmark-button" type="button" aria-label="Save ${escapeHtml(course.title)}" aria-pressed="false">♡</button><span class="strand-chip">${escapeHtml(course.strand)}</span><span class="course-index">COURSE <span>${String(index + 1).padStart(2, "0")}</span></span></div><div class="card-body"><div class="course-school"><span>⌂</span> ${escapeHtml(course.school)}</div><h3>${escapeHtml(course.title)}</h3><p class="course-description">${escapeHtml(course.description)}</p><div class="course-careers"><span>RELATED CAREERS &amp; KEYWORDS</span><p>${escapeHtml(course.careers)}</p></div><div class="card-footer"><span class="duration"><span>◷</span> Duration varies</span><button class="remove-button" type="button" aria-label="Remove ${escapeHtml(course.title)} course from this list" title="Remove from course list">×</button></div></div>`;
-    return card;
-  };
-  readAddedCourses().forEach((course, index) => grid.append(createCourseCard(course, cards.length + index)));
-  cards = [...grid.querySelectorAll(".course-card")];
 
   const updateSavedCount = () => { savedCount.textContent = String(saved.size); };
   const filterCourses = () => {
@@ -64,10 +38,12 @@
       const matchesTerms = terms.every((term) => haystack.includes(term));
       const matchesStrand = !strand.value || card.dataset.strand === strand.value;
       const matchesCategories = !selectedCategories.length || selectedCategories.includes(card.dataset.category);
-      const isRemoved = removed.has(title);
-      const matches = !isRemoved && matchesTerms && matchesStrand && matchesCategories;
-      card.hidden = !matches;
-      if (matches) visible++;
+      const isRemoved = removed.has(title + "|" + card.dataset.school);
+      const matches = matchesTerms && matchesStrand && matchesCategories;
+      const shown = matches && (!isRemoved || isEditor);
+      card.hidden = !shown;
+      card.classList.toggle("is-removed", isRemoved);
+      if (shown) visible++;
     });
 
     resultCount.textContent = `(${visible})`;
@@ -76,7 +52,7 @@
   };
 
   const wireCard = (card, index) => {
-    const title = card.dataset.title;
+    const title = card.dataset.title + "|" + card.dataset.school;
     const bookmark = card.querySelector(".bookmark-button");
     const remove = card.querySelector(".remove-button");
     card.querySelector(".course-index span").textContent = String(index + 1).padStart(2, "0");
@@ -131,46 +107,57 @@
     filterCourses();
   }));
 
+  // ---- Add course (editors only: these elements don't exist for other visitors) ----
   const dialog = document.querySelector("#add-course-dialog");
   const form = document.querySelector("#add-course-form");
-  form.elements.title.addEventListener("input", () => form.elements.title.setCustomValidity(""));
-  document.querySelector("#open-add-course").addEventListener("click", () => dialog.showModal());
-  ["#close-add-course", "#cancel-add-course"].forEach((selector) => document.querySelector(selector).addEventListener("click", () => dialog.close()));
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
-  });
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const data = new FormData(form);
-    const course = {
-      title: String(data.get("title")).trim(),
-      school: String(data.get("school")).trim(),
-      strand: String(data.get("strand")),
-      category: String(data.get("category")),
-      description: String(data.get("description")).trim(),
-      careers: String(data.get("careers")).trim(),
-      color: ["violet", "blue", "mint", "peach", "yellow"][readAddedCourses().length % 5],
-      icon: "✦"
-    };
-    if (cards.some((card) => card.dataset.title.toLocaleLowerCase() === course.title.toLocaleLowerCase())) {
-      form.elements.title.setCustomValidity("A course with this name is already in the list.");
-      form.reportValidity();
-      return;
-    }
-    form.elements.title.setCustomValidity("");
-    const added = readAddedCourses();
-    added.push(course);
-    localStorage.setItem(addedKey, JSON.stringify(added));
-    const card = createCourseCard(course, cards.length);
-    grid.append(card);
-    cards.push(card);
-    wireCard(card, cards.length - 1);
-    clearSearchAndFilters();
-    sort.value = "recommended";
-    dialog.close();
-    form.reset();
-    document.querySelector("#courses").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
+  const openBtn = document.querySelector("#open-add-course");
+
+  if (dialog && form && openBtn) {
+    openBtn.addEventListener("click", () => dialog.showModal());
+    ["#close-add-course", "#cancel-add-course"].forEach((selector) => {
+      const btn = document.querySelector(selector);
+      if (btn) btn.addEventListener("click", () => dialog.close());
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const course = {
+        title: String(data.get("title")).trim(),
+        school: String(data.get("school")).trim(),
+        strand: String(data.get("strand")),
+        category: String(data.get("category")),
+        description: String(data.get("description")).trim(),
+        careers: String(data.get("careers")).trim()
+      };
+      if (cards.some((card) =>
+        card.dataset.title.toLocaleLowerCase() === course.title.toLocaleLowerCase() &&
+        card.dataset.school.toLocaleLowerCase() === course.school.toLocaleLowerCase())) {
+        alert("This course is already listed for that school.");
+        return;
+      }
+      const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+      try {
+        const res = await fetch("/courses/add", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "RequestVerificationToken": token },
+          body: JSON.stringify(course)
+        });
+        if (res.ok) {
+          location.reload();
+        } else {
+          alert(res.status === 401 || res.status === 403
+            ? "Editor access expired. Enter the access code again."
+            : "Could not add the course. Check the fields.");
+        }
+      } catch {
+        alert("Could not reach the server.");
+      }
+    });
+  }
 
   updateSavedCount();
   filterCourses();

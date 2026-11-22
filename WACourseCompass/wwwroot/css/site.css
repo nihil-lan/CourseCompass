@@ -18,3 +18,35 @@ html{min-width:350px;min-height:100%;font-size:14px;scroll-behavior:smooth}*{box
 .side-link,.filter-heading{font-size:14px}.breadcrumb,.course-school,.duration,.course-careers p,.course-description{font-size:12px}.today-label,.search-box input,.sort-select,.filter-select,.interest-list label,.popular-searches button{font-size:13px}.search-button,.add-course-button,.filter-heading button,.empty-state p,.empty-state button,.form-field input,.form-field select,.form-field textarea{font-size:14px}.side-label,.filter-caption{font-size:10px}.course-careers>span,.course-index{font-size:9px}.card-body h3{font-size:17px}.section-heading h2{font-size:23px}.welcome-copy>p{font-size:14px}.sidebar-note>span:last-child,.dialog-intro{font-size:12px}.welcome h1{font-size:clamp(34px,4.4vw,46px)}
 @media(max-width:760px){.course-description,.course-school,.duration,.course-careers p{font-size:11px}.card-body h3{font-size:15px}.interest-list label,.search-box input,.filter-select,.sort-select,.popular-searches button{font-size:12px}.section-heading h2{font-size:20px}.welcome h1{font-size:36px}}
 @media(max-width:460px){.course-description,.course-school,.duration,.course-careers p{font-size:12px}.card-body h3{font-size:16px}.section-heading h2{font-size:19px}.welcome h1{font-size:33px}}
+
+.editor-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff4d6;
+  color: #7a5200;
+  font-size: 13px;
+  font-weight: 600;
+}
+.editor-badge i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f5a300;
+}
+.editor-badge button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.course-card.is-removed {
+  opacity: 0.35;
+}
+.course-card.is-removed:hover {
+  opacity: 0.7;
+}
