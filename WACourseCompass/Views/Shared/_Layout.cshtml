@@ -1,22 +1,115 @@
-﻿<!DOCTYPE html>
+﻿@{
+    var isEditor = Context.User.IsInRole("Editor");
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+    var onHome = controller == "Home" && action == "Index";
+    var onBrowse = controller == "Course" && action == "Index";
+    var crumb = ViewData["Breadcrumb"] as string ?? ViewData["Title"] as string ?? "";
+}
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - CourseCompass</title>
     <meta name="theme-color" content="#ffffff" />
-    <script type="importmap"></script>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/WACourseCompass.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/explorer.css" asp-append-version="true" />
 </head>
 <body>
-    <main role="main">
+<div class="app-shell">
+    <aside class="sidebar">
+        <a class="brand" asp-controller="Home" asp-action="Index"><span class="brand-mark">C</span><span>Course<span class="brand-light">Compass</span><small>YOUR NEXT CHAPTER</small></span></a>
+        <div class="side-label">EXPLORE</div>
+        <a class="side-link @(onHome ? "active" : "")" asp-controller="Home" asp-action="Index"><span>⌂</span> Home</a>
+        <a class="side-link @(onBrowse ? "active" : "")" asp-controller="Course" asp-action="Index" asp-fragment="courses"><span>⌕</span> Find a course</a>
+        <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-q="Engineering" asp-fragment="courses"><span>⌘</span> Browse careers</a>
+        <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-q="STEM" asp-fragment="courses"><span>▦</span> Browse by strand</a>
+        <div class="side-label side-label-lower">YOUR SPACE</div>
+        <a class="side-link" asp-controller="Course" asp-action="Index" asp-fragment="saved-courses"><span>♡</span> Saved courses @if (onBrowse) {<span class="saved-count" id="saved-count">0</span>}</a>
+        <div class="sidebar-note"><span class="note-icon">✦</span><strong>A little direction<br>goes a long way.</strong><span>Discover a path that feels right for you.</span></div>
+    </aside>
+
+    <main class="main-area" role="main">
+        <header class="topbar"><div class="breadcrumb">Explore <span>/</span> <strong>@crumb</strong></div><div class="top-actions">
+            @if (isEditor)
+            {
+                <span class="editor-badge"><i></i> Editor mode <button type="button" id="exit-editor">Exit</button></span>
+            }
+            <span class="today-label">Your future starts here</span></div></header>
+
         @RenderBody()
+
+        <footer class="page-footer"><span>A little exploring today can open up a world of possibilities tomorrow.</span><a asp-controller="Home" asp-action="Index">Back to home <span>→</span></a></footer>
     </main>
-    <script src="~/lib/jquery/dist/jquery.min.js"></script>
-    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/js/site.js" asp-append-version="true"></script>
-    @await RenderSectionAsync("Scripts", required: false)
+</div>
+
+@* Editor authorization dialog: always rendered so visitors can enter the code *@
+<dialog class="course-dialog" id="editorAuthDialog">
+    <form id="editorAuthForm">
+        @Html.AntiForgeryToken()
+        <h2>Authorize editor access</h2>
+        <label class="form-field">Access code
+            <input type="password" id="editorCode" autocomplete="off" required />
+        </label>
+        <p id="editorAuthMsg" role="alert"></p>
+        <div class="dialog-actions">
+            <button type="button" class="cancel-button" id="editorAuthCancel">Cancel</button>
+            <button type="submit" class="save-course-button">Authorize <span>→</span></button>
+        </div>
+    </form>
+</dialog>
+
+<script>
+(function () {
+  const sequence = ['h','a','l','a','e','d','i','t'];
+  const dialog = document.getElementById('editorAuthDialog');
+  const form = document.getElementById('editorAuthForm');
+  const msg = document.getElementById('editorAuthMsg');
+  let pos = 0, timer;
+
+  document.addEventListener('keydown', (e) => {
+    if (e.target.closest('input, textarea, select, [contenteditable]')) return;
+    const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (key === sequence[pos]) {
+      pos++;
+      if (pos === sequence.length) { pos = 0; dialog.showModal(); }
+    } else {
+      pos = (key === sequence[0]) ? 1 : 0;
+    }
+    clearTimeout(timer);
+    timer = setTimeout(() => pos = 0, 2000);
+  });
+
+  document.getElementById('editorAuthCancel').onclick = () => dialog.close();
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.textContent = '';
+    const token = form.querySelector('input[name="__RequestVerificationToken"]').value;
+    const res = await fetch('/editor/authorize', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'RequestVerificationToken': token },
+      body: JSON.stringify({ code: document.getElementById('editorCode').value })
+    });
+    if (res.ok) { dialog.close(); location.reload(); }
+    else msg.textContent = res.status === 429 ? 'Too many attempts. Try later.' : 'Invalid code.';
+  });
+})();
+</script>
+
+@if (isEditor)
+{
+    <script>
+    document.getElementById('exit-editor').addEventListener('click', async () => {
+        const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+        await fetch('/editor/logout', { method: 'POST', headers: { 'RequestVerificationToken': token } });
+        location.reload();
+    });
+    </script>
+}
+
+<script src="~/js/explorer.js" asp-append-version="true"></script>
+@await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

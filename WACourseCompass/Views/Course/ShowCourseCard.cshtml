@@ -1,0 +1,66 @@
+@model WACourseCompass.Models.Course
+
+@{
+    ViewData["Title"] = Model.Course_Name;
+    ViewData["Breadcrumb"] = Model.Course_Name;
+}
+
+<a class="back-link" asp-controller="Course" asp-action="Index" asp-fragment="courses">← Back to all courses</a>
+
+<article class="detail-card">
+    <div class="card-cover detail-cover cover-@Model.Color">
+        <span class="cover-symbol">@Model.Icon</span>
+        <span class="strand-chip">@string.Join(" / ", Model.Strand)</span>
+    </div>
+    <div class="detail-body">
+        <div class="detail-eyebrow">
+            @Model.Category
+            @if (!string.IsNullOrWhiteSpace(Model.Course_Code))
+            {
+                <text> · @Model.Course_Code</text>
+            }
+        </div>
+        <div class="detail-degree">@Model.Degree</div>
+        <h1>@Model.Course_Name</h1>
+        <p class="detail-meta"><span>◷</span> @Model.Duration</p>
+        <p class="detail-description">@Model.Course_Description</p>
+
+        <div class="detail-columns">
+            <!-- US-03: career opportunities -->
+            <section id="careers">
+                <h2>Career opportunities</h2>
+                @if (Model.Careers.Count == 0)
+                {
+                    <p class="detail-empty">No information yet.</p>
+                }
+                else
+                {
+                    <ul class="chip-list">
+                        @foreach (var career in Model.Careers)
+                        {
+                            <li>@career</li>
+                        }
+                    </ul>
+                }
+            </section>
+
+            <!-- US-04: colleges and universities offering this course -->
+            <section id="colleges">
+                <h2>Colleges and universities</h2>
+                @if (Model.Colleges.Count == 0)
+                {
+                    <p class="detail-empty">No information yet.</p>
+                }
+                else
+                {
+                    <ul class="college-list">
+                        @foreach (var college in Model.Colleges)
+                        {
+                            <li>@college</li>
+                        }
+                    </ul>
+                }
+            </section>
+        </div>
+    </div>
+</article>
