@@ -37,3 +37,20 @@ dotnet run --project WACourseCompass/WACourseCompass.csproj
 ```
 
 Course additions, removals, and bookmarks are stored in the current browser's local storage. They are not synced between browsers or devices.
+====================================================================================================================================================
+# CourseCompass V0.2 (finished US-01)(dev-roleck)
+### Changes:
+**Controllers**
+- added CourseController.cs
+
+**Models**
+- added Course.cs
+- added CourseData.cs
+- added temporary database, ICourseREpository & InMemoryCourseRepository
+
+**Views**
+- added Course Folder(Course Browser + CourseCards page)
+- modified Home page
+- added Shared/_CourseCard 
+- slightly modified _Layout.cshtml
+- modified wwwroot/css/site.css
