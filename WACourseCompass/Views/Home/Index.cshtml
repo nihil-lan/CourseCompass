@@ -39,12 +39,85 @@
             <label class="sort-select">Sort by <select id="course-sort" aria-label="Sort courses"><option value="recommended">Recommended</option><option value="az">Course name</option></select></label></div></div>
             <div class="discovery-layout"><aside class="filters"><div class="filter-heading">Refine your search <button type="button" id="clear-filters">Clear all</button></div><label class="filter-caption" for="strand-filter">YOUR SHS STRAND</label><select id="strand-filter" class="filter-select"><option value="">All strands</option><option>STEM</option><option>ABM</option><option>HUMSS</option><option>TVL</option><option>GAS</option><option>Arts & Design</option><option>AGRI-FISHERY</option></select><div class="filter-divider"></div><div class="filter-caption">AREAS OF INTEREST</div><div class="interest-list"><label><input type="checkbox" value="Technology"> <span>Technology</span></label><label><input type="checkbox" value="Health & Medicine"> <span>Health &amp; medicine</span></label><label><input type="checkbox" value="Engineering"> <span>Engineering</span></label><label><input type="checkbox" value="Business"> <span>Business</span></label><label><input type="checkbox" value="Arts & Design"> <span>Arts &amp; design</span></label><label><input type="checkbox" value="Social Sciences"> <span>Social sciences</span></label><label><input type="checkbox" value="Education"> <span>Education</span></label><label><input type="checkbox" value="Agriculture & Environment"> <span>Agriculture &amp; environment</span></label><label><input type="checkbox" value="Hospitality & Tourism"> <span>Hospitality &amp; tourism</span></label></div><div class="filter-hint"><span>✦</span> The right course is the one that sparks your curiosity.</div></aside>
             <div class="course-results"><div class="course-grid" id="course-grid">
+
                 @foreach (var course in courses)
                 {
-                    var careerWords = course.Careers.Split(new[] { ' ', ',' }, StringSplitOptions.RemoveEmptyEntries).Take(2);
-                    <article class="course-card" data-title="@course.Title" data-school="@course.School" data-strand="@course.Strand" data-category="@course.Category" data-careers="@course.Careers" data-description="@course.Description">
-                        <div class="card-cover cover-@course.Color"><span class="cover-symbol">@course.Icon</span><button class="bookmark-button" type="button" aria-label="Save @course.Title" aria-pressed="false">♡</button><span class="strand-chip">@course.Strand</span><span class="course-index">COURSE <span></span></span></div>
-                        <div class="card-body"><div class="course-school"><span>⌂</span> @course.School</div><h3>@course.Title</h3><p class="course-description">@course.Description</p><div class="course-careers"><span>CAN LEAD TO</span><p>@(string.Join(" · ", careerWords)) · more</p></div><div class="card-footer"><span class="duration"><span>◷</span> @course.Duration</span><button class="remove-button" type="button" aria-label="Remove @course.Title course from this list" title="Remove from course list">×</button></div></div>
+                    var careerWords = course.Careers
+                        .Split(new[] { ',', ';', ' ' },
+                            StringSplitOptions.RemoveEmptyEntries)
+                        .Take(2);
+
+                    var schoolList = string.Join(", ", course.Schools);
+
+                    <article class="course-card"
+                             data-title="@course.Title"
+                             data-school="@schoolList"
+                             data-strand="@course.Strand"
+                             data-category="@course.Category"
+                             data-careers="@course.Careers"
+                             data-description="@course.Description">
+
+                        <div class="card-cover cover-@course.Color">
+
+                            <span class="cover-symbol">@course.Icon</span>
+
+                            <button class="bookmark-button"
+                                    type="button"
+                                    aria-label="Save @course.Title"
+                                    aria-pressed="false">
+                                ♡
+                            </button>
+
+                            <span class="strand-chip">@course.Strand</span>
+
+                            <span class="course-index">
+                                COURSE <span></span>
+                            </span>
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="course-school">
+                                <span>⌂</span>
+                                @course.Schools.Count offering institutions
+                            </div>
+
+                            <h3>
+                                <a asp-controller="Courses"
+                                   asp-action="Details"
+                                   asp-route-title="@course.Title">
+                                    @course.Title
+                                </a>
+                            </h3>
+
+                            <p class="course-description">
+                                @course.Description
+                            </p>
+
+                            <div class="course-careers">
+                                <span>CAN LEAD TO</span>
+
+                                <p>
+                                    @(string.Join(" · ", careerWords)) · more
+                                </p>
+                            </div>
+
+                            <div class="card-footer">
+
+                                <span class="duration">
+                                    <span>◷</span> @course.Duration
+                                </span>
+
+                                <button class="remove-button"
+                                        type="button"
+                                        aria-label="Remove @course.Title">
+                                    ×
+                                </button>
+
+                            </div>
+
+                        </div>
                     </article>
                 }
             </div><div class="empty-state" id="empty-state" hidden><span>⌕</span><h3>No courses found</h3><p>Try another keyword or clear your filters to see more courses.</p><button type="button" id="empty-clear">Clear search &amp; filters</button></div><div class="results-footnote" id="saved-courses"><span>✦</span> Your saved courses stay on this device, ready whenever you are.</div></div></div>

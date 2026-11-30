@@ -38,7 +38,7 @@
       const matchesTerms = terms.every((term) => haystack.includes(term));
       const matchesStrand = !strand.value || card.dataset.strand === strand.value;
       const matchesCategories = !selectedCategories.length || selectedCategories.includes(card.dataset.category);
-      const isRemoved = removed.has(title + "|" + card.dataset.school);
+      const isRemoved = removed.has(title);      
       const matches = matchesTerms && matchesStrand && matchesCategories;
       const shown = matches && (!isRemoved || isEditor);
       card.hidden = !shown;
@@ -52,7 +52,7 @@
   };
 
   const wireCard = (card, index) => {
-    const title = card.dataset.title + "|" + card.dataset.school;
+    const title = card.dataset.title;
     const bookmark = card.querySelector(".bookmark-button");
     const remove = card.querySelector(".remove-button");
     card.querySelector(".course-index span").textContent = String(index + 1).padStart(2, "0");
@@ -133,12 +133,7 @@
         description: String(data.get("description")).trim(),
         careers: String(data.get("careers")).trim()
       };
-      if (cards.some((card) =>
-        card.dataset.title.toLocaleLowerCase() === course.title.toLocaleLowerCase() &&
-        card.dataset.school.toLocaleLowerCase() === course.school.toLocaleLowerCase())) {
-        alert("This course is already listed for that school.");
-        return;
-      }
+
       const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
       try {
         const res = await fetch("/courses/add", {

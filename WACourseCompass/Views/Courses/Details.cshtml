@@ -1,0 +1,69 @@
+﻿@model Course
+
+@{
+    ViewData["Title"] = Model.Title;
+
+    var careers = Model.Careers
+        .Split(new[] { ',', ';' },
+            StringSplitOptions.RemoveEmptyEntries);
+}
+
+<div class="container mt-5">
+
+    <a asp-controller="Home"
+       asp-action="Index"
+       class="btn btn-outline-secondary mb-4">
+        ← Back to courses
+    </a>
+
+    <div class="card shadow-sm p-4">
+
+        <h1>@Model.Title</h1>
+
+        <p class="text-muted">
+            @Model.Category | @Model.Strand
+        </p>
+
+        <hr />
+
+        <h3>About this Course</h3>
+
+        <p>@Model.Description</p>
+
+        <p>
+            <strong>Duration:</strong>
+            @Model.Duration
+        </p>
+
+        <hr />
+
+        <h3>Career Opportunities</h3>
+
+        <ul>
+            @foreach (var career in careers)
+            {
+                <li>@career.Trim()</li>
+            }
+        </ul>
+
+        <hr />
+
+        <h3>Colleges and Universities Offering This Course</h3>
+
+        @if (Model.Schools.Any())
+        {
+            <ul>
+                @foreach (var school in Model.Schools)
+                {
+                    <li>@school</li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p>No offering institutions have been added yet.</p>
+        }
+
+    </div>
+
+</div>
