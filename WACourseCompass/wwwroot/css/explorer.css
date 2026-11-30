@@ -79,7 +79,9 @@ html{min-width:350px;min-height:100%;font-size:14px;scroll-behavior:smooth}*{box
 .detail-eyebrow{color:#a1a0ac;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
 .detail-body h1{margin:8px 0 6px;font-family:var(--display);font-size:clamp(26px,3.4vw,36px);font-weight:700;letter-spacing:-1px}
 .detail-meta{margin:0;color:#8e8d99;font-size:13px}
-.detail-description{max-width:70ch;margin:18px 0 0;color:#4a4958;font-size:15px;line-height:1.7}
+/*Added Summary*/
+.detail-summary{max-width:70ch;margin:18px 0 0;color:#2f2e3b;font-size:17px;font-weight:500;line-height:1.6}
+.detail-description{max-width:70ch;margin:18px 0 0;color:#4a4958;font-size:15px;line-height:1.7; white-space:pre-line}
 .detail-columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;padding-top:22px;border-top:1px solid #f1f0f4}
 .detail-columns h2{margin:0 0 12px;font-family:var(--display);font-size:18px}
 .chip-list,.college-list{margin:0;padding:0;list-style:none}
@@ -103,3 +105,23 @@ html{min-width:350px;min-height:100%;font-size:14px;scroll-behavior:smooth}*{box
 .detail-degree{margin-top:10px;color:#7a74d6;font-size:15px;font-weight:600}
 .detail-degree+h1{margin-top:2px}
 .course-dialog{overflow:auto}
+
+/* Sidebar toggle: a round tab attached to the sidebar's edge */
+.sidebar{transition:transform .2s ease,visibility 0s}
+.main-area{transition:margin-left .2s ease,padding-left .2s ease}
+
+.sidebar-toggle{position:fixed;top:16px;left:224px;z-index:6;display:grid;width:28px;height:28px;place-items:center;padding:0;border:1px solid #e7e6ed;border-radius:50%;background:#fff;color:#77758b;box-shadow:0 2px 8px #28244714;cursor:pointer;transition:left .2s ease,background .15s,color .15s,border-color .15s}
+.sidebar-toggle svg{transition:transform .2s ease}
+.sidebar-toggle:hover{border-color:#d9d5f4;background:#f8f7ff;color:#6861cf}
+
+.sidebar-hidden .sidebar{transform:translateX(-100%);visibility:hidden;transition:transform .2s ease,visibility 0s .2s}
+.sidebar-hidden .sidebar-toggle{left:10px}
+.sidebar-hidden .sidebar-toggle svg{transform:rotate(180deg)}
+.sidebar-hidden .main-area{margin-left:0;padding-left:48px}
+
+@media(max-width:760px){.sidebar-toggle{left:47px}}
+
+/*Bookmark feature*/
+.saved-only{display:flex;align-items:center;gap:8px;margin-top:15px;color:#747381;font-size:13px;cursor:pointer}
+.saved-only input{width:13px;height:13px;margin:0;accent-color:#716ae0}
+@media(max-width:760px){.saved-only{grid-column:1/-1;margin:4px 0 8px}}

@@ -10,6 +10,7 @@
   const empty = document.querySelector("#empty-state");
   const resultCount = document.querySelector("#result-count");
   const savedCount = document.querySelector("#saved-count");
+  const savedOnly = document.querySelector("#saved-only");
   const savedKey = "coursecompass.savedCourses";
 
   const readSet = (key) => {
@@ -34,18 +35,22 @@
 
     cards.forEach((card) => {
       const title = card.dataset.title;
-      const haystack = [card.dataset.degree, title, card.dataset.code, card.dataset.school, card.dataset.strand, card.dataset.category, card.dataset.careers, card.dataset.description].join(" ").toLocaleLowerCase();
+      const haystack = [card.dataset.degree, title, card.dataset.code, card.dataset.school, card.dataset.strand, card.dataset.category, card.dataset.careers, card.dataset.summary, card.dataset.description].join(" ").toLocaleLowerCase();
       const matchesTerms = terms.every((term) => haystack.includes(term));
       const matchesStrand = !strand.value || card.dataset.strand.split(",").includes(strand.value);
       const matchesCategories = !selectedCategories.length || selectedCategories.includes(card.dataset.category);
-      const shown = matchesTerms && matchesStrand && matchesCategories;
+      const matchesSaved = !savedOnly.checked || saved.has(card.dataset.id);
+      const shown = matchesTerms && matchesStrand && matchesCategories && matchesSaved;
       card.hidden = !shown;
       if (shown) visible++;
     });
 
     resultCount.textContent = `(${visible})`;
     empty.hidden = visible !== 0;
-    updateSavedCount();
+    empty.querySelector("p").textContent = savedOnly.checked && saved.size === 0
+      ? "You haven't saved any courses yet. Tap the heart on a card to save one."
+      : "Try another keyword or clear your filters to see more courses.";
+    filterCourses();
   };
 
   let openEdit = () => {};   // set below for editors
@@ -94,6 +99,7 @@
   search.addEventListener("input", filterCourses);
   document.querySelector("#search-button").addEventListener("click", filterCourses);
   strand.addEventListener("change", filterCourses);
+  savedOnly.addEventListener("change", filterCourses);
   categoryInputs.forEach((input) => input.addEventListener("change", filterCourses));
   sort.addEventListener("change", () => {
     const ordered = [...cards].sort((a, b) => sort.value === "az"
@@ -105,6 +111,7 @@
   const clearSearchAndFilters = () => {
     search.value = "";
     strand.value = "";
+    savedOnly.checked = false;
     categoryInputs.forEach((input) => { input.checked = false; });
     filterCourses();
   };
@@ -154,6 +161,7 @@
       form.elements.colleges.value = (c.Colleges || []).join("\n");
       form.querySelectorAll('input[name="strand"]').forEach((box) => { box.checked = (c.Strand || []).includes(box.value); });
       form.elements.category.value = c.Category ?? "";
+      form.elements.summary.value = c.Summary ?? "";
       form.elements.description.value = c.Course_Description ?? "";
       form.elements.careers.value = (c.Careers || []).join(", ");
       form.elements.duration.value = c.Duration ?? "4 years";
@@ -184,6 +192,7 @@
         colleges,
         strands,
         category: String(data.get("category")),
+        summary: String(data.get("summary")).trim(),
         description: String(data.get("description")).trim(),
         careers: String(data.get("careers")).trim(),
         duration: String(data.get("duration") || "4 years").trim(),
@@ -219,8 +228,9 @@
   // Arriving from the Home search or a sidebar shortcut: /Course?q=STEM
   const initialQuery = new URLSearchParams(location.search).get("q");
   if (initialQuery) search.value = initialQuery;
+  if (new URLSearchParams(location.search).get("saved") === "1") savedOnly.checked = true;
 
   updateSavedCount();
   filterCourses();
-  if (initialQuery) document.querySelector("#courses").scrollIntoView();
+  if (initialQuery || saved.checked) document.querySelector("#courses").scrollIntoView();
 })();

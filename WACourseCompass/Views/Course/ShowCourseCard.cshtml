@@ -23,7 +23,11 @@
         <div class="detail-degree">@Model.Degree</div>
         <h1>@Model.Course_Name</h1>
         <p class="detail-meta"><span>◷</span> @Model.Duration</p>
-        <p class="detail-description">@Model.Course_Description</p>
+        <p class="detail-summary">@Model.Summary</p>
+        @if (!string.IsNullOrWhiteSpace(Model.Course_Description))
+        {
+            <p class="detail-description">@Model.Course_Description</p>
+        }
 
         <div class="detail-columns">
             <!-- US-03: career opportunities -->

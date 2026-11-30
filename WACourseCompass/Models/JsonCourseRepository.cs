@@ -79,6 +79,7 @@ namespace WACourseCompass.Models
                 existing.Degree = course.Degree;
                 existing.Course_Name = course.Course_Name;
                 existing.Course_Code = course.Course_Code;
+                existing.Summary = course.Summary;
                 existing.Course_Description = course.Course_Description;
                 existing.Category = course.Category;
                 existing.Duration = course.Duration;

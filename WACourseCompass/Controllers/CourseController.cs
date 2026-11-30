@@ -11,7 +11,7 @@ namespace WACourseCompass.Controllers;
  
 // Sent by the editor's add/edit dialog
 public record CourseInput(string? Degree, string Title, List<string>? Colleges, List<string>? Strands,
-                          string Category, string Description, string Careers,
+                          string Category, string Summary, string? Description, string Careers,
                           string? Duration = null, string? Icon = null, string? Color = null);
 
 public class CourseController : Controller
@@ -101,7 +101,8 @@ public class CourseController : Controller
     {
         if (input is null ||
             string.IsNullOrWhiteSpace(input.Title) || input.Title.Length > 80 ||
-            string.IsNullOrWhiteSpace(input.Description) || input.Description.Length > 400 ||
+            string.IsNullOrWhiteSpace(input.Summary) || input.Summary.Length > 400 ||
+            (input.Description?.Length ?? 0) > 1500 ||
             string.IsNullOrWhiteSpace(input.Careers) || input.Careers.Length > 200 ||
             (input.Degree?.Length ?? 0) > 60 ||
             !Categories.Contains(input.Category))
@@ -129,7 +130,8 @@ public class CourseController : Controller
         {
             Degree = input.Degree?.Trim() ?? "",
             Course_Name = input.Title.Trim(),
-            Course_Description = input.Description.Trim(),
+            Summary = input.Summary.Trim(),
+            Course_Description = input.Description?.Trim() ?? "",
             Category = input.Category,
             Duration = duration,
             Icon = input.Icon is not null && Icons.Contains(input.Icon) ? input.Icon : "✳",
