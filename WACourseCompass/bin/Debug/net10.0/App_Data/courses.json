@@ -1,22 +1,252 @@
-[{"Title":"Computer Science","School":"Polytechnic University of the Philippines","Strand":"STEM","Category":"Technology","Description":"Build software, explore artificial intelligence, and learn how computers solve real-world problems.","Careers":"software, developer, computer","Duration":"4 years","Icon":"\u2733","Color":"yellow"},
-{"Title":"Computer Science","School":"University of the Philippines","Strand":"STEM","Category":"Technology","Description":"Build software, explore artificial intelligence, and learn how computers solve real-world problems.","Careers":"software developer programmer artificial intelligence data scientist technology","Duration":"4 years","Icon":"\u2318","Color":"violet"},
-{"Title":"Information Technology","School":"Polytechnic University of the Philippines","Strand":"STEM","Category":"Technology","Description":"Create practical technology solutions, from networks and cybersecurity to modern web applications.","Careers":"IT support cybersecurity web developer network administrator programmer","Duration":"4 years","Icon":"\u2318","Color":"blue"},
-{"Title":"Nursing","School":"University of Santo Tomas","Strand":"STEM","Category":"Health & Medicine","Description":"Prepare for a hands-on career caring for patients and supporting healthier communities.","Careers":"nurse healthcare doctor medicine patient","Duration":"4 years","Icon":"+","Color":"mint"},
-{"Title":"Psychology","School":"Ateneo de Manila University","Strand":"HUMSS","Category":"Social Sciences","Description":"Understand human behavior and develop the skills to support people and organizations.","Careers":"psychologist counselor guidance mental health human behavior","Duration":"4 years","Icon":"\u25C9","Color":"peach"},
-{"Title":"Accountancy","School":"De La Salle University","Strand":"ABM","Category":"Business","Description":"Learn financial reporting, auditing, and analysis for a career in business and finance.","Careers":"accountant finance auditor business analyst CPA","Duration":"4 years","Icon":"\u20B1","Color":"yellow"},
-{"Title":"Architecture","School":"University of the Philippines","Strand":"STEM","Category":"Arts & Design","Description":"Combine creative design and technical thinking to shape buildings and the spaces around us.","Careers":"architect designer urban planning construction art","Duration":"5 years","Icon":"\u2302","Color":"peach"},
-{"Title":"Hospitality Management","School":"University of the Philippines","Strand":"TVL","Category":"Hospitality & Tourism","Description":"Build the practical and leadership skills to manage hotels, events, and guest experiences.","Careers":"chef hotel event manager tourism restaurant","Duration":"4 years","Icon":"\u2733","Color":"mint"},
-{"Title":"Mechanical Engineering","School":"Mapúa University","Strand":"STEM","Category":"Engineering","Description":"Design, build, and improve the machines and systems that move the world forward.","Careers":"engineer robotics automotive manufacturing mathematics","Duration":"5 years","Icon":"\u2699","Color":"blue"},
-{"Title":"Communication","School":"University of the Philippines","Strand":"HUMSS","Category":"Arts & Design","Description":"Explore journalism, media production, public relations, and the power of clear storytelling.","Careers":"journalist writer media content creator public relations","Duration":"4 years","Icon":"\u2733","Color":"violet"},
-{"Title":"Education","School":"Philippine Normal University","Strand":"HUMSS","Category":"Education","Description":"Develop your teaching practice and help learners grow in a subject you care about.","Careers":"teacher educator school counselor tutor","Duration":"4 years","Icon":"\u270E","Color":"yellow"},
-{"Title":"Civil Engineering","School":"University of Santo Tomas","Strand":"STEM","Category":"Engineering","Description":"Plan and develop infrastructure like bridges, buildings, and reliable water systems.","Careers":"civil engineer construction structural design mathematics","Duration":"5 years","Icon":"\u2699","Color":"peach"},
-{"Title":"Agriculture","School":"Central Luzon State University","Strand":"AGRI-FISHERY","Category":"Agriculture & Environment","Description":"Explore sustainable food systems, crop science, and solutions for rural communities.","Careers":"agriculture farmer environmental scientist biology plants","Duration":"4 years","Icon":"\u273F","Color":"mint"},
-{"Title":"Political Science","School":"University of the Philippines","Strand":"GAS","Category":"Social Sciences","Description":"Explore government, public policy, and international relations while building skills in research and civic leadership.","Careers":"public service policy analyst diplomat lawyer government","Duration":"4 years","Icon":"\u00A7","Color":"violet"},
-{"Title":"Environmental Science","School":"Ateneo de Manila University","Strand":"GAS","Category":"Agriculture & Environment","Description":"Study ecosystems, climate, and sustainability to help communities respond to environmental challenges.","Careers":"environmental scientist conservation climate researcher sustainability","Duration":"4 years","Icon":"\u273F","Color":"mint"},
-{"Title":"Tourism Management","School":"University of the Philippines","Strand":"GAS","Category":"Hospitality & Tourism","Description":"Learn about tourism planning, destinations, and visitor experiences in a growing global industry.","Careers":"tourism officer travel consultant tour operator events","Duration":"4 years","Icon":"\u2733","Color":"peach"},
-{"Title":"Development Studies","School":"University of the Philippines","Strand":"GAS","Category":"Social Sciences","Description":"Understand social and economic change and learn to design programs that support communities.","Careers":"community development policy researcher NGO project officer","Duration":"4 years","Icon":"\u25C9","Color":"yellow"},
-{"Title":"Public Administration","School":"Pamantasan ng Lungsod ng Maynila","Strand":"GAS","Category":"Social Sciences","Description":"Prepare for public service by learning about government, public management, and community programs.","Careers":"public administrator government officer policy analyst community development","Duration":"4 years","Icon":"\u00A7","Color":"blue"},
-{"Title":"Tourism Management","School":"Polytechnic University of the Philippines","Strand":"GAS","Category":"Hospitality & Tourism","Description":"Study tourism planning and operations at PUP's Sta. Mesa campus in Manila.","Careers":"tourism officer travel consultant tour operator events","Duration":"4 years","Icon":"\u2733","Color":"peach"},
-{"Title":"Social Science Education","School":"Philippine Normal University","Strand":"GAS","Category":"Education","Description":"Build subject knowledge and teaching skills to educate learners in the social sciences.","Careers":"social studies teacher educator curriculum developer","Duration":"4 years","Icon":"\u270E","Color":"yellow"},
-{"Title":"Psychology","School":"Eulogio Amang Rodriguez Institute of Science and Technology","Strand":"GAS","Category":"Social Sciences","Description":"Explore human behavior and psychological principles at a public university in Manila.","Careers":"psychologist counselor human resources researcher","Duration":"4 years","Icon":"\u25C9","Color":"violet"},
-{"Title":"Entrepreneurship","School":"Technological University of the Philippines","Strand":"GAS","Category":"Business","Description":"Learn how to develop a business idea and manage a venture; TUP lists GAS among its preferred strands for this program.","Careers":"entrepreneur business owner product manager startup founder","Duration":"4 years","Icon":"\u20B1","Color":"yellow"}]
+[
+  {
+    "Title": "Computer Science",
+    "Schools": [
+      "Polytechnic University of the Philippines",
+      "University of the Philippines"
+    ],
+    "Strand": "STEM",
+    "Category": "Technology",
+    "Description": "Build software, explore artificial intelligence, and learn how computers solve real-world problems.",
+    "Careers": "software, developer, computer",
+    "Duration": "4 years",
+    "Icon": "\u2733",
+    "Color": "yellow"
+  },
+  {
+    "Title": "Information Technology",
+    "Schools": [
+      "Polytechnic University of the Philippines"
+    ],
+    "Strand": "STEM",
+    "Category": "Technology",
+    "Description": "Create practical technology solutions, from networks and cybersecurity to modern web applications.",
+    "Careers": "IT support cybersecurity web developer network administrator programmer",
+    "Duration": "4 years",
+    "Icon": "\u2318",
+    "Color": "blue"
+  },
+  {
+    "Title": "Nursing",
+    "Schools": [
+      "University of Santo Tomas"
+    ],
+    "Strand": "STEM",
+    "Category": "Health \u0026 Medicine",
+    "Description": "Prepare for a hands-on career caring for patients and supporting healthier communities.",
+    "Careers": "nurse healthcare doctor medicine patient",
+    "Duration": "4 years",
+    "Icon": "\u002B",
+    "Color": "mint"
+  },
+  {
+    "Title": "Psychology",
+    "Schools": [
+      "Ateneo de Manila University",
+      "Eulogio Amang Rodriguez Institute of Science and Technology"
+    ],
+    "Strand": "HUMSS",
+    "Category": "Social Sciences",
+    "Description": "Understand human behavior and develop the skills to support people and organizations.",
+    "Careers": "psychologist counselor guidance mental health human behavior",
+    "Duration": "4 years",
+    "Icon": "\u25C9",
+    "Color": "peach"
+  },
+  {
+    "Title": "Accountancy",
+    "Schools": [
+      "De La Salle University"
+    ],
+    "Strand": "ABM",
+    "Category": "Business",
+    "Description": "Learn financial reporting, auditing, and analysis for a career in business and finance.",
+    "Careers": "accountant finance auditor business analyst CPA",
+    "Duration": "4 years",
+    "Icon": "\u20B1",
+    "Color": "yellow"
+  },
+  {
+    "Title": "Architecture",
+    "Schools": [
+      "University of the Philippines"
+    ],
+    "Strand": "STEM",
+    "Category": "Arts \u0026 Design",
+    "Description": "Combine creative design and technical thinking to shape buildings and the spaces around us.",
+    "Careers": "architect designer urban planning construction art",
+    "Duration": "5 years",
+    "Icon": "\u2302",
+    "Color": "peach"
+  },
+  {
+    "Title": "Hospitality Management",
+    "Schools": [
+      "University of the Philippines"
+    ],
+    "Strand": "TVL",
+    "Category": "Hospitality \u0026 Tourism",
+    "Description": "Build the practical and leadership skills to manage hotels, events, and guest experiences.",
+    "Careers": "chef hotel event manager tourism restaurant",
+    "Duration": "4 years",
+    "Icon": "\u2733",
+    "Color": "mint"
+  },
+  {
+    "Title": "Mechanical Engineering",
+    "Schools": [
+      "Map\u00FAa University"
+    ],
+    "Strand": "STEM",
+    "Category": "Engineering",
+    "Description": "Design, build, and improve the machines and systems that move the world forward.",
+    "Careers": "engineer robotics automotive manufacturing mathematics",
+    "Duration": "5 years",
+    "Icon": "\u2699",
+    "Color": "blue"
+  },
+  {
+    "Title": "Communication",
+    "Schools": [
+      "University of the Philippines"
+    ],
+    "Strand": "HUMSS",
+    "Category": "Arts \u0026 Design",
+    "Description": "Explore journalism, media production, public relations, and the power of clear storytelling.",
+    "Careers": "journalist writer media content creator public relations",
+    "Duration": "4 years",
+    "Icon": "\u2733",
+    "Color": "violet"
+  },
+  {
+    "Title": "Education",
+    "Schools": [
+      "Philippine Normal University"
+    ],
+    "Strand": "HUMSS",
+    "Category": "Education",
+    "Description": "Develop your teaching practice and help learners grow in a subject you care about.",
+    "Careers": "teacher educator school counselor tutor",
+    "Duration": "4 years",
+    "Icon": "\u270E",
+    "Color": "yellow"
+  },
+  {
+    "Title": "Civil Engineering",
+    "Schools": [
+      "University of Santo Tomas"
+    ],
+    "Strand": "STEM",
+    "Category": "Engineering",
+    "Description": "Plan and develop infrastructure like bridges, buildings, and reliable water systems.",
+    "Careers": "civil engineer construction structural design mathematics",
+    "Duration": "5 years",
+    "Icon": "\u2699",
+    "Color": "peach"
+  },
+  {
+    "Title": "Agriculture",
+    "Schools": [
+      "Central Luzon State University"
+    ],
+    "Strand": "AGRI-FISHERY",
+    "Category": "Agriculture \u0026 Environment",
+    "Description": "Explore sustainable food systems, crop science, and solutions for rural communities.",
+    "Careers": "agriculture farmer environmental scientist biology plants",
+    "Duration": "4 years",
+    "Icon": "\u273F",
+    "Color": "mint"
+  },
+  {
+    "Title": "Political Science",
+    "Schools": [
+      "University of the Philippines"
+    ],
+    "Strand": "GAS",
+    "Category": "Social Sciences",
+    "Description": "Explore government, public policy, and international relations while building skills in research and civic leadership.",
+    "Careers": "public service policy analyst diplomat lawyer government",
+    "Duration": "4 years",
+    "Icon": "\u00A7",
+    "Color": "violet"
+  },
+  {
+    "Title": "Environmental Science",
+    "Schools": [
+      "Ateneo de Manila University"
+    ],
+    "Strand": "GAS",
+    "Category": "Agriculture \u0026 Environment",
+    "Description": "Study ecosystems, climate, and sustainability to help communities respond to environmental challenges.",
+    "Careers": "environmental scientist conservation climate researcher sustainability",
+    "Duration": "4 years",
+    "Icon": "\u273F",
+    "Color": "mint"
+  },
+  {
+    "Title": "Tourism Management",
+    "Schools": [
+      "University of the Philippines",
+      "Polytechnic University of the Philippines"
+    ],
+    "Strand": "GAS",
+    "Category": "Hospitality \u0026 Tourism",
+    "Description": "Learn about tourism planning, destinations, and visitor experiences in a growing global industry.",
+    "Careers": "tourism officer travel consultant tour operator events",
+    "Duration": "4 years",
+    "Icon": "\u2733",
+    "Color": "peach"
+  },
+  {
+    "Title": "Development Studies",
+    "Schools": [
+      "University of the Philippines"
+    ],
+    "Strand": "GAS",
+    "Category": "Social Sciences",
+    "Description": "Understand social and economic change and learn to design programs that support communities.",
+    "Careers": "community development policy researcher NGO project officer",
+    "Duration": "4 years",
+    "Icon": "\u25C9",
+    "Color": "yellow"
+  },
+  {
+    "Title": "Public Administration",
+    "Schools": [
+      "Pamantasan ng Lungsod ng Maynila"
+    ],
+    "Strand": "GAS",
+    "Category": "Social Sciences",
+    "Description": "Prepare for public service by learning about government, public management, and community programs.",
+    "Careers": "public administrator government officer policy analyst community development",
+    "Duration": "4 years",
+    "Icon": "\u00A7",
+    "Color": "blue"
+  },
+  {
+    "Title": "Social Science Education",
+    "Schools": [
+      "Philippine Normal University"
+    ],
+    "Strand": "GAS",
+    "Category": "Education",
+    "Description": "Build subject knowledge and teaching skills to educate learners in the social sciences.",
+    "Careers": "social studies teacher educator curriculum developer",
+    "Duration": "4 years",
+    "Icon": "\u270E",
+    "Color": "yellow"
+  },
+  {
+    "Title": "Entrepreneurship",
+    "Schools": [
+      "Technological University of the Philippines"
+    ],
+    "Strand": "GAS",
+    "Category": "Business",
+    "Description": "Learn how to develop a business idea and manage a venture; TUP lists GAS among its preferred strands for this program.",
+    "Careers": "entrepreneur business owner product manager startup founder",
+    "Duration": "4 years",
+    "Icon": "\u20B1",
+    "Color": "yellow"
+  }
+]
