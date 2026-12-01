@@ -2,13 +2,19 @@
   {
     "Title": "Computer Science",
     "Schools": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
       "Polytechnic University of the Philippines",
-      "University of the Philippines"
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "FEU Institute of Technology"
     ],
     "Strand": "STEM",
     "Category": "Technology",
     "Description": "Build software, explore artificial intelligence, and learn how computers solve real-world problems.",
-    "Careers": "software, developer, computer",
+    "Careers": "Software Engineer, Full-Stack Developer, Frontend Developer, Backend Developer, Mobile App Developer, Data Scientist, Data Engineer, Data Analyst, Machine Learning Engineer, AI Engineer, Cybersecurity Analyst, Security Engineer, Cloud Solutions Architect, DevOps Engineer, Site Reliability Engineer, Database Administrator, Systems Analyst, Network Engineer, QA / Test Automation Engineer, UI/UX Designer, Game Developer, Embedded Systems Engineer, Blockchain Developer, Technical Product Manager, IT Consultant, Computer Science Educator / Researcher",
     "Duration": "4 years",
     "Icon": "\u2733",
     "Color": "yellow"
