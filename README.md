@@ -17,6 +17,15 @@ dotnet run --project WACourseCompass/WACourseCompass.csproj
 ---
 
 # CHANGELOG
+## CourseCompass V0.5
+- Fixed the lag when searching: the filter was calling itself repeatedly, so every keystroke ran it thousands of times
+- Search is faster: each card's searchable text is built once, and filtering waits a moment after typing stops
+- The sidebar `Saved courses` link now switches to the saved view instantly, with a "Showing your saved courses" banner and a `Show all courses` button to leave it
+- The sidebar highlight follows the view (Find a course or Saved courses)
+- Added the `Arts and Design` and `Sports` strands to the strand filter, the add/edit dialog and the server's allowed strands
+- Fixed editing courses that use the Arts and Design strand
+- "Clear all" in Refine your search stays on one line
+  
 ## CourseCompass V0.4
 - Added `Hideable toggle` for the `Sidebar`
 - Added `Bookmark/save course` and fixed where the save button in sidebar will showcase the list of saved courses
