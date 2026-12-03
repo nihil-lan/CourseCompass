@@ -1,22 +1,1956 @@
-[{"Title":"Computer Science","School":"Polytechnic University of the Philippines","Strand":"STEM","Category":"Technology","Description":"Build software, explore artificial intelligence, and learn how computers solve real-world problems.","Careers":"software, developer, computer","Duration":"4 years","Icon":"\u2733","Color":"yellow"},
-{"Title":"Computer Science","School":"University of the Philippines","Strand":"STEM","Category":"Technology","Description":"Build software, explore artificial intelligence, and learn how computers solve real-world problems.","Careers":"software developer programmer artificial intelligence data scientist technology","Duration":"4 years","Icon":"\u2318","Color":"violet"},
-{"Title":"Information Technology","School":"Polytechnic University of the Philippines","Strand":"STEM","Category":"Technology","Description":"Create practical technology solutions, from networks and cybersecurity to modern web applications.","Careers":"IT support cybersecurity web developer network administrator programmer","Duration":"4 years","Icon":"\u2318","Color":"blue"},
-{"Title":"Nursing","School":"University of Santo Tomas","Strand":"STEM","Category":"Health & Medicine","Description":"Prepare for a hands-on career caring for patients and supporting healthier communities.","Careers":"nurse healthcare doctor medicine patient","Duration":"4 years","Icon":"+","Color":"mint"},
-{"Title":"Psychology","School":"Ateneo de Manila University","Strand":"HUMSS","Category":"Social Sciences","Description":"Understand human behavior and develop the skills to support people and organizations.","Careers":"psychologist counselor guidance mental health human behavior","Duration":"4 years","Icon":"\u25C9","Color":"peach"},
-{"Title":"Accountancy","School":"De La Salle University","Strand":"ABM","Category":"Business","Description":"Learn financial reporting, auditing, and analysis for a career in business and finance.","Careers":"accountant finance auditor business analyst CPA","Duration":"4 years","Icon":"\u20B1","Color":"yellow"},
-{"Title":"Architecture","School":"University of the Philippines","Strand":"STEM","Category":"Arts & Design","Description":"Combine creative design and technical thinking to shape buildings and the spaces around us.","Careers":"architect designer urban planning construction art","Duration":"5 years","Icon":"\u2302","Color":"peach"},
-{"Title":"Hospitality Management","School":"University of the Philippines","Strand":"TVL","Category":"Hospitality & Tourism","Description":"Build the practical and leadership skills to manage hotels, events, and guest experiences.","Careers":"chef hotel event manager tourism restaurant","Duration":"4 years","Icon":"\u2733","Color":"mint"},
-{"Title":"Mechanical Engineering","School":"Mapúa University","Strand":"STEM","Category":"Engineering","Description":"Design, build, and improve the machines and systems that move the world forward.","Careers":"engineer robotics automotive manufacturing mathematics","Duration":"5 years","Icon":"\u2699","Color":"blue"},
-{"Title":"Communication","School":"University of the Philippines","Strand":"HUMSS","Category":"Arts & Design","Description":"Explore journalism, media production, public relations, and the power of clear storytelling.","Careers":"journalist writer media content creator public relations","Duration":"4 years","Icon":"\u2733","Color":"violet"},
-{"Title":"Education","School":"Philippine Normal University","Strand":"HUMSS","Category":"Education","Description":"Develop your teaching practice and help learners grow in a subject you care about.","Careers":"teacher educator school counselor tutor","Duration":"4 years","Icon":"\u270E","Color":"yellow"},
-{"Title":"Civil Engineering","School":"University of Santo Tomas","Strand":"STEM","Category":"Engineering","Description":"Plan and develop infrastructure like bridges, buildings, and reliable water systems.","Careers":"civil engineer construction structural design mathematics","Duration":"5 years","Icon":"\u2699","Color":"peach"},
-{"Title":"Agriculture","School":"Central Luzon State University","Strand":"AGRI-FISHERY","Category":"Agriculture & Environment","Description":"Explore sustainable food systems, crop science, and solutions for rural communities.","Careers":"agriculture farmer environmental scientist biology plants","Duration":"4 years","Icon":"\u273F","Color":"mint"},
-{"Title":"Political Science","School":"University of the Philippines","Strand":"GAS","Category":"Social Sciences","Description":"Explore government, public policy, and international relations while building skills in research and civic leadership.","Careers":"public service policy analyst diplomat lawyer government","Duration":"4 years","Icon":"\u00A7","Color":"violet"},
-{"Title":"Environmental Science","School":"Ateneo de Manila University","Strand":"GAS","Category":"Agriculture & Environment","Description":"Study ecosystems, climate, and sustainability to help communities respond to environmental challenges.","Careers":"environmental scientist conservation climate researcher sustainability","Duration":"4 years","Icon":"\u273F","Color":"mint"},
-{"Title":"Tourism Management","School":"University of the Philippines","Strand":"GAS","Category":"Hospitality & Tourism","Description":"Learn about tourism planning, destinations, and visitor experiences in a growing global industry.","Careers":"tourism officer travel consultant tour operator events","Duration":"4 years","Icon":"\u2733","Color":"peach"},
-{"Title":"Development Studies","School":"University of the Philippines","Strand":"GAS","Category":"Social Sciences","Description":"Understand social and economic change and learn to design programs that support communities.","Careers":"community development policy researcher NGO project officer","Duration":"4 years","Icon":"\u25C9","Color":"yellow"},
-{"Title":"Public Administration","School":"Pamantasan ng Lungsod ng Maynila","Strand":"GAS","Category":"Social Sciences","Description":"Prepare for public service by learning about government, public management, and community programs.","Careers":"public administrator government officer policy analyst community development","Duration":"4 years","Icon":"\u00A7","Color":"blue"},
-{"Title":"Tourism Management","School":"Polytechnic University of the Philippines","Strand":"GAS","Category":"Hospitality & Tourism","Description":"Study tourism planning and operations at PUP's Sta. Mesa campus in Manila.","Careers":"tourism officer travel consultant tour operator events","Duration":"4 years","Icon":"\u2733","Color":"peach"},
-{"Title":"Social Science Education","School":"Philippine Normal University","Strand":"GAS","Category":"Education","Description":"Build subject knowledge and teaching skills to educate learners in the social sciences.","Careers":"social studies teacher educator curriculum developer","Duration":"4 years","Icon":"\u270E","Color":"yellow"},
-{"Title":"Psychology","School":"Eulogio Amang Rodriguez Institute of Science and Technology","Strand":"GAS","Category":"Social Sciences","Description":"Explore human behavior and psychological principles at a public university in Manila.","Careers":"psychologist counselor human resources researcher","Duration":"4 years","Icon":"\u25C9","Color":"violet"},
-{"Title":"Entrepreneurship","School":"Technological University of the Philippines","Strand":"GAS","Category":"Business","Description":"Learn how to develop a business idea and manage a venture; TUP lists GAS among its preferred strands for this program.","Careers":"entrepreneur business owner product manager startup founder","Duration":"4 years","Icon":"\u20B1","Color":"yellow"}]
+[
+  {
+    "Id": 1,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Computer Science",
+    "Course_Code": "BSCS",
+    "Summary": "A program that focuses on the study of concepts and theories, algorithmic foundations, implementation and application of information and computing solutions.",
+    "Course_Description": "The Bachelor of Science in Computer Science (BSCS) is a four-year degree course, which focuses on the study of concepts and theories, algorithmic foundations, implementation and application of information and computing solutions.  This course leans toward mathematics and theory more than IT does. Coursework includes programming, discrete mathematics, data structures and algorithms, computer architecture, operating systems, database systems, software engineering, and theory of computation. Students build skills in writing and testing programs, designing algorithms, and solving problems with mathematical reasoning. The program suits students who like mathematics and logic and want to understand how software works from the ground up.",
+    "Category": "Technology",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "violet",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Software Engineer",
+      "Full-Stack Developer",
+      "Frontend Developer",
+      "Backend Developer",
+      "Mobile App Developer",
+      "Data Scientist",
+      "Data Engineer",
+      "Data Analyst",
+      "Machine Learning Engineer",
+      "AI Engineer",
+      "Cybersecurity Analyst",
+      "Security Engineer",
+      "Cloud Solutions Architect",
+      "DevOps Engineer",
+      "Site Reliability Engineer",
+      "Database Administrator",
+      "Systems Analyst",
+      "Network Engineer",
+      "QA / Test Automation Engineer",
+      "UI/UX Designer",
+      "Game Developer",
+      "Embedded Systems Engineer",
+      "Blockchain Developer",
+      "Technical Product Manager",
+      "IT Consultant",
+      "Computer Science Educator / Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "Polytechnic University of the Philippines",
+      "FEU Institute of Technology",
+      "Technological Institute of the Philippines",
+      "Asia Pacific College",
+      "University of San Carlos",
+      "University of San Jose-Recoletos",
+      "Silliman University",
+      "Mindanao State University - Iligan Institute of Technology",
+      "National University",
+      "University of the Philippines Cebu",
+      "iACADEMY",
+      "University of the East"
+    ]
+  },
+  {
+    "Id": 2,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Information Technology",
+    "Course_Code": "BSIT",
+    "Summary": "A practical program on building and maintaining the computer systems that organizations rely on, including networks, databases, websites, and applications.",
+    "Course_Description": "The Bachelor of Science in Information Technology (BSIT) is a four-year degree course, which focuses on building and maintaining the computer systems that organizations rely on, including networks, databases, websites, and applications. Coursework includes programming, computer networks, database management, web and mobile application development, operating systems, systems administration, and information security. Students build skills in building applications, configuring networks, managing databases, and giving technical support. The program suits students who prefer hands-on, practical work with computers over theory.",
+    "Category": "Technology",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "blue",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "IT Support Specialist",
+      "Help Desk Technician",
+      "Systems Administrator",
+      "Network Administrator",
+      "Network Engineer",
+      "Computer Network Architect",
+      "Cloud Engineer",
+      "Cloud Solutions Architect",
+      "Information Security Analyst",
+      "Cybersecurity Specialist",
+      "Penetration Tester",
+      "Database Administrator",
+      "Database Architect",
+      "Systems Analyst",
+      "Business Intelligence Analyst",
+      "Data Analyst",
+      "Web Developer",
+      "Web Administrator",
+      "Software Developer",
+      "Quality Assurance (QA) Analyst",
+      "DevOps Engineer",
+      "IT Project Manager",
+      "Information Technology Manager",
+      "ERP Consultant",
+      "IT Auditor",
+      "Technical Writer"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "Technological Institute of the Philippines",
+      "FEU Institute of Technology",
+      "Asia Pacific College",
+      "Polytechnic University of the Philippines",
+      "National University",
+      "University of the East",
+      "University of San Carlos",
+      "University of San Jose-Recoletos",
+      "Silliman University",
+      "Cebu Institute of Technology - University"
+    ]
+  },
+  {
+    "Id": 3,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Nursing",
+    "Course_Code": "BSN",
+    "Summary": "Prepare for a hands-on career caring for patients and supporting healthier communities.",
+    "Course_Description": "The Bachelor of Science in Nursing (BSN) is a four-year degree course, which prepares students to care for patients. Lectures are paired with supervised practice in hospitals and communities, which make up a large part of the program. Coursework includes anatomy and physiology; microbiology; pharmacology; health assessment; fundamentals of nursing; care of adults, mothers, children, and mental health patients; community health nursing; and nursing leadership. Students build skills in patient assessment, medication administration, clinical procedures, and communicating with patients and families. Graduates may take the Philippine Nursing Licensure Examination, given by the PRC. The program suits caring students who can handle long shifts and stay calm in stressful situations.",
+    "Category": "Health & Medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Registered Nurse (RN)",
+      "Certified Nursing Assistant (CNA)",
+      "Licensed Practical Nurse (LPN) / Licensed Vocational Nurse (LVN)",
+      "Nurse Practitioner (NP)",
+      "Certified Registered Nurse Anesthetist (CRNA)",
+      "Certified Nurse-Midwife (CNM)",
+      "Clinical Nurse Specialist (CNS)",
+      "Emergency Room (ER) Nurse",
+      "Intensive Care Unit (ICU) / Critical Care Nurse",
+      "Operating Room (OR) / Perioperative Nurse",
+      "Medical-Surgical Nurse",
+      "Pediatric Nurse",
+      "Neonatal Intensive Care Unit (NICU) Nurse",
+      "Labor and Delivery Nurse",
+      "Oncology Nurse",
+      "Cardiac Care Nurse",
+      "Geriatric Nurse",
+      "Psychiatric / Mental Health Nurse",
+      "Orthopedic Nurse",
+      "Dialysis Nurse",
+      "Travel Nurse",
+      "Public Health / Community Health Nurse",
+      "School Nurse",
+      "Home Health Nurse",
+      "Occupational Health Nurse",
+      "Forensic Nurse",
+      "Military Nurse",
+      "Nurse Educator",
+      "Nurse Researcher",
+      "Nurse Informatics Specialist",
+      "Legal Nurse Consultant",
+      "Nurse Case Manager",
+      "Nurse Administrator / Chief Nursing Officer (CNO)"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "West Visayas State University",
+      "Saint Louis University",
+      "Silliman University",
+      "Cebu Normal University",
+      "Xavier University - Ateneo de Cagayan",
+      "Trinity University of Asia",
+      "De La Salle Medical and Health Sciences Institute",
+      "University of the East Ramon Magsaysay Memorial Medical Center",
+      "St. Paul University Manila",
+      "St. Paul University Dumaguete",
+      "St. Paul University Tuguegarao",
+      "Far Eastern University",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Cebu Doctors' University",
+      "Velez College",
+      "Bicol University",
+      "Angeles University Foundation",
+      "Central Mindanao University",
+      "San Pedro College"
+    ]
+  },
+  {
+    "Id": 4,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Psychology",
+    "Course_Code": "BSPsych",
+    "Summary": "Understand human behavior and develop the skills to support people and organizations.",
+    "Course_Description": "The Bachelor of Science in Psychology (BSPsych) is a four-year degree course, which focuses on human behavior and mental processes. Students learn how psychologists study people through research, testing, and observation. Some schools offer it as a Bachelor of Arts. Coursework includes general psychology, developmental psychology, abnormal psychology, social psychology, experimental psychology, psychological statistics, and psychological assessment. Students build skills in research and data analysis, interviewing, test administration, and critical thinking about human behavior. Graduates of the Bachelor of Science program may take the Psychometrician Licensure Examination, given by the PRC. Practice as a psychologist requires further study. The program suits students curious about why people think and act as they do.",
+    "Category": "Social Sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "peach",
+    "Strand": [
+      "STEM",
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Clinical Psychologist",
+      "Counseling Psychologist",
+      "Licensed Psychometrician",
+      "School Psychologist",
+      "Guidance Counselor",
+      "Educational Psychologist",
+      "Industrial-Organizational Psychologist",
+      "Human Resources Specialist",
+      "Recruitment Coordinator",
+      "Training and Development Officer",
+      "Forensic Psychologist",
+      "Neuropsychologist",
+      "Developmental Psychologist",
+      "Health Psychologist",
+      "Sports Psychologist",
+      "Community Psychologist",
+      "Behavioral Therapist",
+      "Marriage and Family Therapist",
+      "Rehabilitation Counselor",
+      "Career Counselor",
+      "UX Researcher",
+      "Market Research Analyst",
+      "Consumer Behavior Specialist",
+      "Social Worker",
+      "Mental Health Case Manager",
+      "Psychology Professor / Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "University of the Philippines Manila",
+      "Saint Louis University",
+      "Silliman University",
+      "Ateneo de Davao University",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Polytechnic University of the Philippines",
+      "Far Eastern University",
+      "Miriam College",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Ateneo de Naga University",
+      "San Pedro College",
+      "Philippine Normal University",
+      "University of the Philippines Los Baños",
+      "West Visayas State University",
+      "Angeles University Foundation"
+    ]
+  },
+  {
+    "Id": 5,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Accountancy",
+    "Course_Code": "BSA",
+    "Summary": "A program centered on the accounting information that organizations use internally for budgeting, cost control, and planning.",
+    "Course_Description": "The Bachelor of Science in Management Accounting (BSMA) is a four-year degree course, which focuses on the accounting information that organizations use internally for budgeting, cost control, and planning. It places less emphasis on outside financial reporting than Accountancy does. Coursework includes cost accounting, managerial accounting, budgeting, financial management, performance measurement, business law, and taxation. Students build skills in cost analysis, budget preparation, interpreting data for management decisions, and business reporting. The program suits students who like numbers and want to learn how a business plans and controls its spending.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "yellow",
+    "Strand": [
+      "ABM"
+    ],
+    "Careers": [
+      "Certified Public Accountant (CPA)",
+      "External Auditor",
+      "Internal Auditor",
+      "Tax Accountant",
+      "Tax Consultant",
+      "Forensic Accountant",
+      "Management Accountant",
+      "Cost Accountant",
+      "Financial Accountant",
+      "Staff Accountant",
+      "General Ledger Accountant",
+      "Accounting Clerk",
+      "Bookkeeper",
+      "Payroll Specialist",
+      "Accounts Payable / Receivable Specialist",
+      "Financial Analyst",
+      "Budget Analyst",
+      "Credit Analyst",
+      "Risk Analyst",
+      "Compliance Officer",
+      "Financial Examiner",
+      "Revenue Officer",
+      "Controller",
+      "Chief Financial Officer (CFO)",
+      "Chief Accounting Officer (CAO)",
+      "Treasurer",
+      "Financial Advisor",
+      "Investment Banker",
+      "Accounting Information Systems (AIS) Auditor",
+      "Accountancy Educator / Professor"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "Polytechnic University of the Philippines",
+      "University of San Carlos",
+      "Far Eastern University",
+      "University of the East",
+      "University of San Jose-Recoletos",
+      "University of the Philippines Visayas",
+      "University of the Philippines Los Baños",
+      "University of St. La Salle",
+      "Holy Angel University",
+      "Ateneo de Davao University",
+      "Ateneo de Zamboanga University",
+      "Ateneo de Naga University",
+      "Bicol University",
+      "Saint Louis University",
+      "University of the Cordilleras",
+      "Kingfisher School of Business and Finance",
+      "Adventist University of the Philippines",
+      "De La Salle University - Dasmariñas",
+      "Pamantasan ng Lungsod ng Maynila",
+      "San Beda University"
+    ]
+  },
+  {
+    "Id": 6,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Architecture",
+    "Course_Code": "BSArch",
+    "Summary": "Combine creative design and technical thinking to shape buildings and the spaces around us.",
+    "Course_Description": "The Bachelor of Science in Architecture (BSArch) is a five-year degree course, which focuses on the design of buildings and their surroundings. Students spend much of their time in design studios, supported by subjects in building technology, history, and structures. Coursework includes architectural design studios, history and theory of architecture, building technology and materials, structural design, building utilities, site planning, and architectural practice and the National Building Code. Students build skills in design thinking, freehand and digital drawing, model building, and presenting design work. Graduates may take the Architect Licensure Examination, given by the PRC. The program suits students who combine creativity with technical and mathematical ability and can handle long hours of studio work.",
+    "Category": "Arts & Design",
+    "Duration": "5 years",
+    "Icon": "⌂",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Residential Architect",
+      "Commercial Architect",
+      "Industrial Architect",
+      "Healthcare Architect",
+      "Institutional Architect",
+      "Landscape Architect",
+      "Urban Planner",
+      "Urban Designer",
+      "Interior Architect",
+      "Interior Designer",
+      "Restoration / Historic Preservation Architect",
+      "Sustainable / Green Building Architect",
+      "Forensic Architect",
+      "Naval Architect",
+      "Lighting Architect",
+      "Architectural Designer",
+      "Project Architect",
+      "Technical Architect",
+      "Architectural Engineer",
+      "BIM / Design Technology Manager",
+      "CAD Drafter / Architectural Technologist",
+      "3D Architectural Visualizer",
+      "Specifications Writer",
+      "Construction Project Manager",
+      "Site Manager",
+      "Building Inspector",
+      "Real Estate Developer",
+      "Industrial Designer",
+      "Production / Set Designer",
+      "Architectural Historian",
+      "Architecture Professor / Educator"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "Mapúa University",
+      "Polytechnic University of the Philippines",
+      "Technological University of the Philippines",
+      "Far Eastern University",
+      "De La Salle-College of Saint Benilde",
+      "Technological Institute of the Philippines",
+      "Adamson University",
+      "National University",
+      "University of the East",
+      "Saint Louis University",
+      "University of San Carlos",
+      "Ateneo de Davao University",
+      "Bicol University",
+      "Batangas State University",
+      "University of Mindanao",
+      "University of San Agustin",
+      "University of Baguio",
+      "Pamantasan ng Lungsod ng Maynila"
+    ]
+  },
+  {
+    "Id": 7,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Hospitality Management",
+    "Course_Code": "BSHM",
+    "Summary": "A program on running hotels, restaurants, and related services, with a strong emphasis on customer service and practical training.",
+    "Course_Description": "The Bachelor of Science in Hospitality Management (BSHM) is a four-year degree course, which focuses on running hotels, restaurants, and related services, with a strong emphasis on customer service and practical training. Coursework includes food and beverage service, kitchen operations, front office and housekeeping, hospitality marketing, hospitality law, events management, and tourism basics. Students build skills in customer service, food handling, team supervision, and attention to guest needs. The program takes 4 years, including on-the-job training in hotels, restaurants, or similar establishments. The program suits friendly, adaptable students who are comfortable with irregular hours.",
+    "Category": "Hospitality & Tourism",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "mint",
+    "Strand": [
+      "ABM",
+      "TVL"
+    ],
+    "Careers": [
+      "Hotel General Manager",
+      "Assistant Hotel General Manager",
+      "Resort Manager",
+      "Front Office Manager",
+      "Rooms Division Manager",
+      "Guest Relations Manager",
+      "Guest Experience Manager",
+      "Concierge Supervisor",
+      "Executive Housekeeper",
+      "Director of Housekeeping",
+      "Food and Beverage Director",
+      "Restaurant Manager",
+      "Catering Manager",
+      "Banquet Manager",
+      "Executive Chef",
+      "Sommelier",
+      "Cafe Manager",
+      "Event Planner",
+      "Conference Center Manager",
+      "Wedding Coordinator",
+      "Travel Agent",
+      "Tour Manager",
+      "Cruise Director",
+      "Flight Attendant",
+      "Spa Director",
+      "Casino Host",
+      "Theme Park Manager",
+      "Hotel Sales Coordinator",
+      "Revenue Manager",
+      "Hospitality Consultant",
+      "Hospitality Entrepreneur"
+    ],
+    "Colleges": [
+      "De La Salle-College of Saint Benilde",
+      "University of Santo Tomas",
+      "Lyceum of the Philippines University",
+      "University of the Philippines Diliman",
+      "Enderun Colleges",
+      "Centro Escolar University",
+      "Philippine Women's University",
+      "University of San Carlos",
+      "Far Eastern University",
+      "Polytechnic University of the Philippines",
+      "Our Lady of Fatima University",
+      "Mapúa Malayan Colleges Laguna",
+      "University of Cebu",
+      "University of Mindanao",
+      "Central Philippine University"
+    ]
+  },
+  {
+    "Id": 8,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Mechanical Engineering",
+    "Course_Code": "BSME",
+    "Summary": "A program on designing, building, and operating machines and mechanical systems such as engines, power plants, and air-conditioning systems.",
+    "Course_Description": "The Bachelor of Science in Mechanical Engineering (BSME) is generally a four-year degree course, which focuses on designing, building, and operating machines and mechanical systems such as engines, power plants, and air-conditioning systems. Coursework includes thermodynamics, fluid mechanics, heat transfer, machine design, mechanics of materials, power plant engineering, refrigeration and air conditioning, and manufacturing processes. Students build skills in machine and system design, problem-solving with mathematics and physics, computer-aided drafting, and equipment evaluation. Graduates may take the Mechanical Engineer Licensure Examination, given by the PRC. The program suits students who like understanding how machines work and are strong in physics and mathematics.",
+    "Category": "Engineering",
+    "Duration": "5 years",
+    "Icon": "⚙",
+    "Color": "blue",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Mechanical Design Engineer",
+      "Manufacturing Engineer",
+      "Automotive Engineer",
+      "Aerospace Engineer",
+      "Robotics Engineer",
+      "Mechatronics Engineer",
+      "HVAC Engineer",
+      "Energy Systems Engineer",
+      "Thermal Engineer",
+      "Piping Engineer",
+      "Maintenance Engineer",
+      "Reliability Engineer",
+      "Quality Assurance / Quality Control (QA/QC) Engineer",
+      "Process Engineer",
+      "Project Engineer",
+      "Controls and Instrumentation Engineer",
+      "Rotating Equipment Engineer",
+      "Additive Manufacturing (3D Printing) Engineer",
+      "Biomedical Mechanical Engineer",
+      "Marine Engineer",
+      "Materials Engineer",
+      "Tooling Engineer",
+      "Applications Engineer",
+      "Technical Sales Engineer",
+      "Engineering Project Manager"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "De La Salle University Manila",
+      "Mapúa University",
+      "Batangas State University",
+      "Mindanao State University - Iligan Institute of Technology",
+      "University of Santo Tomas",
+      "Technological University of the Philippines",
+      "Technological Institute of the Philippines",
+      "Polytechnic University of the Philippines",
+      "Saint Louis University",
+      "University of San Carlos",
+      "Adamson University",
+      "University of the Philippines Los Baños",
+      "Bicol University",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Mindanao State University - General Santos City",
+      "Bulacan State University",
+      "Central Luzon State University",
+      "University of Mindanao",
+      "FEU Institute of Technology"
+    ]
+  },
+  {
+    "Id": 9,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Communication",
+    "Course_Code": "ABComm",
+    "Summary": "Explore journalism, media production, public relations, and the power of clear storytelling.",
+    "Course_Description": "The Bachelor of Arts in Communication (ABComm) is a four-year degree course, which focuses on how messages are created and shared through media and between people. Students combine theory with writing and media production. Coursework includes communication theory, media and society, writing for media, public relations, communication research, and media production. Students build skills in writing for different audiences, public speaking, media production, and communication planning. The program suits students who express themselves well and are interested in media and public messages.",
+    "Category": "Arts & Design",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Public Relations Specialist",
+      "Corporate Communications Manager",
+      "Internal Communications Specialist",
+      "Social Media Manager",
+      "Content Strategist",
+      "Copywriter",
+      "SEO Content Writer",
+      "Technical Writer",
+      "Journalist",
+      "News Reporter",
+      "Managing Editor",
+      "Broadcast Producer",
+      "Radio/TV Announcer",
+      "Brand Strategist",
+      "Brand Manager",
+      "Marketing Coordinator",
+      "Digital Marketing Specialist",
+      "Media Planner",
+      "Advertising Account Executive",
+      "Speechwriter",
+      "Crisis Communications Specialist",
+      "Event Coordinator",
+      "Community Manager",
+      "Human Resources Specialist",
+      "Political Campaign Strategist",
+      "Communication Educator / Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "Polytechnic University of the Philippines",
+      "Miriam College",
+      "Far Eastern University",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Lyceum of the Philippines University",
+      "University of Asia and the Pacific",
+      "Mapúa University",
+      "Colegio de San Juan de Letran",
+      "Adamson University",
+      "University of San Carlos",
+      "University of San Jose-Recoletos",
+      "Silliman University",
+      "West Visayas State University",
+      "Visayas State University",
+      "Saint Louis University",
+      "Xavier University - Ateneo de Cagayan",
+      "Central Luzon State University"
+    ]
+  },
+  {
+    "Id": 10,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Civil Engineering",
+    "Course_Code": "BSCE",
+    "Summary": "Plan and develop infrastructure like bridges, buildings, and reliable water systems.",
+    "Course_Description": "The Bachelor of Science in Civil Engineering (BSCE) is generally a four-year degree course, which focuses on the planning, design, and construction of buildings, bridges, roads, and water systems. It relies heavily on mathematics and physics and combines classroom work with site and laboratory exposure. Coursework includes engineering mechanics, strength of materials, structural analysis and design, soil mechanics, fluid mechanics and hydraulics, transportation engineering, surveying, and construction methods. Students build skills in structural analysis, technical drawing, use of design software, and cost estimating. Graduates may take the Civil Engineer Licensure Examination, given by the PRC. The program suits students who do well in mathematics and physics and are interested in how large structures are designed and built.",
+    "Category": "Engineering",
+    "Duration": "5 years",
+    "Icon": "⚙",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Structural Engineer",
+      "Site Engineer",
+      "Project Engineer",
+      "Construction Engineer",
+      "Construction Manager",
+      "Geotechnical Engineer",
+      "Transportation Engineer",
+      "Water Resources Engineer",
+      "Environmental Engineer",
+      "BIM and Digital Construction Engineer",
+      "Quality Control (QC) / Quality Assurance (QA) Engineer",
+      "Quantity Surveyor",
+      "Cost Estimator",
+      "Planning and Scheduling Engineer",
+      "Office Engineer",
+      "Design Engineer",
+      "Coastal and Offshore Engineer",
+      "Urban Planner",
+      "Sustainability and Climate Resilience Engineer",
+      "Surveying Engineer / Land Surveyor",
+      "Materials Engineer",
+      "Hydraulic Engineer",
+      "Earthquake / Seismic Engineer",
+      "Municipal / Public Works Engineer",
+      "Civil Engineering Consultant",
+      "Civil Engineering Educator / Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "De La Salle University Manila",
+      "Mapúa University",
+      "University of the Philippines Los Baños",
+      "University of Santo Tomas",
+      "Technological Institute of the Philippines",
+      "Technological University of the Philippines",
+      "Polytechnic University of the Philippines",
+      "FEU Institute of Technology",
+      "Adamson University",
+      "Mindanao State University - Iligan Institute of Technology",
+      "University of San Carlos",
+      "Cebu Institute of Technology - University",
+      "Saint Louis University",
+      "Batangas State University",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Central Philippine University",
+      "Xavier University - Ateneo de Cagayan",
+      "Silliman University",
+      "Holy Angel University"
+    ]
+  },
+  {
+    "Id": 11,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Agriculture",
+    "Course_Code": "BSAgri",
+    "Summary": "Explore sustainable food systems, crop science, and solutions for rural communities.",
+    "Course_Description": "The Bachelor of Science in Agriculture (BSAgri) is a four-year degree course, which focuses on growing crops and raising animals. Students learn the science behind production and the management of a farm, with practical work in fields and laboratories. Most schools ask students to choose a major, such as Crop Science, Animal Science, or Soil Science. Coursework includes crop science, animal science, soil science, plant protection, agricultural economics, farm management, and agricultural extension. Students build skills in crop and livestock production, soil and pest management, and farm planning. Graduates may take the Agriculturist Licensure Examination, given by the PRC. The program suits students interested in farming and food production who are willing to do outdoor, hands-on work.",
+    "Category": "Agriculture & Environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "mint",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Agriculturist",
+      "Agronomist",
+      "Agricultural Engineer",
+      "Agricultural and Biosystems Engineer",
+      "Farm Manager",
+      "Crop Manager",
+      "Horticulturist",
+      "Botanist",
+      "Soil Scientist",
+      "Plant Pathologist",
+      "Entomologist",
+      "Animal Scientist",
+      "Livestock Manager",
+      "Veterinarian",
+      "Aquaculture Specialist",
+      "Fishery Technician",
+      "Food Scientist",
+      "Food Technologist",
+      "Agribusiness Manager",
+      "Agricultural Economist",
+      "Agricultural Extension Officer",
+      "Agricultural Inspector",
+      "Agricultural Technician",
+      "Agricultural Equipment Technician",
+      "Irrigation Specialist",
+      "Precision Agriculture Specialist",
+      "Environmental Scientist",
+      "Forester",
+      "Feedmill Manager",
+      "Agricultural Sales Representative"
+    ],
+    "Colleges": [
+      "University of the Philippines Los Baños",
+      "Central Luzon State University",
+      "Visayas State University",
+      "Benguet State University",
+      "Central Mindanao University",
+      "University of Southern Mindanao",
+      "Central Bicol State University of Agriculture",
+      "University of Southeastern Philippines",
+      "Central Philippine University",
+      "Isabela State University",
+      "Mariano Marcos State University",
+      "Pampanga State Agricultural University",
+      "Tarlac Agricultural University",
+      "Cavite State University",
+      "Nueva Vizcaya State University",
+      "Don Mariano Marcos Memorial State University",
+      "Xavier University - Ateneo de Cagayan",
+      "Mindanao State University - Marawi",
+      "Mindanao State University - General Santos",
+      "Capiz State University",
+      "Aklan State University"
+    ]
+  },
+  {
+    "Id": 12,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Political Science",
+    "Course_Code": "ABPolSci",
+    "Summary": "A program on government, political systems, and public policy, with emphasis on the Philippine political system and constitutional principles.",
+    "Course_Description": "The Bachelor of Arts in Political Science (ABPolSci) is a four-year degree course, which focuses on government, political systems, and public policy, with emphasis on the Philippine political system and constitutional principles. Coursework includes political theory, comparative politics, Philippine government and politics, international relations, public policy, and research methods. Students build skills in analyzing political systems and policies, argument, and research and writing. The program suits students who follow public affairs closely and enjoy debate. It is also a common preparation for law.",
+    "Category": "Social Sciences",
+    "Duration": "4 years",
+    "Icon": "§",
+    "Color": "violet",
+    "Strand": [
+      "GAS"
+    ],
+    "Careers": [
+      "Political Scientist",
+      "Policy Analyst",
+      "Political Analyst",
+      "Legislative Aide / Congressional Staffer",
+      "Campaign Manager",
+      "Political Consultant",
+      "Lobbyist",
+      "Diplomat / Foreign Service Officer",
+      "Intelligence Analyst",
+      "Public Administrator",
+      "City / Urban Planner",
+      "Lawyer",
+      "Paralegal / Legal Assistant",
+      "Public Relations Specialist",
+      "Government Relations Officer",
+      "Communications Director",
+      "Political Journalist",
+      "Survey Researcher / Pollster",
+      "Nonprofit Program Manager",
+      "Community Organizer / Social Advocate",
+      "Corporate Social Responsibility (CSR) Manager",
+      "Management Analyst",
+      "Civil Service Officer",
+      "Political Science Professor / Educator"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "University of the Philippines Manila",
+      "University of the Philippines Los Baños",
+      "University of the Philippines Visayas",
+      "University of the Philippines Cebu",
+      "University of the Philippines Baguio",
+      "Polytechnic University of the Philippines",
+      "San Beda University",
+      "Lyceum of the Philippines University",
+      "Far Eastern University",
+      "University of San Carlos",
+      "Silliman University",
+      "Xavier University - Ateneo de Cagayan",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Pamantasan ng Lungsod ng Maynila"
+    ]
+  },
+  {
+    "Id": 13,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Environmental Science",
+    "Course_Code": "BSES",
+    "Summary": "Study ecosystems, climate, and sustainability to help communities respond to environmental challenges.",
+    "Course_Description": "The Bachelor of Science in Environmental Science (BSES) is a four-year degree course, which focuses on the relationship between human activity and the natural environment, including pollution, resource use, and environmental protection. Coursework includes ecology, environmental chemistry, pollution control, environmental impact assessment, natural resource management, environmental law, and geographic information systems. Students build skills in environmental sampling, impact assessment, data analysis, and report writing. The program suits students who care about environmental problems and want a science-based approach to solving them.",
+    "Category": "Agriculture & Environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "mint",
+    "Strand": [
+      "STEM",
+      "GAS"
+    ],
+    "Careers": [
+      "Environmental Scientist",
+      "Environmental Engineer",
+      "Ecologist",
+      "Conservation Scientist",
+      "Environmental Consultant",
+      "Wildlife Biologist",
+      "Marine Biologist",
+      "Hydrologist",
+      "Hydrogeologist",
+      "Geoscientist",
+      "Environmental Geologist",
+      "Soil Scientist",
+      "Forester",
+      "Agronomist",
+      "Climatologist",
+      "Atmospheric Scientist",
+      "Climate Change Analyst",
+      "Geographic Information System (GIS) Specialist",
+      "Environmental Health Officer",
+      "Environmental Compliance Specialist",
+      "Pollution Control Officer",
+      "Sustainability Specialist",
+      "Renewable Energy Engineer",
+      "Energy Analyst",
+      "Urban and Regional Planner",
+      "Environmental Policy Analyst",
+      "Environmental Lawyer",
+      "Environmental Technician",
+      "Environmental Educator"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "University of the Philippines Cebu",
+      "University of the Philippines Visayas",
+      "University of the Philippines Baguio",
+      "Central Mindanao University",
+      "Central Luzon State University",
+      "University of San Carlos",
+      "Silliman University",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Mapúa University",
+      "Miriam College",
+      "Visayas State University",
+      "Benguet State University",
+      "Mariano Marcos State University",
+      "Caraga State University",
+      "Bicol University"
+    ]
+  },
+  {
+    "Id": 14,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Tourism Management",
+    "Course_Code": "BSTM",
+    "Summary": "A program on the tourism sector, including planning destinations, running tours, and understanding how tourism affects culture and the environment.",
+    "Course_Description": "The Bachelor of Science in Tourism Management (BSTM) is a four-year degree course, which focuses on the tourism sector, including planning destinations, running tours, and understanding how tourism affects culture and the environment. Coursework includes tourism planning and development, tour operations, travel and tour services, cultural and heritage tourism, tourism policy, and sustainable tourism. Students build skills in planning tours and itineraries, customer service, and presenting destinations to visitors. The program takes 4 years, including on-the-job training. The program suits students who enjoy meeting people and are interested in places and cultures.",
+    "Category": "Hospitality & Tourism",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "peach",
+    "Strand": [
+      "ABM",
+      "TVL",
+      "GAS"
+    ],
+    "Careers": [
+      "Travel Consultant",
+      "Travel Agent",
+      "Tour Manager",
+      "Tour Guide",
+      "Tour Operator",
+      "Destination Manager",
+      "Tourism Officer",
+      "Flight Attendant",
+      "Airline Ground Crew",
+      "Airport Manager",
+      "Reservations and Ticketing Agent",
+      "Cruise Director",
+      "Cruise Ship Staff",
+      "Hotel Manager",
+      "Front Office Manager",
+      "Resort Operations Manager",
+      "Guest Relations Manager",
+      "Concierge",
+      "Event Coordinator",
+      "MICE (Meetings, Incentives, Conferences, and Exhibitions) Planner",
+      "Travel Product Manager",
+      "Corporate Travel Manager",
+      "Tourism Marketing Specialist",
+      "Public Relations Manager",
+      "Eco-Tourism Specialist",
+      "Sustainable Tourism Consultant",
+      "Food and Beverage Manager",
+      "Restaurant Manager",
+      "Leisure and Recreation Manager",
+      "Tourism Educator / Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "De La Salle-College of Saint Benilde",
+      "Lyceum of the Philippines University - Manila",
+      "Lyceum of the Philippines University - Batangas",
+      "Enderun Colleges",
+      "Far Eastern University",
+      "University of San Carlos",
+      "Miriam College",
+      "De La Salle University - Dasmariñas",
+      "University of the Cordilleras",
+      "Central Philippine University",
+      "Our Lady of Fatima University",
+      "National University",
+      "University of Perpetual Help System DALTA",
+      "Southville International School and Colleges",
+      "World Citi Colleges"
+    ]
+  },
+  {
+    "Id": 15,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Development Studies",
+    "Course_Code": "BADS",
+    "Summary": "A program on poverty, inequality, and community development, with training in planning, evaluating, and researching development projects.",
+    "Course_Description": "The Bachelor of Science in Development Studies (BSDevStud) is a four-year degree course, which focuses on poverty, inequality, and community development, with training in planning, evaluating, and researching development projects. Coursework includes development theories, poverty and inequality, community development, project planning and evaluation, social research, and rural and urban development. Students build skills in community assessment, project design, and evaluating development programs. The program suits students who want to understand and address poverty and inequality at the community level.",
+    "Category": "Social Sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Development Officer",
+      "Policy Analyst",
+      "Program Coordinator",
+      "Project Manager (NGO / Non-Profit)",
+      "Monitoring and Evaluation (M&E) Specialist",
+      "Community Development Worker",
+      "Social Researcher",
+      "Humanitarian Aid Worker",
+      "International Development Consultant",
+      "Urban and Regional Planner",
+      "Corporate Social Responsibility (CSR) Specialist",
+      "Public Affairs Specialist",
+      "Sustainability Consultant",
+      "Grant Writer",
+      "Microfinance Officer",
+      "Environmental Policy Analyst",
+      "Gender and Development (GAD) Specialist",
+      "Foreign Service Officer",
+      "Disaster Risk Reduction and Management (DRRM) Officer",
+      "Public Health Program Coordinator",
+      "Advocacy and Communications Officer",
+      "Economist (Development)",
+      "Academic / University Lecturer"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "University of Santo Tomas",
+      "Asian Institute of Management",
+      "University of the Philippines Open University",
+      "Pangasinan State University",
+      "Western Mindanao State University"
+    ]
+  },
+  {
+    "Id": 16,
+    "Degree": "Bachelor of",
+    "Course_Name": "Public Administration",
+    "Course_Code": "BPA",
+    "Summary": "A program on managing government offices and public services, including policy, local governance, and public budgets.",
+    "Course_Description": "The Bachelor of Public Administration (BPA) is a four-year degree course, which focuses on managing government offices and public services, including policy, local governance, and public budgets. Coursework includes public administration theory, public policy, local governance, public finance and budgeting, administrative law, and human resource management in government. Students build skills in policy analysis, budgeting, planning public programs, and understanding government processes. The program suits students who want to understand how government offices and services are run.",
+    "Category": "Social Sciences",
+    "Duration": "4 years",
+    "Icon": "§",
+    "Color": "blue",
+    "Strand": [
+      "ABM",
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Administrative Officer",
+      "Administrative Assistant",
+      "Policy Analyst",
+      "Planning Officer",
+      "Budget Officer",
+      "Human Resource Management Officer",
+      "Project Development Officer",
+      "City or Municipal Administrator",
+      "Bureau or Regional Director",
+      "Division Chief",
+      "Executive Assistant",
+      "Government Relations Associate",
+      "Liaison Officer",
+      "Foreign Service Staff Officer",
+      "Labor and Employment Officer",
+      "Social Welfare Assistant",
+      "Management and Audit Officer",
+      "Public Affairs Specialist",
+      "Program Evaluator",
+      "Urban and Regional Planner",
+      "Procurement Officer",
+      "Legislative Staff Officer",
+      "Community Development Officer",
+      "Non-Profit / NGO Program Manager",
+      "Public Policy Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "Polytechnic University of the Philippines",
+      "University of the Philippines Los Baños",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Silliman University",
+      "University of San Carlos",
+      "Central Philippine University",
+      "Western Mindanao State University",
+      "Tarlac State University",
+      "Bukidnon State University",
+      "University of the Philippines Open University"
+    ]
+  },
+  {
+    "Id": 17,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Entrepreneurship",
+    "Course_Code": "BSEntrep",
+    "Summary": "A program on starting, financing, and running a business.",
+    "Course_Description": "The Bachelor of Science in Entrepreneurship (BSEntrep) is a four-year degree course, which focuses on starting, financing, and running a business. Students learn how to find an opportunity, test an idea, and manage a small enterprise, and they usually prepare a working business plan. Coursework includes opportunity recognition, business plan development, small business management, entrepreneurial marketing, financial management, and business ethics. Students build skills in evaluating business ideas, budgeting, selling, and assessing risk. The program suits students who intend to start their own venture or continue a family business.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "yellow",
+    "Strand": [
+      "GAS"
+    ],
+    "Careers": [
+      "Startup Founder",
+      "Small Business Owner",
+      "Serial Entrepreneur",
+      "Social Entrepreneur",
+      "Technopreneur",
+      "Franchisee",
+      "E-commerce Store Owner",
+      "Freelancer / Independent Contractor",
+      "Business Consultant",
+      "Management Analyst",
+      "Business Development Manager",
+      "Sales Manager",
+      "Marketing Director",
+      "Product Manager",
+      "Project Manager",
+      "Operations Manager",
+      "Research and Development (R&D) Director",
+      "Financial Advisor",
+      "Financial Analyst",
+      "Venture Capitalist / Angel Investor",
+      "Corporate Intrapreneur",
+      "Talent Recruiter",
+      "Fundraiser",
+      "Business Reporter",
+      "Business Educator"
+    ],
+    "Colleges": [
+      "De La Salle University Manila",
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "University of Santo Tomas",
+      "Asian Institute of Management",
+      "University of Asia and the Pacific",
+      "Miriam College",
+      "Enderun Colleges",
+      "Lyceum of the Philippines University",
+      "De La Salle University - Dasmariñas",
+      "San Beda University",
+      "Mapúa University",
+      "Centro Escolar University",
+      "National University",
+      "Polytechnic University of the Philippines",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Holy Angel University"
+    ]
+  },
+  {
+    "Id": 18,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Legal Management",
+    "Course_Code": "BSLM",
+    "Summary": "A program that joins business subjects with an introduction to law. Students study contracts, obligations, and legal procedure. It is often chosen by students planning to study law, but it is not required for law school.",
+    "Course_Description": "The Bachelor of Science in Legal Management (BSLM) is a four-year degree course, which joins business subjects with an introduction to law. Students study contracts, obligations, and legal procedure. It is often chosen by students planning to study law, but it is not required for law school. Coursework includes introduction to law, obligations and contracts, persons and family relations, property, corporation law, legal research and writing, and accounting and management. Students build skills in legal reading and research, logical argument, and clear writing. The program suits students curious about how laws work in business who enjoy reading and reasoning.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "yellow",
+    "Strand": [
+      "ABM",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Paralegal",
+      "Legal researcher",
+      "Compliance officer",
+      "Contracts administrator",
+      "Corporate legal staff"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 19,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Business Administration",
+    "Course_Code": "BSBA",
+    "Summary": "A general business degree that shows how companies are organized, financed, marketed, and managed.",
+    "Course_Description": "The Bachelor of Science in Business Administration (BSBA) is a four-year degree course, which shows how companies are organized, financed, marketed, and managed. Students choose a major, such as Marketing, Financial Management, Human Resource Management, or Operations Management, to focus their later years. Coursework includes principles of management, financial accounting, marketing management, business law and taxation, economics, operations management, and strategic management. Students build skills in business planning, financial analysis, decision-making, and communication. The program suits students interested in how organizations run who want a broad foundation before choosing a specialization.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "yellow",
+    "Strand": [
+      "ABM",
+      "GAS"
+    ],
+    "Careers": [
+      "finance",
+      "human resources",
+      "marketing"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 20,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Management Accounting",
+    "Course_Code": "BSMA",
+    "Summary": "A program centered on the accounting information that organizations use internally for budgeting, cost control, and planning.",
+    "Course_Description": "The Bachelor of Science in Management Accounting (BSMA) is a four-year degree course, which focuses on the accounting information that organizations use internally for budgeting, cost control, and planning. It places less emphasis on outside financial reporting than Accountancy does. Coursework includes cost accounting, managerial accounting, budgeting, financial management, performance measurement, business law, and taxation. Students build skills in cost analysis, budget preparation, interpreting data for management decisions, and business reporting. The program suits students who like numbers and want to learn how a business plans and controls its spending.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "yellow",
+    "Strand": [
+      "ABM"
+    ],
+    "Careers": [
+      "Management accountant",
+      "Cost accountant",
+      "Budget analyst",
+      "Financial analyst",
+      "Finance officer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 21,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Internal Auditing",
+    "Course_Code": "BSIA",
+    "Summary": "A program on how organizations check that their operations, records, and controls are accurate and reliable.",
+    "Course_Description": "The Bachelor of Science in Internal Auditing (BSIA) is a four-year degree course, which focuses on how organizations check that their operations, records, and controls are accurate and reliable. Students study audit methods, risk, and governance. Coursework includes auditing theory and practice, internal control, risk management, corporate governance, fraud awareness, information systems auditing, and financial accounting. Students build skills in objectivity, analytical thinking, risk assessment, and audit report writing. The program suits careful students who like checking how things work and are comfortable asking questions about procedures.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "violet",
+    "Strand": [
+      "ABM"
+    ],
+    "Careers": [
+      "Internal auditor",
+      "Risk analyst",
+      "Compliance officer",
+      "Fraud examiner",
+      "Audit associate"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 22,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Real Estate Management",
+    "Course_Code": "BSREM",
+    "Summary": "A program on buying, selling, valuing, and developing land and buildings.",
+    "Course_Description": "The Bachelor of Science in Real Estate Management (BSREM) is a four-year degree course, which focuses on buying, selling, valuing, and developing land and buildings. It combines business subjects with real estate law and property knowledge. Coursework includes principles of real estate, property valuation and appraisal, real estate law, brokerage, property development, real estate finance, and real estate marketing. Students build skills in property valuation, negotiation, contract review, and market analysis. Real estate service practice is regulated by the PRC through licensure examinations, and this degree is a common preparation for them. The program suits students interested in land, housing, and property transactions.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "blue",
+    "Strand": [
+      "ABM",
+      "GAS"
+    ],
+    "Careers": [
+      "Real estate broker",
+      "Appraiser",
+      "Property manager",
+      "Real estate consultant",
+      "Sales agent"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 23,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Office Administration",
+    "Course_Code": "BSOA",
+    "Summary": "A program on organizing the work of an office.",
+    "Course_Description": "The Bachelor of Science in Office Administration (BSOA) is a four-year degree course, which focuses on organizing the work of an office. Students learn business writing, records management, office technology, and basic management of people and schedules. Coursework includes business communication, records and information management, office management, business writing, office software and technology, basic human resource management, and meeting and event management. Students build skills in organization, written and spoken communication, time management, and office software proficiency. The program suits organized, dependable students who like coordinating the daily work of an office.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "mint",
+    "Strand": [
+      "ABM",
+      "GAS"
+    ],
+    "Careers": [
+      "Administrative officer",
+      "Executive assistant",
+      "Records officer",
+      "Office manager",
+      "Secretary"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 24,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Customs Administration",
+    "Course_Code": "BSCA",
+    "Summary": "A program on the rules and paperwork that govern goods entering and leaving the country.",
+    "Course_Description": "The Bachelor of Science in Customs Administration (BSCA) is a four-year degree course, which focuses on the rules and paperwork that govern goods entering and leaving the country. Students study customs law, tariffs, international trade, and logistics. Coursework includes customs laws and tariff classification, international trade, import and export documentation, logistics and supply chain management, trade agreements, cargo handling, and taxation. Students build skills in accurate preparation of trade documents, regulatory compliance, and understanding how goods cross borders. Graduates may take the Customs Broker Licensure Examination, given by the PRC. The program suits detail-oriented students interested in trade rules and the movement of goods.",
+    "Category": "Business",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "peach",
+    "Strand": [
+      "ABM",
+      "GAS"
+    ],
+    "Careers": [
+      "Customs broker",
+      "Import and export documentation officer",
+      "Logistics coordinator",
+      "Freight forwarding officer",
+      "Trade compliance officer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 25,
+    "Degree": "Bachelor of",
+    "Course_Name": "Elementary Education",
+    "Course_Code": "BEEd",
+    "Summary": "A program that prepares students to teach in elementary school.",
+    "Course_Description": "The Bachelor of Elementary Education (BEEd) is a four-year degree course, which prepares students to teach in elementary school. Students learn how children develop and how to teach the basic subjects, and they complete a supervised teaching practicum. Coursework includes child and adolescent development; teaching of reading, mathematics, science, Filipino, English, and social studies; classroom management; educational technology; assessment of learning; and teaching practicum. Students build skills in lesson planning, explaining ideas to young learners, classroom management, and assessing learning. Graduates may take the Licensure Examination for Teachers (LET), given by the PRC. The program suits patient students who enjoy working with children and explaining things.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Elementary school teacher",
+      "Private tutor",
+      "Learning center teacher",
+      "Curriculum assistant",
+      "Education program staff"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 26,
+    "Degree": "Bachelor of",
+    "Course_Name": "Secondary Education",
+    "Course_Code": "BSEd",
+    "Summary": "A program that prepares students to teach in junior and senior high school.",
+    "Course_Description": "The Bachelor of Secondary Education (BSEd) is a four-year degree course, which prepares students to teach in junior and senior high school. Students specialize in one subject, such as English, Filipino, Mathematics, Science, Social Studies, or Values Education. Coursework includes principles of teaching, curriculum development, assessment of learning, educational psychology, content courses of the chosen specialization, and teaching practicum. Students build skills in strong command of one subject, lesson design for teenagers, and classroom management. Graduates may take the Licensure Examination for Teachers (LET), given by the PRC. The program suits students with a strong interest in one subject who want to teach it to high school learners.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "High school teacher",
+      "Subject tutor",
+      "Learning facilitator",
+      "Instructional materials writer",
+      "Education program staff"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 27,
+    "Degree": "Bachelor of",
+    "Course_Name": "Early Childhood Education",
+    "Course_Code": "BECEd",
+    "Summary": "A program on the learning and development of children from birth to about eight years old.",
+    "Course_Description": "The Bachelor of Early Childhood Education (BECEd) is a four-year degree course, which focuses on the learning and development of children from birth to about eight years old. Students learn play-based teaching and how kindergarten and preschool programs are run. Coursework includes child growth and development, early literacy and numeracy, play-based learning, kindergarten and preschool program organization, children's literature, and observation of young learners. Students build skills in designing activities for young children, observing development, and communicating with parents and caregivers. Graduates take the Licensure Examination for Teachers (LET). The program suits students who enjoy being around very young children and have patience and creativity.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "blue",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Kindergarten teacher",
+      "Preschool teacher",
+      "Daycare center worker",
+      "Early learning program coordinator",
+      "Children's activity facilitator"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 28,
+    "Degree": "Bachelor of",
+    "Course_Name": "Special Needs Education",
+    "Course_Code": "BSNEd",
+    "Summary": "A program on teaching learners with disabilities and learning differences.",
+    "Course_Description": "The Bachelor of Special Needs Education (BSNEd) is a four-year degree course, which focuses on teaching learners with disabilities and learning differences. Students learn how to assess needs, plan individualized instruction, and support behavior in inclusive classrooms. Coursework includes foundations of special and inclusive education, types of disabilities and learning differences, assessment of special learning needs, individualized education planning, and behavior support. Students build skills in adapting lessons for different needs, assessing learners fairly, and working with families and specialists. Graduates take the Licensure Examination for Teachers (LET). The program suits patient and observant students willing to adjust their teaching to each learner.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "mint",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Special education teacher",
+      "Inclusive classroom teacher",
+      "Learning support aide",
+      "Early intervention facilitator",
+      "Education program staff"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 29,
+    "Degree": "Bachelor of",
+    "Course_Name": "Physical Education",
+    "Course_Code": "BPEd",
+    "Summary": "A program on human movement, fitness, health, and sports, together with the methods of teaching physical education in schools.",
+    "Course_Description": "The Bachelor of Physical Education (BPEd) is a four-year degree course, which focuses on human movement, fitness, health, and sports, together with the methods of teaching physical education in schools. Coursework includes anatomy and physiology, kinesiology, motor learning, health education, team and individual sports, dance and rhythmic activities, and methods of teaching physical education. Students build skills in demonstrating physical movements, coaching, designing fitness activities, and managing groups in active settings. Graduates take the Licensure Examination for Teachers (LET). The program suits physically active students who want to teach movement, sports, and health.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "peach",
+    "Strand": [
+      "Sports",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Physical education teacher",
+      "Sports coach",
+      "Fitness instructor",
+      "Recreation program leader",
+      "Athletic program coordinator"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 30,
+    "Degree": "Bachelor of",
+    "Course_Name": "Technical-Vocational Teacher Education",
+    "Course_Code": "BTVTEd",
+    "Summary": "A program that prepares teachers of technical and vocational subjects.",
+    "Course_Description": "The Bachelor of Technical-Vocational Teacher Education (BTVTEd) is a four-year degree course, which prepares teachers of technical and vocational subjects. Students choose a specialization, such as Food and Service Management, Garments and Fashion, Electrical Technology, or Information and Communication Technology. Coursework includes teaching methods, curriculum development for technical subjects, assessment, trade subjects of the chosen major, and teaching practicum. Students build skills in practical trade work, teaching hands-on work, and assessing practical performance. Graduates take the Licensure Examination for Teachers (LET). The program suits students who like practical work and want to teach it to others.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "yellow",
+    "Strand": [
+      "TVL",
+      "GAS"
+    ],
+    "Careers": [
+      "Technical-vocational teacher",
+      "Skills trainer",
+      "Training center instructor",
+      "Livelihood program facilitator"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 31,
+    "Degree": "Bachelor of",
+    "Course_Name": "Culture and Arts Education",
+    "Course_Code": "BCAEd",
+    "Summary": "A program that prepares teachers of the arts.",
+    "Course_Description": "The Bachelor of Culture and Arts Education (BCAEd) is a four-year degree course, which prepares teachers of the arts. Students study music, visual arts, theater, and dance alongside Philippine cultural heritage and teaching methods. Coursework includes music, visual arts, theater and dance, Philippine arts and cultural heritage, art appreciation, and methods of teaching the arts. Students build skills in working in several art forms, lesson design for the arts, and understanding of Philippine culture. Graduates take the Licensure Examination for Teachers (LET). The program suits students who enjoy the arts and want to teach them.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "violet",
+    "Strand": [
+      "Arts and Design",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Arts teacher",
+      "Music teacher",
+      "Cultural program coordinator",
+      "Community arts facilitator"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 32,
+    "Degree": "Bachelor of",
+    "Course_Name": "Library and Information Science",
+    "Course_Code": "BLIS",
+    "Summary": "A program on organizing, preserving, and finding information.",
+    "Course_Description": "The Bachelor of Library and Information Science (BLIS) is a four-year degree course, which focuses on organizing, preserving, and finding information. Students learn cataloging, reference service, and the management of libraries and digital collections. Coursework includes cataloging and classification, reference and information services, collection development, information retrieval, digital libraries, and library management. Students build skills in organizing information, researching, helping users find sources, and managing library systems. Graduates may take the Librarian Licensure Examination, given by the PRC. The program suits students who like reading, research, and keeping information in order.",
+    "Category": "Education",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "blue",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Librarian",
+      "Archivist",
+      "Records manager",
+      "Information officer",
+      "Digital collections assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 33,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Electrical Engineering",
+    "Course_Code": "BSEE",
+    "Summary": "A program on how electrical power is generated, transmitted, distributed, and used in buildings and industry.",
+    "Course_Description": "The Bachelor of Science in Electrical Engineering (BSEE) is generally a four-year degree course, which focuses on how electrical power is generated, transmitted, distributed, and used in buildings and industry. Coursework includes circuit analysis, electromagnetics, electrical machines, power systems, power distribution, electrical design of buildings, and control systems. Students build skills in circuit and power system analysis, electrical design, and knowledge of electrical safety standards. Graduates may take the Electrical Engineer Licensure Examination, given by the PRC. The program suits students interested in electricity and power who are comfortable with advanced mathematics.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Power systems engineer",
+      "Electrical design engineer",
+      "Plant electrical engineer",
+      "Utility engineer",
+      "Project engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 34,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Electronics Engineering",
+    "Course_Code": "BSECE",
+    "Summary": "A program on electronic circuits and devices, communication systems, and the processing of signals.",
+    "Course_Description": "The Bachelor of Science in Electronics Engineering (BSECE) is generally a four-year degree course, which focuses on electronic circuits and devices, communication systems, and the processing of signals. It is the technical basis for telecommunications and electronic equipment design. Coursework includes electronic circuits, signals and systems, communication systems, microelectronics, digital electronics, and control systems. Students build skills in designing and testing electronic circuits, analyzing signals, and working with communication equipment. Graduates may take the Electronics Engineer Licensure Examination, given by the PRC. The program suits students who enjoy electronics, gadgets, and wireless technology.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Electronics design engineer",
+      "Telecommunications engineer",
+      "Test engineer",
+      "Instrumentation engineer",
+      "Field service engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 35,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Computer Engineering",
+    "Course_Code": "BSCpE",
+    "Summary": "A program that joins electronics with computer science.",
+    "Course_Description": "The Bachelor of Science in Computer Engineering (BSCpE) is generally a four-year degree course, which joins electronics with computer science. Students study how computer hardware is built and how software runs on it. Coursework includes programming, data structures, digital logic design, computer architecture, microprocessors and embedded systems, operating systems, and computer networks. Students build skills in programming, hardware design, system integration, and troubleshooting computer systems. The program suits students who like both programming and building physical devices.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "yellow",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Embedded systems engineer",
+      "Network engineer",
+      "Hardware engineer",
+      "Firmware developer",
+      "Systems engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 36,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Chemical Engineering",
+    "Course_Code": "BSChE",
+    "Summary": "A program that applies chemistry, physics, and mathematics to the large-scale processing of materials into useful products such as fuels, foods, medicines, and plastics.",
+    "Course_Description": "The Bachelor of Science in Chemical Engineering (BSChE) is generally a four-year degree course, which applies chemistry, physics, and mathematics to the large-scale processing of materials into useful products such as fuels, foods, medicines, and plastics. Coursework includes general and organic chemistry, chemical process principles, thermodynamics, mass and heat transfer, reaction engineering, process control, and plant design. Students build skills in process calculation, laboratory work, chemical plant design, and safe handling of chemical operations. Graduates may take the Chemical Engineer Licensure Examination, given by the PRC. The program suits students who are strong in chemistry and mathematics and interested in production processes.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "violet",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Process engineer",
+      "Production engineer",
+      "Quality control engineer",
+      "Environmental engineer",
+      "Research and development engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 37,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Industrial Engineering",
+    "Course_Code": "BSIE",
+    "Summary": "A program on improving systems that combine people, machines, materials, and information so that work is faster, cheaper, safer, and more reliable.",
+    "Course_Description": "The Bachelor of Science in Industrial Engineering (BSIE) is generally a four-year degree course, which focuses on improving systems that combine people, machines, materials, and information so that work is faster, cheaper, safer, and more reliable. Coursework includes operations research, production planning and control, quality control, work measurement, ergonomics, facility layout, supply chain, and engineering economics. Students build skills in process improvement, statistical analysis, planning, and modeling production systems. Graduates may take the Industrial Engineer Licensure Examination, given by the PRC. The program suits students who like finding ways to make processes work better.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "blue",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Industrial engineer",
+      "Quality assurance engineer",
+      "Production planner",
+      "Supply chain analyst",
+      "Operations analyst"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 38,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Sanitary Engineering",
+    "Course_Code": "BSSE",
+    "Summary": "A program on water supply, wastewater treatment, plumbing, solid waste, and sanitation in buildings and communities.",
+    "Course_Description": "The Bachelor of Science in Sanitary Engineering (BSSE) is generally a four-year degree course, which focuses on water supply, wastewater treatment, plumbing, solid waste, and sanitation in buildings and communities. Coursework includes water supply engineering, wastewater treatment, plumbing design, solid waste management, environmental sanitation, and hydraulics. Students build skills in designing water and waste systems, water quality analysis, and knowledge of sanitation codes. Graduates may take the Sanitary Engineer Licensure Examination, given by the PRC. The program suits students interested in clean water, sanitation, and public health infrastructure.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Sanitary engineer",
+      "Water treatment engineer",
+      "Plumbing designer",
+      "Solid waste management officer",
+      "Environmental compliance officer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 39,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Geodetic Engineering",
+    "Course_Code": "BSGE",
+    "Summary": "A program on measuring and mapping land and the earth's surface using surveying instruments, satellite data, and geographic information systems.",
+    "Course_Description": "The Bachelor of Science in Geodetic Engineering (BSGE) is generally a four-year degree course, which focuses on measuring and mapping land and the earth's surface using surveying instruments, satellite data, and geographic information systems. Coursework includes plane and geodetic surveying, photogrammetry, geodesy, cartography, remote sensing, geographic information systems, and land laws. Students build skills in field measurement with modern instruments, mapping, and analysis of spatial data. Graduates may take the Geodetic Engineer Licensure Examination, given by the PRC. The program suits students who enjoy fieldwork, maps, and precise measurement.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Geodetic engineer",
+      "Land surveyor",
+      "GIS specialist",
+      "Cartographer",
+      "Land development officer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 40,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Mining Engineering",
+    "Course_Code": "BSMinE",
+    "Summary": "A program on finding and extracting mineral resources.",
+    "Course_Description": "The Bachelor of Science in Mining Engineering (BSMinE) is generally a four-year degree course, which focuses on finding and extracting mineral resources. Students learn mine design, rock behavior, mineral processing, and the safe and environmentally responsible operation of mines. Coursework includes geology, mine surveying, rock mechanics, mine design, mineral processing, mine ventilation, and mine safety and environmental management. Students build skills in mine planning, geological interpretation, safety management, and assessing mineral deposits. Graduates may take the Mining Engineer Licensure Examination, given by the PRC. The program suits students interested in geology and natural resources who are prepared for fieldwork in remote areas.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "yellow",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Mining engineer",
+      "Mine planner",
+      "Mine safety officer",
+      "Mineral processing engineer",
+      "Exploration geologist's assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 41,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Metallurgical Engineering",
+    "Course_Code": "BSMetE",
+    "Summary": "A program on extracting metals from ores and on processing, testing, and improving metals and alloys.",
+    "Course_Description": "The Bachelor of Science in Metallurgical Engineering (BSMetE) is generally a four-year degree course, which focuses on extracting metals from ores and on processing, testing, and improving metals and alloys. Coursework includes mineral processing, extractive metallurgy, physical metallurgy, thermodynamics of materials, corrosion, and metal testing. Students build skills in laboratory testing, process analysis, and evaluating metal properties. Graduates may take the Metallurgical Engineer Licensure Examination, given by the PRC. The program suits students interested in chemistry and in how metals are produced and strengthened.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "violet",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Metallurgical engineer",
+      "Process metallurgist",
+      "Materials testing engineer",
+      "Quality control engineer",
+      "Foundry engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 42,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Materials Engineering",
+    "Course_Code": "BSMatE",
+    "Summary": "A program on the structure, properties, and uses of metals, ceramics, polymers, and composites, and on how materials are selected, tested, and improved.",
+    "Course_Description": "The Bachelor of Science in Materials Engineering (BSMatE) is generally a four-year degree course, which focuses on the structure, properties, and uses of metals, ceramics, polymers, and composites, and on how materials are selected, tested, and improved. Coursework includes structure and properties of materials; metals, ceramics, polymers, and composites; materials testing and characterization; and materials selection. Students build skills in testing and comparing materials, interpreting laboratory results, and selecting materials for a purpose. The program suits students curious about why materials behave as they do who enjoy laboratory work.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "blue",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Materials engineer",
+      "Quality control engineer",
+      "Materials testing technician",
+      "Research assistant",
+      "Product development engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 43,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Aerospace Engineering",
+    "Course_Code": "BSAeroE",
+    "Summary": "A program on the design of aircraft and spacecraft.",
+    "Course_Description": "The Bachelor of Science in Aerospace Engineering (BSAeroE) is generally a four-year degree course, which focuses on the design of aircraft and spacecraft. Students study how things fly, how they are built, and how they are powered and controlled. Coursework includes aerodynamics, flight mechanics, aircraft structures, propulsion, aircraft design, flight control systems, and avionics. Students build skills in aircraft design analysis, computer modeling, and applying mathematics and physics to flight. The program suits students with strong mathematics and physics skills and a deep interest in flight.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Aerospace engineer",
+      "Aircraft design engineer",
+      "Avionics engineer",
+      "Flight test engineer",
+      "Aircraft systems engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 44,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Agricultural and Biosystems Engineering",
+    "Course_Code": "BSABE",
+    "Summary": "A program that applies engineering to farming and food production, including irrigation, farm machinery, and the handling and processing of crops after harvest.",
+    "Course_Description": "The Bachelor of Science in Agricultural and Biosystems Engineering (BSABE) is generally a four-year degree course, which applies engineering to farming and food production, including irrigation, farm machinery, and the handling and processing of crops after harvest. Coursework includes soil and water engineering, irrigation and drainage, farm power and machinery, agricultural structures, post-harvest technology, and food processing equipment. Students build skills in designing irrigation systems and farm equipment and applying engineering to crop and food production. Graduates may take the Agricultural and Biosystems Engineer Licensure Examination, given by the PRC. The program suits students who want to use engineering to improve farming and food production.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Agricultural engineer",
+      "Irrigation engineer",
+      "Farm machinery designer",
+      "Post-harvest technologist",
+      "Food processing engineer"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 45,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Interior Design",
+    "Course_Code": "BSID",
+    "Summary": "A program on planning and designing interior spaces so that they are functional, safe, and pleasant.",
+    "Course_Description": "The Bachelor of Science in Interior Design (BSID) is a four-year degree course, which focuses on planning and designing interior spaces so that they are functional, safe, and pleasant. Students study space planning, materials, lighting, furniture, and building codes. Coursework includes interior design studios, space planning, color and lighting, furniture design, interior materials and finishes, building systems, and interior design practice. Students build skills in drafting and computer-aided design, spatial thinking, material selection, and presenting design concepts. Graduates may take the Interior Designer Licensure Examination, given by the PRC. The program suits students with an eye for detail who enjoy designing comfortable, practical spaces.",
+    "Category": "Arts & Design",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "yellow",
+    "Strand": [
+      "Arts and Design",
+      "STEM"
+    ],
+    "Careers": [
+      "Interior designer",
+      "Space planner",
+      "Furniture and lighting designer",
+      "Set and exhibit designer",
+      "Design consultant"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 46,
+    "Degree": "Bachelor of",
+    "Course_Name": "Landscape Architecture",
+    "Course_Code": "BLA",
+    "Summary": "A program on designing outdoor spaces such as parks, gardens, campuses, and public areas, with attention to plants, land, drainage, and the people who use the space.",
+    "Course_Description": "The Bachelor of Landscape Architecture (BLA) is a five-year degree course, which focuses on designing outdoor spaces such as parks, gardens, campuses, and public areas, with attention to plants, land, drainage, and the people who use the space. Coursework includes landscape design studios, site analysis and planning, plant materials, grading and drainage, landscape construction, and environmental design. Students build skills in site design, plant selection, drawing, and designing outdoor spaces suited to the climate. Graduates may take the Landscape Architect Licensure Examination, given by the PRC. The program suits students who enjoy design, plants, and outdoor environments.",
+    "Category": "Arts & Design",
+    "Duration": "5 years",
+    "Icon": "✳",
+    "Color": "violet",
+    "Strand": [
+      "Arts and Design",
+      "STEM"
+    ],
+    "Careers": [
+      "Landscape architect",
+      "Park and garden designer",
+      "Site planner",
+      "Urban greening specialist",
+      "Landscape contractor"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 47,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Environmental Planning",
+    "Course_Code": "BSEnP",
+    "Summary": "A program on how land, cities, and natural resources are planned and managed.",
+    "Course_Description": "The Bachelor of Science in Environmental Planning (BSEnP) is generally a four- to five-year degree course, which focuses on how land, cities, and natural resources are planned and managed. Students learn to prepare plans for towns, cities, and regions. Coursework includes planning theory, land use planning, urban design, housing, transportation planning, environmental management, and geographic information systems. Students build skills in preparing plans, analyzing land and population data, mapping, and consulting with communities. The program typically takes 4 to 5 years, depending on the institution. Graduates may take the Environmental Planner Licensure Examination, given by the PRC. The program suits students interested in how cities and towns grow and how land is used.",
+    "Category": "Agriculture & Environment",
+    "Duration": "Typically 4 to 5 years",
+    "Icon": "✿",
+    "Color": "blue",
+    "Strand": [
+      "STEM",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Environmental planner",
+      "Urban planner",
+      "Local government planning officer",
+      "Housing and land use analyst",
+      "GIS analyst"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 48,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Information Systems",
+    "Course_Code": "BSIS",
+    "Summary": "A program on how technology supports the operations and decisions of an organization.",
+    "Course_Description": "The Bachelor of Science in Information Systems (BSIS) is a four-year degree course, which focuses on how technology supports the operations and decisions of an organization. It combines business subjects with the analysis and design of information systems. Coursework includes systems analysis and design, database management, enterprise systems, business process management, project management, and programming. Students build skills in gathering user requirements, designing information systems, and linking technology to business needs. The program suits students interested in both business and technology.",
+    "Category": "Technology",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "mint",
+    "Strand": [
+      "STEM",
+      "ABM"
+    ],
+    "Careers": [
+      "Systems analyst",
+      "Business analyst",
+      "Database administrator",
+      "IT project coordinator",
+      "ERP consultant"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 49,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Entertainment and Multimedia Computing",
+    "Course_Code": "BSEMC",
+    "Summary": "A program that combines programming with creative production.",
+    "Course_Description": "The Bachelor of Science in Entertainment and Multimedia Computing (BSEMC) is a four-year degree course, which combines programming with creative production. Students learn to make games, animation, and interactive digital media. Coursework includes programming, computer graphics, 2D and 3D animation, game design and development, digital audio and video, and interactive media. Students build skills in game programming, animation, digital content production, and teamwork on creative projects. The program suits students who enjoy games and animation and want to learn how they are made.",
+    "Category": "Technology",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "peach",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Game developer",
+      "Animator",
+      "Multimedia artist",
+      "Interactive media designer",
+      "Visual effects artist"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  },
+  {
+    "Id": 50,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Data Science",
+    "Course_Code": "BSDS",
+    "Summary": "A program on collecting, cleaning, analyzing, and interpreting large sets of data to find patterns and support decisions.",
+    "Course_Description": "The Bachelor of Science in Data Science (BSDS) is a four-year degree course, which focuses on collecting, cleaning, analyzing, and interpreting large sets of data to find patterns and support decisions. It is offered by a limited number of schools. Coursework includes probability and statistics, calculus and linear algebra, programming, databases, machine learning, data mining, and data visualization. Students build skills in cleaning and analyzing data, building predictive models, and presenting findings clearly. The program suits students who are good at mathematics and curious about finding patterns in data.",
+    "Category": "Technology",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "yellow",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Data scientist",
+      "Data analyst",
+      "Machine learning engineer",
+      "Business intelligence analyst",
+      "Statistician"
+    ],
+    "Colleges": [
+      "University of the Philippines"
+    ]
+  }
+]

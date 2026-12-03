@@ -1,0 +1,97 @@
+@model List<WACourseCompass.Models.Course>
+
+@{
+    ViewData["Title"] = "Find your course";
+    ViewData["Breadcrumb"] = "Find a course";
+    var isEditor = Context.User.IsInRole("Editor");
+}
+
+<section class="welcome"><div class="welcome-copy"><div class="eyebrow"><span></span> YOUR JOURNEY, YOUR WAY</div><h1>Find a course that<br>feels like <span>you.</span></h1><p>Explore what you love. Discover where it could take you.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-star">✳</span><span class="art-spark">✦</span></div></section>
+
+        <section class="search-panel" aria-label="Search courses"><div class="search-row"><label class="search-box"><span class="search-icon">⌕</span><input id="course-search" type="search" placeholder="Try “helping people”, “design”, or “doctor”…" autocomplete="off"><kbd>⌕</kbd></label><button class="search-button" id="search-button" type="button">Find my path <span>→</span></button></div><div class="popular-searches"><span>POPULAR:</span><button type="button" data-query="technology">Technology</button><i>·</i><button type="button" data-query="health">Healthcare</button><i>·</i><button type="button" data-query="creative">Creative work</button><i>·</i><button type="button" data-query="business">Business</button></div></section>
+
+        <section class="results-area" id="courses"><div class="section-heading"><div><div class="eyebrow results-eyebrow">A WORLD OF POSSIBILITY</div><h2>Courses to explore <span id="result-count"></span></h2></div><div class="heading-actions">
+            @if (isEditor)
+            {
+                <button class="add-course-button" type="button" id="open-add-course"><span>＋</span> Add a course</button>
+            }
+            <label class="sort-select">Sort by <select id="course-sort" aria-label="Sort courses"><option value="recommended">Recommended</option><option value="az">Course name</option></select></label></div></div>
+            <div class="discovery-layout"><aside class="filters"><div class="filter-heading">Refine your search <button type="button" id="clear-filters">Clear all</button></div><label class="filter-caption" for="strand-filter">YOUR SHS STRAND</label><select id="strand-filter" class="filter-select"><option value="">All strands</option><option>STEM</option><option>ABM</option><option>HUMSS</option><option>TVL</option><option>GAS</option><option>Arts and Design</option><option>AGRI-FISHERY</option><option>Sports</option></select><div class="filter-divider"></div><div class="filter-caption">AREAS OF INTEREST</div><div class="interest-list"><label><input type="checkbox" value="Technology"> <span>Technology</span></label><label><input type="checkbox" value="Health & Medicine"> <span>Health &amp; medicine</span></label><label><input type="checkbox" value="Engineering"> <span>Engineering</span></label><label><input type="checkbox" value="Business"> <span>Business</span></label><label><input type="checkbox" value="Arts & Design"> <span>Arts &amp; design</span></label><label><input type="checkbox" value="Social Sciences"> <span>Social sciences</span></label><label><input type="checkbox" value="Education"> <span>Education</span></label><label><input type="checkbox" value="Agriculture & Environment"> <span>Agriculture &amp; environment</span></label><label><input type="checkbox" value="Hospitality & Tourism"> <span>Hospitality &amp; tourism</span></label></div><div class="filter-hint"><span>✦</span> The right course is the one that sparks your curiosity.</div></aside>
+            <div class="course-results"><div class="saved-banner" id="saved-banner" hidden><span>♥ Showing your saved courses</span><button type="button" id="show-all">Show all courses</button></div><div class="course-grid" id="course-grid">
+                @foreach (var course in Model)
+                {
+                    var strands = string.Join(",", course.Strand);
+                    var strandLabel = string.Join(" / ", course.Strand);
+                    var schools = string.Join(", ", course.Colleges);
+                    var careersAll = string.Join(" ", course.Careers);
+                    var careersShort = string.Join(" · ", course.Careers.Take(2));
+                    var schoolsShort = string.Join(" · ", course.Colleges.Take(2)) + (course.Colleges.Count > 2 ? $" · +{course.Colleges.Count - 2} more" : "");
+                    var editJson = isEditor ? System.Text.Json.JsonSerializer.Serialize(course) : "";
+                    <article class="course-card" data-id="@course.Id" data-degree="@course.Degree" data-title="@course.Course_Name" data-code="@course.Course_Code" data-school="@schools" data-strand="@strands" data-category="@course.Category" data-careers="@careersAll" data-summary="@course.Summary" data-description="@course.Course_Description" data-edit="@editJson">
+                        <div class="card-cover cover-@course.Color"><span class="cover-symbol">@course.Icon</span><button class="bookmark-button" type="button" aria-label="Save @course.Course_Name" aria-pressed="false">♡</button><span class="strand-chip">@strandLabel</span><span class="course-index">COURSE <span></span></span></div>
+                        <div class="card-body"><div class="course-degree">@course.Degree</div><h3><a class="card-link stretched-link" asp-controller="Course" asp-action="ShowCourseCard" asp-route-id="@course.Id">@course.Course_Name</a></h3><p class="course-description">@course.Summary</p><div class="course-careers"><span>CAN LEAD TO</span><p>@careersShort</p></div><div class="course-careers course-offered"><span>OFFERED BY</span><p title="@schools">@schoolsShort</p></div><div class="card-footer"><span class="duration"><span>◷</span> @course.Duration</span>
+                            @if (isEditor)
+                            {
+                                <span class="card-actions">
+                                    <button class="edit-button" type="button" aria-label="Edit @course.Course_Name" title="Edit course">✎</button>
+                                    <button class="remove-button" type="button" aria-label="Remove @course.Course_Name from this list" title="Remove from course list">×</button>
+                                </span>
+                            }
+                        </div></div>
+                    </article>
+                }
+            </div><div class="empty-state" id="empty-state" hidden><span>⌕</span><h3>No courses found</h3><p>Try another keyword or clear your filters to see more courses.</p><button type="button" id="empty-clear">Clear search &amp; filters</button></div><div class="results-footnote" id="saved-courses"><span>✦</span> Your saved courses stay on this device, ready whenever you are.</div></div></div>
+        </section>
+
+        @* Add / edit dialog: only rendered for authorized editors *@
+        @if (isEditor)
+        {
+            <dialog class="course-dialog" id="add-course-dialog" aria-labelledby="add-course-title">
+                <form id="add-course-form">
+                    @Html.AntiForgeryToken()
+                    <div class="dialog-heading"><div><div class="eyebrow results-eyebrow" id="dialog-eyebrow">GROW THE CATALOG</div><h2 id="add-course-title">Add a course</h2></div><button type="button" class="dialog-close" id="close-add-course" aria-label="Close">×</button></div>
+                    <p class="dialog-intro">Changes are saved for all visitors.</p>
+
+                    <div class="form-row">
+                        <label class="form-field">Degree (shown above the name)
+                            <input name="degree" list="degree-options" maxlength="60" value="Bachelor of Science in" placeholder="e.g. Bachelor of Science in">
+                            <datalist id="degree-options"><option value="Bachelor of Science in"></option><option value="Bachelor of Arts in"></option><option value="Bachelor of"></option><option value="Bachelor of Secondary Education major in"></option></datalist>
+                        </label>
+                        <label class="form-field">Course name <input name="title" required maxlength="80" placeholder="e.g. Computer Science"></label>
+                    </div>
+                    <label class="form-field">Colleges and universities (one per line)
+                        <textarea name="colleges" required rows="3" placeholder="University of the Philippines&#10;Polytechnic University of the Philippines"></textarea>
+                    </label>
+                    <div class="form-field">SHS strands (choose all that apply)
+                        <div class="check-row">
+                            <label><input type="checkbox" name="strand" value="STEM"> STEM</label>
+                            <label><input type="checkbox" name="strand" value="ABM"> ABM</label>
+                            <label><input type="checkbox" name="strand" value="HUMSS"> HUMSS</label>
+                            <label><input type="checkbox" name="strand" value="TVL"> TVL</label>
+                            <label><input type="checkbox" name="strand" value="GAS"> GAS</label>
+                            <label><input type="checkbox" name="strand" value="Arts and Design"> Arts and Design</label>
+                            <label><input type="checkbox" name="strand" value="AGRI-FISHERY"> AGRI-FISHERY</label>
+                            <label><input type="checkbox" name="strand" value="Sports"> Sports</label>
+                        </div>
+                    </div>
+                    <label class="form-field">Area of interest
+                        <select name="category" required><option value="">Choose an area</option><option>Technology</option><option>Health &amp; Medicine</option><option>Engineering</option><option>Business</option><option>Arts &amp; Design</option><option>Social Sciences</option><option>Education</option><option>Agriculture &amp; Environment</option><option>Hospitality &amp; Tourism</option></select>
+                    </label>
+                    <label class="form-field">Summary (shown on the card, up to 200 characters) <textarea name="summary" required maxlength="400" rows="3" placeholder="One or two short sentences"></textarea></label>
+                    <label class="form-field">Description (shown on the course page after the summary, optional) <textarea name="description" maxlength="1500" rows="6" placeholder="What students learn, how the program works..."></textarea></label>
+                    <label class="form-field">Career opportunities (separate with commas) <input name="careers" required maxlength="200" placeholder="e.g. software developer, data scientist"></label>
+                    <div class="form-row">
+                        <label class="form-field">Duration <input name="duration" required maxlength="30" value="4 years" placeholder="e.g. 4 years"></label>
+                        <label class="form-field">Icon
+                            <select name="icon" required>
+                                <option value="✦">✦ Spark</option><option value="⌘">⌘ Technology</option><option value="+">+ Health</option><option value="◉">◉ People</option><option value="₱">₱ Business</option><option value="⌂">⌂ Building</option><option value="✳">✳ Star</option><option value="⚙">⚙ Engineering</option><option value="✎">✎ Education</option><option value="✿">✿ Nature</option><option value="§">§ Law</option><option value="▦">▦ Grid</option>
+                            </select>
+                        </label>
+                        <label class="form-field">Color
+                            <select name="color" required><option value="violet">Violet</option><option value="blue">Blue</option><option value="mint">Mint</option><option value="peach">Peach</option><option value="yellow">Yellow</option></select>
+                        </label>
+                    </div>
+                    <div class="dialog-actions"><button type="button" class="cancel-button" id="cancel-add-course">Cancel</button><button type="submit" class="save-course-button"><b id="save-label">Add course</b> <span>→</span></button></div>
+                </form>
+            </dialog>
+        }
