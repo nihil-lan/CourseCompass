@@ -17,7 +17,7 @@ public record CourseInput(string? Degree, string Title, List<string>? Colleges, 
 public class CourseController : Controller
 {
     private static readonly string[] Strands =
-        { "STEM", "ABM", "HUMSS", "TVL", "GAS", "Arts & Design", "AGRI-FISHERY" };
+        { "STEM", "ABM", "HUMSS", "TVL", "GAS", "Arts & Design", "AGRI-FISHERY", "Sports" };
     private static readonly string[] Categories =
         { "Technology", "Health & Medicine", "Engineering", "Business", "Arts & Design",
           "Social Sciences", "Education", "Agriculture & Environment", "Hospitality & Tourism" };

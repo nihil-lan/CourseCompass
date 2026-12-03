@@ -19,15 +19,16 @@
 </head>
 <body>
 <div class="app-shell">
+ <div class="app-shell">
     <aside class="sidebar" id="sidebar">
         <a class="brand" asp-controller="Home" asp-action="Index"><span class="brand-mark">C</span><span>Course<span class="brand-light">Compass</span><small>YOUR NEXT CHAPTER</small></span></a>
         <div class="side-label">EXPLORE</div>
         <a class="side-link @(onHome ? "active" : "")" asp-controller="Home" asp-action="Index"><span>⌂</span> Home</a>
-        <a class="side-link @(onBrowse ? "active" : "")" asp-controller="Course" asp-action="Index" asp-fragment="courses"><span>⌕</span> Find a course</a>
+        <a class="side-link @(onBrowse ? "active" : "")" data-find-link asp-controller="Course" asp-action="Index" asp-fragment="courses"><span>⌕</span> Find a course</a>
         <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-q="Engineering" asp-fragment="courses"><span>⌘</span> Browse careers</a>
         <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-q="STEM" asp-fragment="courses"><span>▦</span> Browse by strand</a>
         <div class="side-label side-label-lower">YOUR SPACE</div>
-        <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-saved="1" asp-fragment="courses"><span>♡</span> Saved courses @if (onBrowse) {<span class="saved-count" id="saved-count">0</span>}</a>
+        <a class="side-link" data-saved-link asp-controller="Course" asp-action="Index" asp-route-saved="1" asp-fragment="courses"><span>♡</span> Saved courses @if (onBrowse) {<span class="saved-count" id="saved-count">0</span>}</a>
         <div class="sidebar-note"><span class="note-icon">✦</span><strong>A little direction<br>goes a long way.</strong><span>Discover a path that feels right for you.</span></div>
     </aside>
     

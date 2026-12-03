@@ -190,5 +190,5 @@ C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\refint\W
 C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\WACourseCompass.pdb
 C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\WACourseCompass.genruntimeconfig.cache
 C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\ref\WACourseCompass.dll
-C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\compressed\7thwygnr00-{0}-5ld1b0du8v-5ld1b0du8v.gz
-C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\compressed\3ofo5ebn26-{0}-g8gue8efub-g8gue8efub.gz
+C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\compressed\7thwygnr00-{0}-71uwl9i9dq-71uwl9i9dq.gz
+C:\Users\acer\Downloads\CourseCompass\WACourseCompass\obj\Debug\net10.0\compressed\3ofo5ebn26-{0}-g7muiher8f-g7muiher8f.gz

@@ -10,7 +10,8 @@
   const empty = document.querySelector("#empty-state");
   const resultCount = document.querySelector("#result-count");
   const savedCount = document.querySelector("#saved-count");
-  const savedOnly = document.querySelector("#saved-only");
+  let showSaved = new URLSearchParams(location.search).get("saved") === "1";
+  const savedBanner = document.querySelector("#saved-banner");
   const savedKey = "coursecompass.savedCourses";
 
   const readSet = (key) => {
@@ -28,29 +29,37 @@
     // count only bookmarks that still match a course on the page (ignores old or deleted ones)
     savedCount.textContent = String([...saved].filter((id) => cards.some((c) => c.dataset.id === id)).length);
   };
+
+  const haystacks = new Map(cards.map((card) => [card,
+  [card.dataset.degree, card.dataset.title, card.dataset.code, card.dataset.school,
+   card.dataset.strand, card.dataset.category, card.dataset.careers,
+   card.dataset.summary, card.dataset.description].join(" ").toLocaleLowerCase()]));
+
   const filterCourses = () => {
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const selectedCategories = categoryInputs.filter((input) => input.checked).map((input) => input.value);
     let visible = 0;
 
     cards.forEach((card) => {
-      const title = card.dataset.title;
-      const haystack = [card.dataset.degree, title, card.dataset.code, card.dataset.school, card.dataset.strand, card.dataset.category, card.dataset.careers, card.dataset.summary, card.dataset.description].join(" ").toLocaleLowerCase();
-      const matchesTerms = terms.every((term) => haystack.includes(term));
+      const matchesTerms = terms.every((term) => haystacks.get(card).includes(term));
       const matchesStrand = !strand.value || card.dataset.strand.split(",").includes(strand.value);
       const matchesCategories = !selectedCategories.length || selectedCategories.includes(card.dataset.category);
-      const matchesSaved = !savedOnly.checked || saved.has(card.dataset.id);
+      const matchesSaved = !showSaved || saved.has(card.dataset.id);
       const shown = matchesTerms && matchesStrand && matchesCategories && matchesSaved;
       card.hidden = !shown;
       if (shown) visible++;
     });
 
+    savedBanner.hidden = !showSaved;
+    document.querySelector("[data-find-link]")?.classList.toggle("active", !showSaved);
+    document.querySelector("[data-saved-link]")?.classList.toggle("active", showSaved);
+
     resultCount.textContent = `(${visible})`;
     empty.hidden = visible !== 0;
-    empty.querySelector("p").textContent = savedOnly.checked && saved.size === 0
+    empty.querySelector("p").textContent = showSaved && saved.size === 0
       ? "You haven't saved any courses yet. Tap the heart on a card to save one."
       : "Try another keyword or clear your filters to see more courses.";
-    filterCourses();
+    updateSavedCount();
   };
 
   let openEdit = () => {};   // set below for editors
@@ -71,7 +80,7 @@
       bookmark.classList.toggle("is-saved", saved.has(key));
       bookmark.setAttribute("aria-pressed", String(saved.has(key)));
       bookmark.textContent = saved.has(key) ? "♥" : "♡";
-      updateSavedCount();
+      filterCourses();
     });
 
     const edit = card.querySelector(".edit-button");
@@ -96,10 +105,13 @@
   };
   cards.forEach(wireCard);
 
-  search.addEventListener("input", filterCourses);
+  let searchTimer;
+  search.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(filterCourses, 120);
+  });
   document.querySelector("#search-button").addEventListener("click", filterCourses);
   strand.addEventListener("change", filterCourses);
-  savedOnly.addEventListener("change", filterCourses);
   categoryInputs.forEach((input) => input.addEventListener("change", filterCourses));
   sort.addEventListener("change", () => {
     const ordered = [...cards].sort((a, b) => sort.value === "az"
@@ -111,11 +123,26 @@
   const clearSearchAndFilters = () => {
     search.value = "";
     strand.value = "";
-    savedOnly.checked = false;
+    showSaved = false;
+    history.replaceState(null, "", location.pathname);
     categoryInputs.forEach((input) => { input.checked = false; });
     filterCourses();
   };
   document.querySelector("#clear-filters").addEventListener("click", clearSearchAndFilters);
+  document.querySelector("#show-all").addEventListener("click", () => {
+  showSaved = false;
+  history.replaceState(null, "", location.pathname);
+  filterCourses();
+  });
+
+// On this page the sidebar link switches instantly, with no reload
+  document.querySelector("[data-saved-link]")?.addEventListener("click", (event) => {
+    event.preventDefault();
+    showSaved = true;
+    history.replaceState(null, "", "?saved=1#courses");
+    filterCourses();
+    document.querySelector("#courses").scrollIntoView({ behavior: "smooth" });
+  });
   document.querySelector("#empty-clear").addEventListener("click", clearSearchAndFilters);
   document.querySelectorAll("[data-query]").forEach((button) => button.addEventListener("click", () => {
     search.value = button.dataset.query;
@@ -228,9 +255,8 @@
   // Arriving from the Home search or a sidebar shortcut: /Course?q=STEM
   const initialQuery = new URLSearchParams(location.search).get("q");
   if (initialQuery) search.value = initialQuery;
-  if (new URLSearchParams(location.search).get("saved") === "1") savedOnly.checked = true;
 
   updateSavedCount();
   filterCourses();
-  if (initialQuery || saved.checked) document.querySelector("#courses").scrollIntoView();
+  if (initialQuery || showSaved) document.querySelector("#courses").scrollIntoView();
 })();
