@@ -17,6 +17,13 @@ dotnet run --project WACourseCompass/WACourseCompass.csproj
 ---
 
 # CHANGELOG
+## CourseCompass V0.4
+- Added `Hideable toggle` for the `Sidebar`
+- Added `Bookmark/save course` and fixed where the save button in sidebar will showcase the list of saved courses
+- Added `Summary` which will be shown at the course card and the `course description` is still in the course card page under summary
+- Editor can edit summary
+- fixed existing course details
+- Added up to 50 courses in the course list 
 
 ## CourseCompass V0.3 (manual merge of dev-roleck and main [dev-james + dev-ryan])
 
