@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\acer\\Downloads\\CourseCompass\\WACourseCompass\\WACourseCompass.csproj": {}
+    "/Users/admin/Desktop/CourseCompass/WACourseCompass/WACourseCompass.csproj": {}
   },
   "projects": {
-    "C:\\Users\\acer\\Downloads\\CourseCompass\\WACourseCompass\\WACourseCompass.csproj": {
+    "/Users/admin/Desktop/CourseCompass/WACourseCompass/WACourseCompass.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\acer\\Downloads\\CourseCompass\\WACourseCompass\\WACourseCompass.csproj",
+        "projectUniqueName": "/Users/admin/Desktop/CourseCompass/WACourseCompass/WACourseCompass.csproj",
         "projectName": "WACourseCompass",
-        "projectPath": "C:\\Users\\acer\\Downloads\\CourseCompass\\WACourseCompass\\WACourseCompass.csproj",
-        "packagesPath": "C:\\Users\\acer\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\acer\\Downloads\\CourseCompass\\WACourseCompass\\obj\\",
+        "projectPath": "/Users/admin/Desktop/CourseCompass/WACourseCompass/WACourseCompass.csproj",
+        "packagesPath": "/Users/admin/.nuget/packages/",
+        "outputPath": "/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\acer\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/admin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -64,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

@@ -1952,5 +1952,1766 @@
     "Colleges": [
       "University of the Philippines"
     ]
+  },
+  {
+    "Id": 51,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Geology",
+    "Course_Code": "BSGeo",
+    "Summary": "A program on the earth's materials, structure, and history, including rocks, minerals, earthquakes, and volcanoes.",
+    "Course_Description": "The Bachelor of Science in Geology (BSGeo) is a four-year degree course, which focuses on the earth's materials, structure, and history, including rocks, minerals, earthquakes, and volcanoes. Field mapping is a standard part of the training. Coursework includes physical geology, mineralogy, petrology, structural geology, paleontology, geophysics, and field geology. Students build skills in field mapping, rock and mineral identification, and interpreting geological data. Graduates may take the Geologist Licensure Examination, given by the PRC. The program suits students who enjoy outdoor work and are interested in rocks, earthquakes, and volcanoes.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "blue",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Geologist",
+      "Exploration geologist",
+      "Hazard assessment specialist",
+      "Environmental geologist",
+      "Groundwater specialist"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Adamson University"
+    ]
+  },
+  {
+    "Id": 52,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Meteorology",
+    "Course_Code": "BSMet",
+    "Summary": "A program on the atmosphere, weather, and climate.",
+    "Course_Description": "The Bachelor of Science in Meteorology (BSMet) is a four-year degree course, which focuses on the atmosphere, weather, and climate. Students learn how weather is measured, modeled, and forecast. Coursework includes atmospheric physics and dynamics, weather analysis and forecasting, climatology, instrumentation, and numerical weather prediction. Students build skills in reading weather charts and data, using forecasting models, and interpreting atmospheric patterns. The program suits students strong in mathematics and physics who are curious about weather and climate.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "violet",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Meteorologist",
+      "Weather forecaster",
+      "Climate analyst",
+      "Atmospheric data analyst",
+      "Research assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman"
+    ]
+  },
+  {
+    "Id": 53,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Environmental Science",
+    "Course_Code": "BSES",
+    "Summary": "A program on the relationship between human activity and the natural environment, including pollution, resource use, and environmental protection.",
+    "Course_Description": "The Bachelor of Science in Environmental Science (BSES) is a four-year degree course, which focuses on the relationship between human activity and the natural environment, including pollution, resource use, and environmental protection. Coursework includes ecology, environmental chemistry, pollution control, environmental impact assessment, natural resource management, environmental law, and geographic information systems. Students build skills in environmental sampling, impact assessment, data analysis, and report writing. The program suits students who care about environmental problems and want a science-based approach to solving them.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "blue",
+    "Strand": [
+      "STEM",
+      "GAS"
+    ],
+    "Careers": [
+      "Environmental scientist",
+      "Environmental compliance officer",
+      "Environmental impact assessment analyst",
+      "Sustainability officer",
+      "Natural resource planner"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "Ateneo de Manila University"
+    ]
+  },
+  {
+    "Id": 54,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Food Technology",
+    "Course_Code": "BSFT",
+    "Summary": "A program on how food is processed, preserved, tested, and kept safe, using chemistry, microbiology, and engineering principles.",
+    "Course_Description": "The Bachelor of Science in Food Technology (BSFT) is a four-year degree course, which focuses on how food is processed, preserved, tested, and kept safe, using chemistry, microbiology, and engineering principles. Coursework includes food chemistry, food microbiology, food processing and preservation, food analysis, quality assurance, food safety standards, and product development. Students build skills in food testing, quality control, product formulation, and knowledge of food safety regulations. The program suits students interested in how food is made safe, stored, and improved.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "mint",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Food technologist",
+      "Quality assurance officer",
+      "Product development specialist",
+      "Food safety auditor",
+      "Production supervisor"
+    ],
+    "Colleges": [
+      "University of the Philippines Los Baños",
+      "Central Luzon State University",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 55,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Nursing",
+    "Course_Code": "BSN",
+    "Summary": "A program that prepares students to care for patients.",
+    "Course_Description": "The Bachelor of Science in Nursing (BSN) is a four-year degree course, which prepares students to care for patients. Lectures are paired with supervised practice in hospitals and communities, which make up a large part of the program. Coursework includes anatomy and physiology; microbiology; pharmacology; health assessment; fundamentals of nursing; care of adults, mothers, children, and mental health patients; community health nursing; and nursing leadership. Students build skills in patient assessment, medication administration, clinical procedures, and communicating with patients and families. Graduates may take the Philippine Nursing Licensure Examination, given by the PRC. The program suits caring students who can handle long shifts and stay calm in stressful situations.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Staff nurse",
+      "Community health nurse",
+      "School nurse",
+      "Occupational health nurse",
+      "Nurse educator"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "Far Eastern University – Nicanor Reyes Medical Foundation"
+    ]
+  },
+  {
+    "Id": 56,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Medical Technology (Medical Laboratory Science)",
+    "Course_Code": "BSMedTech",
+    "Summary": "A program that trains students to perform the laboratory tests on blood, tissue, and other specimens that doctors use to diagnose disease.",
+    "Course_Description": "The Bachelor of Science in Medical Technology (BSMedTech) is a four-year degree course, which trains students to perform the laboratory tests on blood, tissue, and other specimens that doctors use to diagnose disease. The program is also known as Medical Laboratory Science. Coursework includes clinical chemistry, hematology, clinical microscopy, microbiology, immunology and serology, blood banking, histopathology, and laboratory management. Students build skills in accurate specimen handling, laboratory testing, quality control, and careful recording of results. The program takes 4 years, with a clinical laboratory internship. Graduates may take the Medical Technologist Licensure Examination, given by the PRC. The program suits students who enjoy laboratory work, are precise, and are comfortable handling blood and body specimens.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Medical technologist",
+      "Clinical laboratory scientist",
+      "Blood bank technologist",
+      "Laboratory quality officer",
+      "Research laboratory analyst"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "Centro Escolar University"
+    ]
+  },
+  {
+    "Id": 57,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Pharmacy",
+    "Course_Code": "BSPharm",
+    "Summary": "A program on medicines: how they are made, how they work in the body, and how they are used safely.",
+    "Course_Description": "The Bachelor of Science in Pharmacy (BSPharm) is a four-year degree course, which focuses on medicines, including how they are made, how they work in the body, and how they are used safely. Coursework includes pharmaceutical chemistry, pharmacology, pharmacognosy, pharmaceutics, pharmacy practice, dispensing, and pharmaceutical analysis. Students build skills in compounding and dispensing, understanding drug actions and interactions, and counseling patients on medicine use. Graduates may take the Pharmacist Licensure Examination, given by the PRC. The program suits students strong in chemistry and biology who are careful about accuracy.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "violet",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Community pharmacist",
+      "Hospital pharmacist",
+      "Pharmaceutical quality control analyst",
+      "Drug regulatory affairs officer",
+      "Pharmaceutical sales representative"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "Centro Escolar University"
+    ]
+  },
+  {
+    "Id": 58,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Physical Therapy",
+    "Course_Code": "BSPT",
+    "Summary": "A program on restoring and maintaining movement and physical function through exercise, hands-on techniques, and rehabilitation.",
+    "Course_Description": "The Bachelor of Science in Physical Therapy (BSPT) is a four-year degree course, which focuses on restoring and maintaining movement and physical function through exercise, hands-on techniques, and rehabilitation. Coursework includes anatomy, physiology, kinesiology, therapeutic exercise, electrotherapy, musculoskeletal and neurological physical therapy, and rehabilitation. Students build skills in movement and functional assessment, exercise prescription, and hands-on treatment techniques. The program takes 4 years, with clinical internship. Graduates may take the Physical Therapist Licensure Examination, given by the PRC. The program suits students who enjoy working with people directly and are interested in movement and recovery.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "yellow",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Physical therapist",
+      "Rehabilitation therapist",
+      "Sports rehabilitation specialist",
+      "Pediatric therapist",
+      "Wellness program provider"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "University of the East Ramon Magsaysay Memorial Medical Center"
+    ]
+  },
+  {
+    "Id": 59,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Occupational Therapy",
+    "Course_Code": "BSOT",
+    "Summary": "A program on helping people regain the ability to carry out daily activities after an injury, illness, or disability, by adapting tasks and environments.",
+    "Course_Description": "The Bachelor of Science in Occupational Therapy (BSOT) is a four-year degree course, which focuses on helping people regain the ability to carry out daily activities after an injury, illness, or disability, by adapting tasks and environments. Coursework includes anatomy, neuroscience, human development, occupational performance, therapeutic activities, mental health, pediatrics, and adaptive equipment. Students build skills in assessing daily-living abilities, planning therapy activities, and adapting tasks and environments. The program takes 4 years, with clinical internship. Graduates may take the Occupational Therapist Licensure Examination, given by the PRC. The program suits patient, creative students who want to help people regain independence.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Occupational therapist",
+      "Pediatric occupational therapist",
+      "Mental health therapist",
+      "Rehabilitation center staff",
+      "Early intervention specialist"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "University of Cebu"
+    ]
+  },
+  {
+    "Id": 60,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Radiologic Technology",
+    "Course_Code": "BSRT",
+    "Summary": "A program on the medical imaging equipment used to see inside the body, such as X-ray, computed tomography, and magnetic resonance imaging.",
+    "Course_Description": "The Bachelor of Science in Radiologic Technology (BSRT) is a four-year degree course, which focuses on the medical imaging equipment used to see inside the body, such as X-ray, computed tomography, and magnetic resonance imaging. Coursework includes anatomy, radiographic positioning, radiation physics, imaging equipment, radiation protection, computed tomography, and magnetic resonance imaging. Students build skills in operating imaging equipment, positioning patients, ensuring image quality, and observing radiation safety rules. The program takes 4 years, with clinical internship. Graduates may take the Radiologic Technologist Licensure Examination, given by the PRC. The program suits students who like technology and are interested in medical imaging.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "blue",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Radiologic technologist",
+      "X-ray technologist",
+      "CT and MRI technologist",
+      "Imaging center staff",
+      "Radiation safety assistant"
+    ],
+    "Colleges": [
+      "University of Santo Tomas",
+      "Far Eastern University – Nicanor Reyes Medical Foundation",
+      "Manila Central University"
+    ]
+  },
+  {
+    "Id": 61,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Respiratory Therapy",
+    "Course_Code": "BSRespT",
+    "Summary": "A program on the care of patients with breathing and lung problems, including the use of ventilators, oxygen therapy, and lung function tests.",
+    "Course_Description": "The Bachelor of Science in Respiratory Therapy (BSRespT) is a four-year degree course, which focuses on the care of patients with breathing and lung problems, including the use of ventilators, oxygen therapy, and lung function tests. Coursework includes cardiopulmonary anatomy and physiology, respiratory care equipment, mechanical ventilation, pulmonary function testing, pharmacology, and critical care. Students build skills in operating ventilators and oxygen equipment, assessing breathing, and responding in emergencies. The program takes 4 years, with clinical internship. Graduates may take the Respiratory Therapist Licensure Examination, given by the PRC. The program suits students who stay calm under pressure and are interested in critical care.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "violet",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Respiratory therapist",
+      "Critical care therapist",
+      "Pulmonary function technician",
+      "Home respiratory care provider",
+      "Hospital respiratory department staff"
+    ],
+    "Colleges": [
+      "University of Santo Tomas",
+      "Far Eastern University – Nicanor Reyes Medical Foundation",
+      "University of Cebu"
+    ]
+  },
+  {
+    "Id": 62,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Midwifery",
+    "Course_Code": "BSM",
+    "Summary": "A program on care during pregnancy, childbirth, and the period after birth, including newborn care and maternal and child health in communities.",
+    "Course_Description": "The Bachelor of Science in Midwifery (BSM) is generally a two- to four-year degree course, which focuses on care during pregnancy, childbirth, and the period after birth, including newborn care and maternal and child health in communities. Coursework includes anatomy and physiology, normal and abnormal pregnancy, labor and delivery, postpartum and newborn care, family planning, and community health. Students build skills in prenatal assessment, assisting deliveries, newborn care, and health teaching for mothers and families. The program typically takes 2 to 4 years, depending on the program level. Graduates may take the Midwifery Licensure Examination, given by the PRC. The program suits compassionate students interested in maternal and child health.",
+    "Category": "Health & medicine",
+    "Duration": "Typically 2 to 4 years",
+    "Icon": "+",
+    "Color": "yellow",
+    "Strand": [
+      "STEM",
+      "GAS"
+    ],
+    "Careers": [
+      "Midwife",
+      "Community health worker",
+      "Birthing clinic staff",
+      "Rural health unit midwife",
+      "Maternal health program assistant"
+    ],
+    "Colleges": [
+      "Manila Central University",
+      "Our Lady of Fatima University",
+      "Davao Doctors College"
+    ]
+  },
+  {
+    "Id": 63,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Nutrition and Dietetics",
+    "Course_Code": "BSND",
+    "Summary": "A program on the role of food in health and disease.",
+    "Course_Description": "The Bachelor of Science in Nutrition and Dietetics (BSND) is a four-year degree course, which focuses on the role of food in health and disease. Students learn to assess nutrition, plan diets, and run community nutrition programs. Coursework includes human nutrition, biochemistry, food science, diet therapy, community nutrition, nutrition assessment, and food service management. Students build skills in assessing nutritional status, planning diets for different conditions, and teaching healthy eating. Graduates may take the Nutritionist-Dietitian Licensure Examination, given by the PRC. The program suits students interested in food and health who like helping people change their eating habits.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Nutritionist-dietitian",
+      "Clinical dietitian",
+      "Community nutrition worker",
+      "Food service manager",
+      "Wellness consultant"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 64,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Speech-Language Pathology",
+    "Course_Code": "BSSLP",
+    "Summary": "A program on disorders of speech, language, voice, and swallowing, and on how to assess and treat communication difficulties in children and adults.",
+    "Course_Description": "The Bachelor of Science in Speech-Language Pathology (BSSLP) is generally a four-year degree course, which focuses on disorders of speech, language, voice, and swallowing, and on how to assess and treat communication difficulties in children and adults. Coursework includes anatomy of speech and hearing, language development, phonetics, communication disorders, voice and swallowing disorders, and assessment and therapy methods. Students build skills in evaluating speech and language, planning therapy, and working with people who have communication difficulties. The program suits patient listeners with an interest in language and human communication.",
+    "Category": "Health & medicine",
+    "Duration": "Typically 4 years",
+    "Icon": "+",
+    "Color": "peach",
+    "Strand": [
+      "STEM",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Speech-language pathologist",
+      "Speech therapist",
+      "Early intervention specialist",
+      "Rehabilitation center staff",
+      "Special education support staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "University of Cebu"
+    ]
+  },
+  {
+    "Id": 65,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Public Health",
+    "Course_Code": "BSPH",
+    "Summary": "A program on the health of whole communities rather than individual patients, including how diseases spread and how they can be prevented.",
+    "Course_Description": "The Bachelor of Science in Public Health (BSPH) is a four-year degree course, which focuses on the health of whole communities rather than individual patients, including how diseases spread and how they can be prevented. Coursework includes epidemiology, biostatistics, environmental and occupational health, health education, health policy, and community health program management. Students build skills in analyzing health data, planning health programs, and communicating health information to communities. The program suits students interested in the health of communities and in prevention.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "blue",
+    "Strand": [
+      "STEM",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Public health officer",
+      "Epidemiology assistant",
+      "Health educator",
+      "Community health program coordinator",
+      "Health policy assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of the Philippines Visayas"
+    ]
+  },
+  {
+    "Id": 66,
+    "Degree": "Doctor of",
+    "Course_Name": "Optometry",
+    "Course_Code": "OD",
+    "Summary": "A program on examining the eyes, measuring vision, and correcting visual problems with lenses and other methods.",
+    "Course_Description": "The Doctor of Optometry (OD) is a professional degree course, which focuses on examining the eyes, measuring vision, and correcting visual problems with lenses and other methods. It includes clinical training in eye care. Coursework includes ocular anatomy and physiology, optics, vision science, refraction, contact lenses, ocular disease, and clinical optometry. Students build skills in eye examination, measuring refractive errors, prescribing corrective lenses, and recognizing eye conditions that need referral. Graduates may take the Optometrist Licensure Examination, given by the PRC. The program suits students interested in vision and optics who like detailed clinical work.",
+    "Category": "Health & medicine",
+    "Duration": "Varies by institution",
+    "Icon": "+",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Optometrist",
+      "Eye clinic staff",
+      "Contact lens specialist",
+      "Vision screening provider",
+      "Optical shop manager"
+    ],
+    "Colleges": [
+      "Centro Escolar University",
+      "Manila Central University",
+      "Emilio Aguinaldo College"
+    ]
+  },
+  {
+    "Id": 67,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Psychology",
+    "Course_Code": "BSPsych",
+    "Summary": "A program on human behavior and mental processes.",
+    "Course_Description": "The Bachelor of Science in Psychology (BSPsych) is a four-year degree course, which focuses on human behavior and mental processes. Students learn how psychologists study people through research, testing, and observation. Some schools offer it as a Bachelor of Arts. Coursework includes general psychology, developmental psychology, abnormal psychology, social psychology, experimental psychology, psychological statistics, and psychological assessment. Students build skills in research and data analysis, interviewing, test administration, and critical thinking about human behavior. Graduates of the Bachelor of Science program may take the Psychometrician Licensure Examination, given by the PRC. Practice as a psychologist requires further study. The program suits students curious about why people think and act as they do.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "mint",
+    "Strand": [
+      "HUMSS",
+      "STEM"
+    ],
+    "Careers": [
+      "Psychometrician",
+      "Human resource staff",
+      "Guidance associate",
+      "Research assistant",
+      "Community program worker"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University"
+    ]
+  },
+  {
+    "Id": 68,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Sociology",
+    "Course_Code": "ABSoc",
+    "Summary": "A program on society, social groups, and institutions, and on how and why societies change.",
+    "Course_Description": "The Bachelor of Arts in Sociology (ABSoc) is a four-year degree course, which focuses on society, social groups, and institutions, and on how and why societies change. Coursework includes sociological theory, social research methods, social statistics, social stratification, family and community, and Philippine social problems. Students build skills in designing surveys, analyzing social data, and explaining how institutions shape behavior. The program suits students who like asking why societies are organized the way they are.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "blue",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Social researcher",
+      "Community development worker",
+      "Policy analyst",
+      "Program coordinator",
+      "Non-government organization staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University"
+    ]
+  },
+  {
+    "Id": 69,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Political Science",
+    "Course_Code": "ABPolSci",
+    "Summary": "A program on government, political systems, and public policy, with emphasis on the Philippine political system and constitutional principles.",
+    "Course_Description": "The Bachelor of Arts in Political Science (ABPolSci) is a four-year degree course, which focuses on government, political systems, and public policy, with emphasis on the Philippine political system and constitutional principles. Coursework includes political theory, comparative politics, Philippine government and politics, international relations, public policy, and research methods. Students build skills in analyzing political systems and policies, argument, and research and writing. The program suits students who follow public affairs closely and enjoy debate. It is also a common preparation for law.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "§",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Policy analyst",
+      "Legislative staff",
+      "Government officer",
+      "Political researcher",
+      "Campaign or advocacy staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University"
+    ]
+  },
+  {
+    "Id": 70,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Economics",
+    "Course_Code": "BSEcon",
+    "Summary": "A program on how individuals, businesses, and governments use limited resources.",
+    "Course_Description": "The Bachelor of Science in Economics (BSEcon) is a four-year degree course, which focuses on how individuals, businesses, and governments use limited resources. It relies heavily on mathematics and statistics. Coursework includes microeconomics, macroeconomics, econometrics, development economics, international trade, public finance, and mathematics for economics. Students build skills in quantitative analysis, economic modeling, interpreting data, and evaluating policies. The program suits students who are good with mathematics and interested in how markets and governments allocate resources.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "mint",
+    "Strand": [
+      "ABM",
+      "STEM"
+    ],
+    "Careers": [
+      "Economist",
+      "Economic research analyst",
+      "Policy analyst",
+      "Financial analyst",
+      "Bank analyst"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University"
+    ]
+  },
+  {
+    "Id": 71,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Anthropology",
+    "Course_Code": "ABAnthro",
+    "Summary": "A program on human societies, cultures, and origins, including cultural practices, language, and archaeology, often with attention to Philippine ethnic communities.",
+    "Course_Description": "The Bachelor of Arts in Anthropology (ABAnthro) is a four-year degree course, which focuses on human societies, cultures, and origins, including cultural practices, language, and archaeology, often with attention to Philippine ethnic communities. Coursework includes cultural anthropology, archaeology, linguistic anthropology, ethnography, Philippine ethnic groups, and research methods. Students build skills in fieldwork and interviewing, cultural analysis, and observing communities. The program suits students curious about different cultures who are comfortable working in unfamiliar communities.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Cultural researcher",
+      "Museum staff",
+      "Heritage conservation assistant",
+      "Community development worker",
+      "Research assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University"
+    ]
+  },
+  {
+    "Id": 72,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "History",
+    "Course_Code": "ABHist",
+    "Summary": "A program on past events, societies, and institutions.",
+    "Course_Description": "The Bachelor of Arts in History (ABHist) is a four-year degree course, which focuses on past events, societies, and institutions. Students learn how to evaluate sources and write historical analysis covering Philippine, Asian, and world history. Coursework includes Philippine history, Asian and world history, historiography, research methods, and history of ideas and institutions. Students build skills in evaluating primary sources, building an argument from evidence, and writing research papers. The program suits students who enjoy reading and research and want to understand how the past shapes the present.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "peach",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Historian",
+      "Museum curator",
+      "Archivist",
+      "History teacher (with education units)",
+      "Researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 73,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Philosophy",
+    "Course_Code": "ABPhil",
+    "Summary": "A program on basic questions about reasoning, ethics, knowledge, and existence.",
+    "Course_Description": "The Bachelor of Arts in Philosophy (ABPhil) is a four-year degree course, which focuses on basic questions about reasoning, ethics, knowledge, and existence. It emphasizes careful reading, argument, and clear writing. Coursework includes logic, ethics, metaphysics, epistemology, history of philosophy, political philosophy, and philosophy of science. Students build skills in analyzing arguments, reasoning carefully, and writing and speaking clearly. The program suits students who enjoy questions without simple answers and like reading difficult texts.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✦",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Researcher",
+      "Writer",
+      "Teacher (with education units)",
+      "Policy analyst",
+      "Ethics and compliance staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 74,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "International Studies",
+    "Course_Code": "ABIS",
+    "Summary": "A program on relations among nations, including diplomacy, international law, and the global economy, together with the study of regions and foreign languages.",
+    "Course_Description": "The Bachelor of Arts in International Studies (ABIS) is a four-year degree course, which focuses on relations among nations, including diplomacy, international law, and the global economy, together with the study of regions and foreign languages. Coursework includes international relations, diplomacy, international law and organizations, global economics, regional studies, and foreign language courses. Students build skills in analyzing global issues, writing policy reports, and communicating across cultures. The program suits students interested in world affairs and languages.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "blue",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Foreign affairs staff",
+      "International organization staff",
+      "Policy analyst",
+      "Research analyst",
+      "Cultural exchange coordinator"
+    ],
+    "Colleges": [
+      "De La Salle University",
+      "Miriam College",
+      "Ateneo de Manila University"
+    ]
+  },
+  {
+    "Id": 75,
+    "Degree": "Bachelor of",
+    "Course_Name": "Public Administration",
+    "Course_Code": "BPA",
+    "Summary": "A program on managing government offices and public services, including policy, local governance, and public budgets.",
+    "Course_Description": "The Bachelor of Public Administration (BPA) is a four-year degree course, which focuses on managing government offices and public services, including policy, local governance, and public budgets. Coursework includes public administration theory, public policy, local governance, public finance and budgeting, administrative law, and human resource management in government. Students build skills in policy analysis, budgeting, planning public programs, and understanding government processes. The program suits students who want to understand how government offices and services are run.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "peach",
+    "Strand": [
+      "HUMSS",
+      "ABM"
+    ],
+    "Careers": [
+      "Government administrator",
+      "Local government staff",
+      "Budget officer",
+      "Policy analyst",
+      "Program manager"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Polytechnic University of the Philippines",
+      "University of Southeastern Philippines"
+    ]
+  },
+  {
+    "Id": 76,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Social Work",
+    "Course_Code": "BSSW",
+    "Summary": "A program that prepares students to assist individuals, families, and communities facing social and economic hardship, with extensive fieldwork.",
+    "Course_Description": "The Bachelor of Science in Social Work (BSSW) is a four-year degree course, which prepares students to assist individuals, families, and communities facing social and economic hardship, with extensive fieldwork. Coursework includes social work theory and practice, human behavior and the social environment, casework, group work, community organization, social welfare policy, and research. Students build skills in interviewing, assessing needs, case management, and organizing community programs. The program takes 4 years, with fieldwork placement in social welfare agencies. Graduates may take the Social Worker Licensure Examination, given by the PRC. The program suits empathetic, patient students committed to helping people in difficult situations.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Social worker",
+      "Case manager",
+      "Community organizer",
+      "Child welfare worker",
+      "Social welfare officer"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Polytechnic University of the Philippines",
+      "University of the Philippines Cebu"
+    ]
+  },
+  {
+    "Id": 77,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Development Studies",
+    "Course_Code": "BSDevStud",
+    "Summary": "A program on poverty, inequality, and community development, with training in planning, evaluating, and researching development projects.",
+    "Course_Description": "The Bachelor of Science in Development Studies (BSDevStud) is a four-year degree course, which focuses on poverty, inequality, and community development, with training in planning, evaluating, and researching development projects. Coursework includes development theories, poverty and inequality, community development, project planning and evaluation, social research, and rural and urban development. Students build skills in community assessment, project design, and evaluating development programs. The program suits students who want to understand and address poverty and inequality at the community level.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "◉",
+    "Color": "peach",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Development worker",
+      "Project officer",
+      "Community development officer",
+      "Program evaluator",
+      "Non-government organization staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Manila"
+    ]
+  },
+  {
+    "Id": 78,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Communication",
+    "Course_Code": "ABComm",
+    "Summary": "A program on how messages are created and shared through media and between people.",
+    "Course_Description": "The Bachelor of Arts in Communication (ABComm) is a four-year degree course, which focuses on how messages are created and shared through media and between people. Students combine theory with writing and media production. Coursework includes communication theory, media and society, writing for media, public relations, communication research, and media production. Students build skills in writing for different audiences, public speaking, media production, and communication planning. The program suits students who express themselves well and are interested in media and public messages.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Public relations officer",
+      "Content writer",
+      "Social media manager",
+      "Communications officer",
+      "Media producer"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Polytechnic University of the Philippines",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 79,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Journalism",
+    "Course_Code": "ABJourn",
+    "Summary": "A program on gathering and reporting news for print, broadcast, and online platforms, with training in media law and ethics.",
+    "Course_Description": "The Bachelor of Arts in Journalism (ABJourn) is a four-year degree course, which focuses on gathering and reporting news for print, broadcast, and online platforms, with training in media law and ethics. Coursework includes news writing and reporting, editing, feature writing, photojournalism, broadcast journalism, media law and ethics, and online journalism. Students build skills in reporting, interviewing, fact-checking, and writing to deadline. The program suits curious students who write well and can work under time pressure.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "peach",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Reporter",
+      "Editor",
+      "Broadcast journalist",
+      "Photojournalist",
+      "Online news producer"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Polytechnic University of the Philippines",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 80,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Broadcasting",
+    "Course_Code": "ABBroad",
+    "Summary": "A program on making radio and television programs, including scriptwriting, announcing, directing, and studio operations.",
+    "Course_Description": "The Bachelor of Arts in Broadcasting (ABBroad) is a four-year degree course, which focuses on making radio and television programs, including scriptwriting, announcing, directing, and studio operations. Coursework includes radio and television production, broadcast writing, announcing, directing, audio and video editing, and broadcast law and ethics. Students build skills in scriptwriting, on-air speaking, studio and equipment operation, and production planning. The program suits students who are comfortable speaking on microphone or camera and interested in production.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Radio or TV announcer",
+      "Program producer",
+      "Scriptwriter",
+      "Video editor",
+      "Broadcast production assistant"
+    ],
+    "Colleges": [
+      "Polytechnic University of the Philippines",
+      "University of the East"
+    ]
+  },
+  {
+    "Id": 81,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Film",
+    "Course_Code": "ABFilm",
+    "Summary": "A program on making and studying films, from the script to the finished picture.",
+    "Course_Description": "The Bachelor of Arts in Film (ABFilm) is a four-year degree course, which focuses on making and studying films, from the script to the finished picture. Coursework includes screenwriting, directing, cinematography, editing, sound design, film history, and film criticism. Students build skills in storytelling, camera and editing work, and collaboration in a production team. The program suits students who love films and want to learn how they are made.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "peach",
+    "Strand": [
+      "Arts and Design",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Filmmaker",
+      "Screenwriter",
+      "Cinematographer",
+      "Film editor",
+      "Production assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "De La Salle-College of Saint Benilde"
+    ]
+  },
+  {
+    "Id": 82,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Literature",
+    "Course_Code": "ABLit",
+    "Summary": "A program on reading and analyzing fiction, poetry, drama, and essays from the Philippines and other countries, with training in literary theory and critical writing.",
+    "Course_Description": "The Bachelor of Arts in Literature (ABLit) is a four-year degree course, which focuses on reading and analyzing fiction, poetry, drama, and essays from the Philippines and other countries, with training in literary theory and critical writing. Coursework includes philippine, Asian, British, and American literature; world literature; literary theory and criticism; creative writing; and research. Students build skills in close reading, critical analysis, and clear and expressive writing. The program suits students who read widely and enjoy discussing and writing about books.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Writer",
+      "Editor",
+      "Publishing assistant",
+      "Content creator",
+      "Teacher (with education units)"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 83,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "English Language Studies",
+    "Course_Code": "ABEng",
+    "Summary": "A program on the English language and how it is used, including grammar, writing, and communication skills.",
+    "Course_Description": "The Bachelor of Arts in English Language Studies (ABEng) is a four-year degree course, which focuses on the English language and how it is used, including grammar, writing, and communication skills. Coursework includes English grammar and structure, linguistics, rhetoric, academic and professional writing, literature in English, and language and communication. Students build skills in accurate and persuasive writing, editing, and clear speaking. The program suits students with a strong command of English and an interest in how language works.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "yellow",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Writer",
+      "Editor",
+      "Copywriter",
+      "Language trainer",
+      "Communications specialist"
+    ],
+    "Colleges": [
+      "University of Santo Tomas",
+      "University of the Philippines Diliman",
+      "University of the Philippines Mindanao"
+    ]
+  },
+  {
+    "Id": 84,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Filipino",
+    "Course_Code": "ABFil",
+    "Summary": "A program on the Filipino language and its literature, including grammar, composition, translation, and the study of Philippine languages and culture.",
+    "Course_Description": "The Bachelor of Arts in Filipino (ABFil) is a four-year degree course, which focuses on the Filipino language and its literature, including grammar, composition, translation, and the study of Philippine languages and culture. Coursework includes Filipino grammar and linguistics, Philippine literature, translation, composition, history of the national language, and Philippine languages and culture. Students build skills in writing and speaking in Filipino, translating, and analyzing Philippine texts. The program suits students who take pride in the Filipino language and enjoy reading and writing in it.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "peach",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Translator",
+      "Editor",
+      "Writer",
+      "Researcher",
+      "Teacher (with education units)"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Polytechnic University of the Philippines",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 85,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Linguistics",
+    "Course_Code": "ABLing",
+    "Summary": "A program on the structure of human language, including sounds, grammar, and meaning, and on how languages change and are learned.",
+    "Course_Description": "The Bachelor of Arts in Linguistics (ABLing) is a four-year degree course, which focuses on the structure of human language, including sounds, grammar, and meaning, and on how languages change and are learned. Coursework includes phonetics and phonology, morphology, syntax, semantics, sociolinguistics, language acquisition, and research methods. Students build skills in analyzing language structure, research, and describing how languages differ and change. The program suits students curious about languages and how people learn them.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✎",
+    "Color": "blue",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Language researcher",
+      "Translator",
+      "Language program developer",
+      "Editor",
+      "Technical writer"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of the Philippines Mindanao"
+    ]
+  },
+  {
+    "Id": 86,
+    "Degree": "Bachelor of",
+    "Course_Name": "Fine Arts",
+    "Course_Code": "BFA",
+    "Summary": "A studio-based program in the visual arts.",
+    "Course_Description": "The Bachelor of Fine Arts (BFA) is a four-year degree course, which focuses on studio-based training in the visual arts. Students choose a major, such as Painting, Sculpture, Visual Communication, or Advertising Arts, and build technical skill alongside art history and theory. Coursework includes drawing, color theory, design principles, art history, and studio courses in the chosen major. Students build skills in artistic technique, visual communication, creative problem-solving, and presenting artwork. The program suits students who draw or create regularly and are ready to build a portfolio. Many schools ask for a portfolio or art test during admission.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✦",
+    "Color": "mint",
+    "Strand": [
+      "Arts and Design"
+    ],
+    "Careers": [
+      "Visual artist",
+      "Graphic designer",
+      "Illustrator",
+      "Art director",
+      "Advertising artist"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "Far Eastern University"
+    ]
+  },
+  {
+    "Id": 87,
+    "Degree": "Bachelor of",
+    "Course_Name": "Music",
+    "Course_Code": "BM",
+    "Summary": "A program that trains students in musical performance, composition, or music education through theory, history, and regular practice and performance.",
+    "Course_Description": "The Bachelor of Music (BM) is a four-year degree course, which trains students in musical performance, composition, or music education through theory, history, and regular practice and performance. Coursework includes music theory and harmony, ear training, music history, private instruction in the major instrument or voice, and ensemble work. Students build skills in performance, reading and writing music, and rehearsing and performing with others. The program suits students who already play an instrument or sing and are willing to practice daily. Schools usually require an audition.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✦",
+    "Color": "mint",
+    "Strand": [
+      "Arts and Design"
+    ],
+    "Careers": [
+      "Performing musician",
+      "Composer",
+      "Music teacher (with education units)",
+      "Choir director",
+      "Sound production assistant"
+    ],
+    "Colleges": [
+      "University of the Philippines College of Music",
+      "University of Santo Tomas",
+      "De La Salle-College of Saint Benilde"
+    ]
+  },
+  {
+    "Id": 88,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Theater Arts",
+    "Course_Code": "ABTheater",
+    "Summary": "A program on live theater, including acting, directing, stage design, and playwriting, with regular participation in productions.",
+    "Course_Description": "The Bachelor of Arts in Theater Arts (ABTheater) is a four-year degree course, which focuses on live theater, including acting, directing, stage design, and playwriting, with regular participation in productions. Coursework includes acting, directing, stagecraft and design, playwriting, voice and movement, and theater history. Students build skills in performance, stage production, and teamwork in rehearsals and productions. The program suits students who enjoy performing or working behind the scenes in live theater.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✦",
+    "Color": "yellow",
+    "Strand": [
+      "Arts and Design",
+      "HUMSS"
+    ],
+    "Careers": [
+      "Actor",
+      "Stage director",
+      "Stage manager",
+      "Playwright",
+      "Theater production crew"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "De La Salle-College of Saint Benilde"
+    ]
+  },
+  {
+    "Id": 89,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Multimedia Arts",
+    "Course_Code": "BSMMA",
+    "Summary": "A program that combines drawing, design, and digital tools to produce animation, graphics, video, and other visual content.",
+    "Course_Description": "The Bachelor of Science in Multimedia Arts (BSMMA) is a four-year degree course, which combines drawing, design, and digital tools to produce animation, graphics, video, and other visual content. Coursework includes drawing, 2D and 3D animation, digital illustration, graphic design, video production, and interactive media. Students build skills in digital design and animation software, visual storytelling, and producing media content. The program suits students who like drawing and digital tools.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "⌘",
+    "Color": "mint",
+    "Strand": [
+      "Arts and Design",
+      "TVL"
+    ],
+    "Careers": [
+      "Animator",
+      "Graphic designer",
+      "Motion graphics artist",
+      "Video editor",
+      "Digital illustrator"
+    ],
+    "Colleges": [
+      "De La Salle-College of Saint Benilde",
+      "CIIT College of Arts and Technology",
+      "Mapúa University"
+    ]
+  },
+  {
+    "Id": 90,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Industrial Design",
+    "Course_Code": "BSIndDes",
+    "Summary": "A program on designing manufactured products, from household items to equipment, with attention to how people use them.",
+    "Course_Description": "The Bachelor of Science in Industrial Design (BSIndDes) is a four-year degree course, which focuses on designing manufactured products, from household items to equipment, with attention to how people use them. Coursework includes design fundamentals, sketching and rendering, product design, materials and manufacturing processes, ergonomics, and design history. Students build skills in concept development, model making, three-dimensional thinking, and design presentation. The program suits students who like designing objects and thinking about how people use them.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "Arts and Design",
+      "STEM"
+    ],
+    "Careers": [
+      "Industrial designer",
+      "Product designer",
+      "Packaging designer",
+      "Furniture designer",
+      "Design researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "De La Salle-College of Saint Benilde"
+    ]
+  },
+  {
+    "Id": 91,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Fashion Design",
+    "Course_Code": "BSFD",
+    "Summary": "A program on designing and making clothing, including drawing, pattern making, sewing, textiles, and building a collection.",
+    "Course_Description": "The Bachelor of Science in Fashion Design (BSFD) is a four-year degree course, which focuses on designing and making clothing, including drawing, pattern making, sewing, textiles, and building a collection. Coursework includes fashion illustration, pattern making, garment construction, textiles, fashion history, and collection design. Students build skills in sketching designs, cutting and sewing, and developing a collection. The program suits creative students who enjoy sewing and design and can work with precision.",
+    "Category": "Arts & design",
+    "Duration": "4 years",
+    "Icon": "✦",
+    "Color": "mint",
+    "Strand": [
+      "Arts and Design",
+      "TVL"
+    ],
+    "Careers": [
+      "Fashion designer",
+      "Pattern maker",
+      "Garment technician",
+      "Costume designer",
+      "Fashion merchandiser"
+    ],
+    "Colleges": [
+      "De La Salle-College of Saint Benilde",
+      "SoFA Design Institute",
+      "iAcademy"
+    ]
+  },
+  {
+    "Id": 92,
+    "Degree": "Bachelor of Arts in",
+    "Course_Name": "Religious Studies or Theology",
+    "Course_Code": "ABRel",
+    "Summary": "A program on religious traditions, scripture, doctrine, and ethics.",
+    "Course_Description": "The Bachelor of Arts in Religious Studies or Theology (ABRel) is a four-year degree course, which focuses on religious traditions, scripture, doctrine, and ethics. It is typically offered by religious institutions and follows their tradition. Coursework includes sacred scripture, doctrine, Church history, moral theology or ethics, world religions, and philosophy. Students build skills in interpreting religious texts, reflective and critical thinking, and teaching and speaking. The program suits students with a strong interest in faith and religious traditions.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "✦",
+    "Color": "mint",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Religious educator",
+      "Pastoral worker",
+      "Campus ministry staff",
+      "Church program coordinator",
+      "Writer"
+    ],
+    "Colleges": [
+      "University of Santo Tomas",
+      "Ateneo de Manila University",
+      "Divine Word Seminary"
+    ]
+  },
+  {
+    "Id": 93,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Agriculture",
+    "Course_Code": "BSAgri",
+    "Summary": "A program on growing crops and raising animals.",
+    "Course_Description": "The Bachelor of Science in Agriculture (BSAgri) is a four-year degree course, which focuses on growing crops and raising animals. Students learn the science behind production and the management of a farm, with practical work in fields and laboratories. Most schools ask students to choose a major, such as Crop Science, Animal Science, or Soil Science. Coursework includes crop science, animal science, soil science, plant protection, agricultural economics, farm management, and agricultural extension. Students build skills in crop and livestock production, soil and pest management, and farm planning. Graduates may take the Agriculturist Licensure Examination, given by the PRC. The program suits students interested in farming and food production who are willing to do outdoor, hands-on work.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "peach",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Agriculturist",
+      "Farm manager",
+      "Crop or livestock technician",
+      "Agricultural extension worker",
+      "Agricultural supply representative"
+    ],
+    "Colleges": [
+      "University of the Philippines Los Baños",
+      "Central Luzon State University",
+      "Visayas State University"
+    ]
+  },
+  {
+    "Id": 94,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Agribusiness",
+    "Course_Code": "BSAgribus",
+    "Summary": "A program that applies business principles to agriculture, from running a farm enterprise to marketing farm products.",
+    "Course_Description": "The Bachelor of Science in Agribusiness (BSAgribus) is a four-year degree course, which applies business principles to agriculture, from running a farm enterprise to marketing farm products. Coursework includes agricultural economics, farm and agribusiness management, marketing of agricultural products, agricultural finance, supply chains, and cooperatives. Students build skills in business planning for farms and food enterprises, marketing, and financial management. The program suits students who want to combine farming knowledge with business skills.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "₱",
+    "Color": "violet",
+    "Strand": [
+      "ABM",
+      "TVL"
+    ],
+    "Careers": [
+      "Agribusiness manager",
+      "Farm enterprise manager",
+      "Agricultural marketing officer",
+      "Cooperative staff",
+      "Agricultural loan officer"
+    ],
+    "Colleges": [
+      "University of the Philippines Los Baños",
+      "Central Luzon State University",
+      "Xavier University – Ateneo de Cagayan"
+    ]
+  },
+  {
+    "Id": 95,
+    "Degree": "Bachelor of",
+    "Course_Name": "Agricultural Technology",
+    "Course_Code": "BAT",
+    "Summary": "A practice-oriented program on modern farming methods, with emphasis on production techniques, farm technology, and managing an agricultural enterprise.",
+    "Course_Description": "The Bachelor of Agricultural Technology (BAT) is a four-year degree course, which focuses on modern farming methods, with emphasis on production techniques, farm technology, and managing an agricultural enterprise. Coursework includes crop and animal production technology, farm machinery and mechanization, agricultural processing, farm enterprise management, and extension. Students build skills in applying modern farming techniques and running a small agricultural enterprise. The program suits students who prefer applied, field-based learning.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "⚙",
+    "Color": "violet",
+    "Strand": [
+      "TVL",
+      "STEM"
+    ],
+    "Careers": [
+      "Agricultural technologist",
+      "Farm supervisor",
+      "Agricultural extension worker",
+      "Farm entrepreneur",
+      "Production technician"
+    ],
+    "Colleges": [
+      "Central Luzon State University",
+      "Isabela State University",
+      "University of the Philippines Los Baños"
+    ]
+  },
+  {
+    "Id": 96,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Forestry",
+    "Course_Code": "BSF",
+    "Summary": "A program on managing and protecting forests and forest resources, including how forests grow and how they can be used without being destroyed.",
+    "Course_Description": "The Bachelor of Science in Forestry (BSF) is a four-year degree course, which focuses on managing and protecting forests and forest resources, including how forests grow and how they can be used without being destroyed. Coursework includes forest ecology, silviculture, forest mensuration, watershed management, forest products, wildlife conservation, and forest policy and law. Students build skills in forest inventory, mapping, and planning for sustainable use of forest resources. Graduates may take the Forester Licensure Examination, given by the PRC. The program suits students who enjoy being outdoors and care about forest conservation.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "peach",
+    "Strand": [
+      "STEM",
+      "GAS"
+    ],
+    "Careers": [
+      "Forester",
+      "Forest ranger",
+      "Environmental officer",
+      "Conservation project staff",
+      "Watershed management staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Los Baños",
+      "Visayas State University",
+      "Central Mindanao University"
+    ]
+  },
+  {
+    "Id": 97,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Fisheries",
+    "Course_Code": "BSFish",
+    "Summary": "A program on raising, catching, processing, and managing fish and other aquatic resources.",
+    "Course_Description": "The Bachelor of Science in Fisheries (BSFish) is a four-year degree course, which focuses on raising, catching, processing, and managing fish and other aquatic resources. Coursework includes fish biology, aquaculture, fish capture and processing, aquatic ecology, fish health and nutrition, and coastal resource management. Students build skills in fish and shellfish culture, handling and processing fish products, and managing fishery resources. Graduates may take the Fisheries Professional Licensure Examination, given by the PRC. The program suits students interested in aquatic life and food from the sea and inland waters.",
+    "Category": "Agriculture & environment",
+    "Duration": "4 years",
+    "Icon": "✿",
+    "Color": "blue",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Fisheries technologist",
+      "Aquaculturist",
+      "Fish farm manager",
+      "Fish processing supervisor",
+      "Coastal resource management staff"
+    ],
+    "Colleges": [
+      "University of the Philippines Visayas",
+      "Bicol University",
+      "Mindanao State University – Tawi-Tawi College of Technology and Oceanography"
+    ]
+  },
+  {
+    "Id": 98,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Hospitality Management",
+    "Course_Code": "BSHM",
+    "Summary": "A program on running hotels, restaurants, and related services, with a strong emphasis on customer service and practical training.",
+    "Course_Description": "The Bachelor of Science in Hospitality Management (BSHM) is a four-year degree course, which focuses on running hotels, restaurants, and related services, with a strong emphasis on customer service and practical training. Coursework includes food and beverage service, kitchen operations, front office and housekeeping, hospitality marketing, hospitality law, events management, and tourism basics. Students build skills in customer service, food handling, team supervision, and attention to guest needs. The program takes 4 years, including on-the-job training in hotels, restaurants, or similar establishments. The program suits friendly, adaptable students who are comfortable with irregular hours.",
+    "Category": "Hospitality & tourism",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "violet",
+    "Strand": [
+      "TVL",
+      "ABM"
+    ],
+    "Careers": [
+      "Hotel front office staff",
+      "Restaurant supervisor",
+      "Events coordinator",
+      "Food and beverage manager",
+      "Housekeeping supervisor"
+    ],
+    "Colleges": [
+      "Polytechnic University of the Philippines",
+      "Lyceum of the Philippines University",
+      "University of Santo Tomas"
+    ]
+  },
+  {
+    "Id": 99,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Tourism Management",
+    "Course_Code": "BSTM",
+    "Summary": "A program on the tourism sector, including planning destinations, running tours, and understanding how tourism affects culture and the environment.",
+    "Course_Description": "The Bachelor of Science in Tourism Management (BSTM) is a four-year degree course, which focuses on the tourism sector, including planning destinations, running tours, and understanding how tourism affects culture and the environment. Coursework includes tourism planning and development, tour operations, travel and tour services, cultural and heritage tourism, tourism policy, and sustainable tourism. Students build skills in planning tours and itineraries, customer service, and presenting destinations to visitors. The program takes 4 years, including on-the-job training. The program suits students who enjoy meeting people and are interested in places and cultures.",
+    "Category": "Hospitality & tourism",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "mint",
+    "Strand": [
+      "TVL",
+      "ABM"
+    ],
+    "Careers": [
+      "Tour operator",
+      "Tour guide",
+      "Travel consultant",
+      "Tourism officer",
+      "Destination marketing staff"
+    ],
+    "Colleges": [
+      "Polytechnic University of the Philippines",
+      "Lyceum of the Philippines University",
+      "University of the Philippines Asian Institute of Tourism"
+    ]
+  },
+  {
+    "Id": 100,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Culinary Management",
+    "Course_Code": "BSCM",
+    "Summary": "A program on preparing food and running kitchen operations.",
+    "Course_Description": "The Bachelor of Science in Culinary Management (BSCM) is a four-year degree course, which focuses on preparing food and running kitchen operations. Students learn cooking techniques, menu planning, food safety, and the management of food service businesses. Coursework includes culinary techniques, baking and pastry, food safety and sanitation, menu planning, cost control, and food service management. Students build skills in cooking and plating, kitchen organization, costing of dishes, and observing hygiene standards. The program takes 4 years, including kitchen practicum. The program suits students who love cooking and can work quickly in a busy kitchen.",
+    "Category": "Hospitality & tourism",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "violet",
+    "Strand": [
+      "TVL",
+      "ABM"
+    ],
+    "Careers": [
+      "Cook or chef",
+      "Pastry cook",
+      "Kitchen supervisor",
+      "Food service manager",
+      "Restaurant owner"
+    ],
+    "Colleges": [
+      "De La Salle-College of Saint Benilde",
+      "Enderun Colleges",
+      "Lyceum of the Philippines University"
+    ]
+  },
+  {
+    "Id": 101,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Travel Management",
+    "Course_Code": "BSTrM",
+    "Summary": "A program on the business of travel, including ticketing, reservations, itinerary planning, and the operation of travel agencies.",
+    "Course_Description": "The Bachelor of Science in Travel Management (BSTrM) is a four-year degree course, which focuses on the business of travel, including ticketing, reservations, itinerary planning, and the operation of travel agencies. Coursework includes travel agency operations, ticketing and reservations, itinerary planning, geography of destinations, tour packaging, and customer relations. Students build skills in booking systems, trip planning, and travel documentation. The program suits students who like geography and planning trips.",
+    "Category": "Hospitality & tourism",
+    "Duration": "4 years",
+    "Icon": "✳",
+    "Color": "yellow",
+    "Strand": [
+      "TVL",
+      "ABM"
+    ],
+    "Careers": [
+      "Travel agent",
+      "Ticketing officer",
+      "Tour coordinator",
+      "Reservations staff",
+      "Travel consultant"
+    ],
+    "Colleges": [
+      "Polytechnic University of the Philippines",
+      "Lyceum of the Philippines University",
+      "University of the Philippines Asian Institute of Tourism"
+    ]
+  },
+  {
+    "Id": 102,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Marine Transportation",
+    "Course_Code": "BSMT",
+    "Summary": "A program that prepares students to serve as deck officers on ships, with training in navigation, ship handling, and cargo operations.",
+    "Course_Description": "The Bachelor of Science in Marine Transportation (BSMT) is a four-year degree course, which prepares students to serve as deck officers on ships, with training in navigation, ship handling, and cargo operations. Coursework includes navigation, ship handling and maneuvering, cargo handling and stowage, maritime law, meteorology, ship safety, and maritime English. Students build skills in navigating ships, keeping watch, handling emergencies at sea, and working in a crew. The program takes 4 years, including a required period of shipboard training at sea. Marine deck officers are licensed by the PRC and certified under maritime training standards. The program suits physically fit, responsible students who are comfortable being away from home for long periods.",
+    "Category": "Engineering",
+    "Duration": "4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Deck officer",
+      "Third mate",
+      "Ship's navigator",
+      "Port operations staff",
+      "Shipping company staff"
+    ],
+    "Colleges": [
+      "Maritime Academy of Asia and the Pacific",
+      "John B. Lacson Foundation Maritime University",
+      "NYK-TDG Maritime Academy"
+    ]
+  },
+  {
+    "Id": 103,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Marine Engineering",
+    "Course_Code": "BSMarE",
+    "Summary": "A program on operating and maintaining the engines and mechanical systems of ships, including propulsion, power generation, and auxiliary machinery.",
+    "Course_Description": "The Bachelor of Science in Marine Engineering (BSMarE) is a four-year degree course, which focuses on operating and maintaining the engines and mechanical systems of ships, including propulsion, power generation, and auxiliary machinery. Coursework includes marine engines and propulsion systems, auxiliary machinery, marine electrical systems, thermodynamics, naval architecture basics, and ship maintenance. Students build skills in operating and repairing engines and machinery, troubleshooting, and working safely in an engine room. The program takes 4 years, including shipboard training. Marine engine officers are licensed by the PRC and certified under maritime training standards. The program suits students who like machinery and are prepared for demanding work at sea.",
+    "Category": "Engineering",
+    "Duration": "4 years",
+    "Icon": "⚙",
+    "Color": "blue",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Marine engineer officer",
+      "Third engineer",
+      "Ship maintenance engineer",
+      "Port engineer",
+      "Shipyard staff"
+    ],
+    "Colleges": [
+      "Maritime Academy of Asia and the Pacific",
+      "John B. Lacson Foundation Maritime University",
+      "NYK-TDG Maritime Academy"
+    ]
+  },
+  {
+    "Id": 104,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Naval Architecture and Marine Engineering",
+    "Course_Code": "BSNAME",
+    "Summary": "A program on designing, building, and testing ships and other floating structures.",
+    "Course_Description": "The Bachelor of Science in Naval Architecture and Marine Engineering (BSNAME) is generally a four-year degree course, which focuses on designing, building, and testing ships and other floating structures. Coursework includes ship design and construction, ship hydrostatics and stability, ship structures, marine propulsion, and ship systems. Students build skills in ship design calculations, drafting, and analyzing stability and performance. Graduates may take the licensure examinations for naval architects and marine engineers given by the PRC, where applicable. The program suits students strong in mathematics and physics who are interested in designing ships.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Naval architect",
+      "Ship designer",
+      "Shipyard engineer",
+      "Marine surveyor",
+      "Marine design draftsperson"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Maritime Academy of Asia and the Pacific"
+    ]
+  },
+  {
+    "Id": 105,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Air Transportation",
+    "Course_Code": "BSAT",
+    "Summary": "A program that combines flight training with academic subjects such as aerodynamics, weather, and aviation rules.",
+    "Course_Description": "The Bachelor of Science in Air Transportation (BSAT) is a four-year degree course, which combines flight training with academic subjects such as aerodynamics, weather, and aviation rules. Coursework includes aerodynamics, aircraft systems, air navigation, aviation meteorology, flight regulations, and flight training. Students build skills in flying aircraft, interpreting weather and navigation data, and following aviation safety procedures. The program takes 4 years, including flight training hours. Pilot licensing is handled through the Civil Aviation Authority of the Philippines (CAAP). The program suits disciplined, physically fit students who can meet strict medical and safety standards.",
+    "Category": "Engineering",
+    "Duration": "4 years",
+    "Icon": "⚙",
+    "Color": "mint",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Commercial pilot",
+      "First officer",
+      "Flight instructor",
+      "Aviation operations staff",
+      "Air traffic-related roles after further training"
+    ],
+    "Colleges": [
+      "Philippine State College of Aeronautics",
+      "PATTS College of Aeronautics",
+      "Airlink International Aviation College"
+    ]
+  },
+  {
+    "Id": 106,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Aircraft Maintenance Technology",
+    "Course_Code": "BSAMT",
+    "Summary": "A program on inspecting, maintaining, and repairing aircraft in line with aviation safety standards.",
+    "Course_Description": "The Bachelor of Science in Aircraft Maintenance Technology (BSAMT) is generally a four-year degree course, which focuses on inspecting, maintaining, and repairing aircraft in line with aviation safety standards. Coursework includes aircraft structures and systems, aircraft engines, avionics, maintenance procedures, aviation regulations, and safety management. Students build skills in inspecting and repairing aircraft, using technical manuals, and following strict safety standards. Aircraft maintenance personnel are certified through the Civil Aviation Authority of the Philippines (CAAP). The program suits careful students who enjoy mechanical work and take safety seriously.",
+    "Category": "Engineering",
+    "Duration": "Typically 4 years",
+    "Icon": "⚙",
+    "Color": "yellow",
+    "Strand": [
+      "STEM",
+      "TVL"
+    ],
+    "Careers": [
+      "Aircraft maintenance technician",
+      "Aircraft inspector",
+      "Avionics technician",
+      "Maintenance planner",
+      "Quality assurance staff"
+    ],
+    "Colleges": [
+      "Philippine State College of Aeronautics",
+      "PATTS College of Aeronautics",
+      "Airlink International Aviation College"
+    ]
+  },
+  {
+    "Id": 107,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Criminology",
+    "Course_Code": "BSCrim",
+    "Summary": "A program on the causes of crime, criminal law, and how crime is detected, investigated, and handled by the justice system.",
+    "Course_Description": "The Bachelor of Science in Criminology (BSCrim) is a four-year degree course, which focuses on the causes of crime, criminal law, and how crime is detected, investigated, and handled by the justice system. Coursework includes criminal law, criminal procedure, law enforcement administration, crime detection and investigation, forensic science, criminal sociology, and correctional administration. Students build skills in investigation, report writing, understanding of criminal law, and observing procedure. Graduates may take the Criminologist Licensure Examination, given by the PRC. The program suits disciplined, physically fit students interested in law and public safety.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "§",
+    "Color": "peach",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Police officer (after meeting entry requirements)",
+      "Criminologist",
+      "Investigator",
+      "Corrections officer",
+      "Security consultant"
+    ],
+    "Colleges": [
+      "Philippine College of Criminology",
+      "University of the Cordilleras",
+      "Lyceum of the Philippines University"
+    ]
+  },
+  {
+    "Id": 108,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Forensic Science",
+    "Course_Code": "BSFS",
+    "Summary": "A program on the scientific examination of evidence in criminal and legal cases, mainly in the laboratory.",
+    "Course_Description": "The Bachelor of Science in Forensic Science (BSFS) is generally a four-year degree course, which focuses on the scientific examination of evidence in criminal and legal cases, mainly in the laboratory. Coursework includes chemistry, biology, crime scene processing, fingerprint and document examination, ballistics, toxicology, and forensic laboratory methods. Students build skills in careful examination of evidence, laboratory analysis, and objective reporting. The program suits patient, detail-oriented students who are strong in science.",
+    "Category": "Health & medicine",
+    "Duration": "Typically 4 years",
+    "Icon": "§",
+    "Color": "yellow",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Forensic analyst",
+      "Crime laboratory technician",
+      "Fingerprint examiner",
+      "Document examiner",
+      "Evidence custodian"
+    ],
+    "Colleges": [
+      "University of Baguio",
+      "University of the Cordilleras"
+    ]
+  },
+  {
+    "Id": 109,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Industrial Security Management",
+    "Course_Code": "BSISM",
+    "Summary": "A program on protecting people, property, and facilities, including how to assess risk and plan security measures.",
+    "Course_Description": "The Bachelor of Science in Industrial Security Management (BSISM) is a four-year degree course, which focuses on protecting people, property, and facilities, including how to assess risk and plan security measures. Coursework includes security planning, risk assessment, loss prevention, security laws and regulations, industrial safety, and emergency management. Students build skills in assessing security risks, planning protection measures, and managing security personnel. The program suits alert, responsible students interested in protecting people and property.",
+    "Category": "Social sciences",
+    "Duration": "4 years",
+    "Icon": "§",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "GAS"
+    ],
+    "Careers": [
+      "Security manager",
+      "Security supervisor",
+      "Loss prevention officer",
+      "Safety officer",
+      "Security consultant"
+    ],
+    "Colleges": [
+      "Emilio Aguinaldo College",
+      "Philippine College of Criminology"
+    ]
+  },
+  {
+    "Id": 110,
+    "Degree": "Bachelor of Science in",
+    "Course_Name": "Exercise and Sports Sciences",
+    "Course_Code": "BSESS",
+    "Summary": "A program on human movement and physical performance, including how the body responds to exercise and how athletes are trained.",
+    "Course_Description": "The Bachelor of Science in Exercise and Sports Sciences (BSESS) is a four-year degree course, which focuses on human movement and physical performance, including how the body responds to exercise and how athletes are trained. Coursework includes anatomy, exercise physiology, biomechanics, fitness assessment, sports coaching, sports psychology, and nutrition for sports. Students build skills in assessing fitness, designing training programs, and coaching techniques. The program suits physically active students interested in how the body performs.",
+    "Category": "Health & medicine",
+    "Duration": "4 years",
+    "Icon": "+",
+    "Color": "violet",
+    "Strand": [
+      "Sports",
+      "STEM"
+    ],
+    "Careers": [
+      "Fitness trainer",
+      "Strength and conditioning coach",
+      "Sports coach",
+      "Wellness program staff",
+      "Sports program coordinator"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "University of the Philippines Mindanao"
+    ]
+  },
+  {
+    "Id": 111,
+    "Degree": "Doctor of",
+    "Course_Name": "Medicine",
+    "Course_Code": "MD",
+    "Summary": "The professional program on diagnosing, treating, and preventing illness.",
+    "Course_Description": "The Doctor of Medicine (MD) is a professional degree course, which focuses on diagnosing, treating, and preventing illness. Applicants must first finish a bachelor's degree with the required pre-medical subjects and pass the national medical admission test. Coursework includes anatomy; physiology; biochemistry; pathology; pharmacology; microbiology; and clinical clerkship in internal medicine, surgery, pediatrics, and obstetrics and gynecology. Students build skills in clinical reasoning, patient examination, diagnosis, and medical decision-making. The program takes 4 years of medical school after a bachelor's degree, followed by a postgraduate internship. Graduates may take the Physician Licensure Examination, given by the PRC. The program suits students committed to many years of study who can handle long hours and heavy responsibility.",
+    "Category": "Health & medicine",
+    "Duration": "4 years of medical school after a bachelor's degree",
+    "Icon": "+",
+    "Color": "yellow",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Physician",
+      "Medical specialist (after residency)",
+      "Public health physician",
+      "Medical researcher",
+      "Medical educator"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of Santo Tomas",
+      "Ateneo School of Medicine and Public Health"
+    ]
+  },
+  {
+    "Id": 112,
+    "Degree": null,
+    "Course_Name": "Law (Juris Doctor)",
+    "Course_Code": "JD",
+    "Summary": "The professional law degree.",
+    "Course_Description": "The Juris Doctor (JD) is a professional law degree course, which focuses on the study of Philippine law and legal practice. Applicants must already hold a bachelor's degree and pass the Philippine Law School Admission Test. Coursework includes constitutional law, civil law, criminal law, commercial law, remedial law, evidence, taxation, and legal ethics. Students build skills in legal reasoning, research, argument, and legal writing. Graduates take the Philippine Bar Examination, given by the Supreme Court, to be admitted to law practice. The program suits students who read a great deal, write well, and enjoy careful argument.",
+    "Category": "Social sciences",
+    "Duration": "About 4 years after a bachelor's degree",
+    "Icon": "§",
+    "Color": "violet",
+    "Strand": [
+      "HUMSS",
+      "ABM"
+    ],
+    "Careers": [
+      "Lawyer",
+      "Corporate counsel",
+      "Government attorney",
+      "Legal researcher",
+      "Judge (after years of practice)"
+    ],
+    "Colleges": [
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "San Beda University"
+    ]
+  },
+  {
+    "Id": 113,
+    "Degree": "Doctor of",
+    "Course_Name": "Dental Medicine",
+    "Course_Code": "DMD",
+    "Summary": "A professional program on the care of the teeth, gums, and mouth, with supervised clinical practice.",
+    "Course_Description": "The Doctor of Dental Medicine (DMD) is a professional degree course, which focuses on the care of the teeth, gums, and mouth, with supervised clinical practice. Coursework includes dental anatomy, oral pathology, dental materials, operative dentistry, periodontics, oral surgery, and orthodontics. Students build skills in fine manual work, diagnosing dental conditions, and patient care. Graduates may take the Dentist Licensure Examination, given by the PRC. The program suits students with steady hands, patience, and strong science foundations.",
+    "Category": "Health & medicine",
+    "Duration": "About 6 years including preparatory coursework; varies by institution",
+    "Icon": "+",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Dentist",
+      "Orthodontist (after specialization)",
+      "Dental clinic owner",
+      "Public health dentist",
+      "Dental educator"
+    ],
+    "Colleges": [
+      "University of the Philippines Manila",
+      "University of the East",
+      "Centro Escolar University"
+    ]
+  },
+  {
+    "Id": 114,
+    "Degree": "Doctor of",
+    "Course_Name": "Veterinary Medicine",
+    "Course_Code": "DVM",
+    "Summary": "A professional program on the health and diseases of animals, covering both small and large animals.",
+    "Course_Description": "The Doctor of Veterinary Medicine (DVM) is a professional degree course, which focuses on the health and diseases of animals, covering both small and large animals. Coursework includes animal anatomy, physiology, pathology, pharmacology, animal diseases, surgery, and clinical practice. Students build skills in examining and treating animals, performing basic surgery, and managing animal health. Graduates may take the Veterinarian Licensure Examination, given by the PRC. The program suits students who love animals and can handle the physical and emotional demands of animal care.",
+    "Category": "Health & medicine",
+    "Duration": "About 6 years including preparatory coursework; varies by institution",
+    "Icon": "+",
+    "Color": "peach",
+    "Strand": [
+      "STEM"
+    ],
+    "Careers": [
+      "Veterinarian",
+      "Livestock veterinarian",
+      "Animal quarantine officer",
+      "Veterinary clinic owner",
+      "Veterinary researcher"
+    ],
+    "Colleges": [
+      "University of the Philippines Los Baños",
+      "Central Luzon State University",
+      "Cagayan State University"
+    ]
   }
 ]
