@@ -25,6 +25,16 @@
   const writeSet = (key, values) => localStorage.setItem(key, JSON.stringify([...values]));
   let saved = readSet(savedKey);
 
+  // Which sidebar link is lit: "find", "careers", "strand" or "saved"
+  const navParams = new URLSearchParams(location.search);
+  let activeNav = navParams.get("nav") === "strand" ? "strand" : (navParams.has("careers") ? "careers" : null);
+  const syncNav = () => {
+    const mode = showSaved ? "saved" : (activeNav || "find");
+    [["find", "[data-find-link]"], ["careers", "[data-careers-link]"],
+     ["strand", "[data-strand-link]"], ["saved", "[data-saved-link]"]]
+      .forEach(([name, selector]) => document.querySelector(selector)?.classList.toggle("active", mode === name));
+  };
+
   const updateSavedCount = () => {
     // count only bookmarks that still match a course on the page (ignores old or deleted ones)
     savedCount.textContent = String([...saved].filter((id) => cards.some((c) => c.dataset.id === id)).length);
@@ -51,8 +61,7 @@
     });
 
     savedBanner.hidden = !showSaved;
-    document.querySelector("[data-find-link]")?.classList.toggle("active", !showSaved);
-    document.querySelector("[data-saved-link]")?.classList.toggle("active", showSaved);
+    syncNav();
 
     resultCount.textContent = `(${visible})`;
     empty.hidden = visible !== 0;
@@ -107,12 +116,13 @@
 
   let searchTimer;
   search.addEventListener("input", () => {
+    activeNav = null;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(filterCourses, 120);
   });
   document.querySelector("#search-button").addEventListener("click", filterCourses);
-  strand.addEventListener("change", filterCourses);
-  categoryInputs.forEach((input) => input.addEventListener("change", filterCourses));
+  strand.addEventListener("change", () => { activeNav = null; filterCourses(); });
+  categoryInputs.forEach((input) => input.addEventListener("change", () => { activeNav = categoryInputs.some((box) => box.checked) ? "careers" : null; filterCourses(); }));
   sort.addEventListener("change", () => {
     const ordered = [...cards].sort((a, b) => sort.value === "az"
       ? a.dataset.title.localeCompare(b.dataset.title)
@@ -121,6 +131,7 @@
   });
 
   const clearSearchAndFilters = () => {
+    activeNav = null;
     search.value = "";
     strand.value = "";
     showSaved = false;
@@ -130,12 +141,13 @@
   };
   document.querySelector("#clear-filters").addEventListener("click", clearSearchAndFilters);
   document.querySelector("#show-all").addEventListener("click", () => {
-  showSaved = false;
-  history.replaceState(null, "", location.pathname);
-  filterCourses();
+    activeNav = null;
+    showSaved = false;
+    history.replaceState(null, "", location.pathname);
+    filterCourses();
   });
 
-// On this page the sidebar link switches instantly, with no reload
+  // On this page the sidebar link switches instantly, with no reload
   document.querySelector("[data-saved-link]")?.addEventListener("click", (event) => {
     event.preventDefault();
     showSaved = true;
@@ -143,8 +155,25 @@
     filterCourses();
     document.querySelector("#courses").scrollIntoView({ behavior: "smooth" });
   });
+  // "Find a course": reset everything and un-light the other sidebar links (no reload needed)
+  document.querySelector("[data-find-link]")?.addEventListener("click", (event) => {
+    event.preventDefault();
+    clearSearchAndFilters();
+    document.querySelector("#courses").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  // "Browse by strand": show STEM courses and light up this link (no reload needed)
+  document.querySelector("[data-strand-link]")?.addEventListener("click", (event) => {
+    event.preventDefault();
+    clearSearchAndFilters();
+    activeNav = "strand";
+    search.value = "STEM";
+    history.replaceState(null, "", "?q=STEM&nav=strand#courses");
+    filterCourses();
+    document.querySelector("#courses").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   document.querySelector("#empty-clear").addEventListener("click", clearSearchAndFilters);
   document.querySelectorAll("[data-query]").forEach((button) => button.addEventListener("click", () => {
+    activeNav = null;
     search.value = button.dataset.query;
     filterCourses();
     document.querySelector("#courses").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -153,6 +182,24 @@
     search.value = link.dataset.filterShortcut;
     filterCourses();
   }));
+
+  // ---- Browse careers: jump to the "Areas of interest" filter (no pop-up) ----
+  const browseCareers = document.querySelector("#browse-careers");
+  const interestList = document.querySelector(".interest-list");
+  const focusAreas = () => {
+    activeNav = "careers";
+    syncNav();
+    if (!interestList) return;
+    (interestList.closest(".filters") || interestList).scrollIntoView({ behavior: "smooth", block: "start" });
+    interestList.classList.remove("flash");
+    void interestList.offsetWidth;   // restart the animation
+    interestList.classList.add("flash");
+    setTimeout(() => interestList.classList.remove("flash"), 1800);
+  };
+  if (browseCareers) browseCareers.addEventListener("click", (event) => {
+    event.preventDefault();
+    focusAreas();
+  });
 
   // ---- Add / edit course (editors only: these elements don't exist for other visitors) ----
   const dialog = document.querySelector("#add-course-dialog");
@@ -259,4 +306,13 @@
   updateSavedCount();
   filterCourses();
   if (initialQuery || showSaved) document.querySelector("#courses").scrollIntoView();
+
+  // Arriving from the sidebar on another page: /Course?careers=1 jumps to the areas of interest
+  const params = new URLSearchParams(location.search);
+  if (params.get("careers") === "1") {
+    focusAreas();
+    params.delete("careers");
+    const rest = params.toString();
+    history.replaceState(null, "", location.pathname + (rest ? "?" + rest : "") + location.hash);
+  }
 })();

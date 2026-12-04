@@ -186,5 +186,5 @@ C:/Users/acer/Downloads/CourseCompass/WACourseCompass/obj/Debug/net10.0/WACourse
 C:/Users/acer/Downloads/CourseCompass/WACourseCompass/obj/Debug/net10.0/ref/WACourseCompass.dll
 C:/Users/acer/Downloads/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/7thwygnr00-{0}-71uwl9i9dq-71uwl9i9dq.gz
 C:/Users/acer/Downloads/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/3ofo5ebn26-{0}-g7muiher8f-g7muiher8f.gz
-/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/7thwygnr00-{0}-j548ny3jjr-j548ny3jjr.gz
-/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/3ofo5ebn26-{0}-f3pwcb1yv2-f3pwcb1yv2.gz
+/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/7thwygnr00-{0}-yczbw8xh0p-yczbw8xh0p.gz
+/Users/admin/Desktop/CourseCompass/WACourseCompass/obj/Debug/net10.0/compressed/3ofo5ebn26-{0}-nedy8pqa7v-nedy8pqa7v.gz

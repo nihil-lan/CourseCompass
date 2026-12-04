@@ -5,6 +5,13 @@
     var onHome = controller == "Home" && action == "Index";
     var onBrowse = controller == "Course" && action == "Index";
     var crumb = ViewData["Breadcrumb"] as string ?? ViewData["Title"] as string ?? "";
+
+    // Which sidebar link is lit when the page loads
+    var qs = Context.Request.Query;
+    var careersNav = onBrowse && qs.ContainsKey("careers");
+    var strandNav  = onBrowse && qs["nav"].ToString() == "strand";
+    var savedNav   = onBrowse && qs["saved"].ToString() == "1";
+    var findActive = onBrowse && !careersNav && !strandNav && !savedNav;
 }
 <!DOCTYPE html>
 <html lang="en">
@@ -15,42 +22,65 @@
     <meta name="theme-color" content="#ffffff" />
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/explorer.css" asp-append-version="true" />
+    @* Restore the sidebar state before the page paints, so it doesn't flash *@
     <script>try{if(localStorage.getItem("coursecompass.sidebar")==="hidden")document.documentElement.classList.add("sidebar-hidden")}catch{}</script>
 </head>
 <body>
+
 <div class="app-shell">
- <div class="app-shell">
+
+    @* ---------- Sidebar ---------- *@
     <aside class="sidebar" id="sidebar">
-        <a class="brand" asp-controller="Home" asp-action="Index"><span class="brand-mark">C</span><span>Course<span class="brand-light">Compass</span><small>YOUR NEXT CHAPTER</small></span></a>
+        <a class="brand" asp-controller="Home" asp-action="Index">
+            <span class="brand-mark">C</span>
+            <span>Course<span class="brand-light">Compass</span><small>YOUR NEXT CHAPTER</small></span>
+        </a>
+
         <div class="side-label">EXPLORE</div>
         <a class="side-link @(onHome ? "active" : "")" asp-controller="Home" asp-action="Index"><span>⌂</span> Home</a>
-        <a class="side-link @(onBrowse ? "active" : "")" data-find-link asp-controller="Course" asp-action="Index" asp-fragment="courses"><span>⌕</span> Find a course</a>
-        <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-q="Engineering" asp-fragment="courses"><span>⌘</span> Browse careers</a>
-        <a class="side-link" asp-controller="Course" asp-action="Index" asp-route-q="STEM" asp-fragment="courses"><span>▦</span> Browse by strand</a>
+        <a class="side-link @(findActive ? "active" : "")" data-find-link asp-controller="Course" asp-action="Index" asp-fragment="courses"><span>⌕</span> Find a course</a>
+        <a class="side-link @(careersNav ? "active" : "")" id="browse-careers" data-careers-link asp-controller="Course" asp-action="Index" asp-route-careers="1" asp-fragment="courses"><span>⌘</span> Browse careers</a>
+        <a class="side-link @(strandNav ? "active" : "")" data-strand-link asp-controller="Course" asp-action="Index" asp-route-q="STEM" asp-route-nav="strand" asp-fragment="courses"><span>▦</span> Browse by strand</a>
+
         <div class="side-label side-label-lower">YOUR SPACE</div>
-        <a class="side-link" data-saved-link asp-controller="Course" asp-action="Index" asp-route-saved="1" asp-fragment="courses"><span>♡</span> Saved courses @if (onBrowse) {<span class="saved-count" id="saved-count">0</span>}</a>
-        <div class="sidebar-note"><span class="note-icon">✦</span><strong>A little direction<br>goes a long way.</strong><span>Discover a path that feels right for you.</span></div>
+        <a class="side-link @(savedNav ? "active" : "")" data-saved-link asp-controller="Course" asp-action="Index" asp-route-saved="1" asp-fragment="courses"><span>♡</span> Saved courses @if (onBrowse) {<span class="saved-count" id="saved-count">0</span>}</a>
+
+        <div class="sidebar-note">
+            <span class="note-icon">✦</span>
+            <strong>A little direction<br>goes a long way.</strong>
+            <span>Discover a path that feels right for you.</span>
+        </div>
     </aside>
-    
+
     <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar" aria-controls="sidebar" aria-expanded="true">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>
     </button>
 
+    @* ---------- Main area ---------- *@
     <main class="main-area" role="main">
-        <header class="topbar"><div class="breadcrumb">Explore <span>/</span> <strong>@crumb</strong></div><div class="top-actions">
-            @if (isEditor)
-            {
-                <span class="editor-badge"><i></i> Editor mode <button type="button" id="exit-editor">Exit</button></span>
-            }
-            <span class="today-label">Your future starts here</span></div></header>
+        <header class="topbar">
+            <div class="breadcrumb">Explore <span>/</span> <strong>@crumb</strong></div>
+            <div class="top-actions">
+                @if (isEditor)
+                {
+                    <span class="editor-badge"><i></i> Editor mode <button type="button" id="exit-editor">Exit</button></span>
+                }
+                <span class="today-label">Your future starts here</span>
+            </div>
+        </header>
 
         @RenderBody()
 
-        <footer class="page-footer"><span>A little exploring today can open up a world of possibilities tomorrow.</span><a asp-controller="Home" asp-action="Index">Back to home <span>→</span></a></footer>
+        <footer class="page-footer">
+            <span>A little exploring today can open up a world of possibilities tomorrow.</span>
+            <a asp-controller="Home" asp-action="Index">Back to home <span>→</span></a>
+        </footer>
     </main>
 </div>
 
-@* Editor authorization dialog: always rendered so visitors can enter the code *@
+@* ---------- Dialogs shared by every page ---------- *@
+
+@* Editor authorization: always rendered so visitors can enter the code *@
 <dialog class="course-dialog" id="editorAuthDialog">
     <form id="editorAuthForm">
         @Html.AntiForgeryToken()
@@ -66,6 +96,10 @@
     </form>
 </dialog>
 
+
+@* ---------- Scripts ---------- *@
+
+@* Sidebar toggle *@
 <script>
 (() => {
   const root = document.documentElement;
@@ -81,6 +115,7 @@
 })();
 </script>
 
+@* Secret key sequence opens the editor code dialog *@
 <script>
 (function () {
   const sequence = ['h','a','l','a','e','d','i','t'];
@@ -119,13 +154,15 @@
 })();
 </script>
 
+@* Exit editor mode (only rendered for editors) *@
 @if (isEditor)
 {
     <script>
     document.getElementById('exit-editor').addEventListener('click', async () => {
         const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
-        await fetch('/editor/logout', { method: 'POST', headers: { 'RequestVerificationToken': token } });
-        location.reload();
+        const res = await fetch('/editor/logout', { method: 'POST', headers: { 'RequestVerificationToken': token } });
+        if (res.ok) location.reload();
+        else alert('Exit failed (status ' + res.status + ')');
     });
     </script>
 }

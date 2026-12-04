@@ -131,3 +131,9 @@ html{min-width:350px;min-height:100%;font-size:14px;scroll-behavior:smooth}*{box
 .saved-banner button{padding:0;border:0;background:none;color:#6861cf;font-size:13px;font-weight:600;cursor:pointer}
 
 .filter-heading button{white-space:nowrap}
+
+.interest-list.flash { animation: areaFlash 1.8s ease; }
+@keyframes areaFlash {
+  0%, 100% { box-shadow: 0 0 0 0 transparent; }
+  20%, 60% { box-shadow: 0 0 0 4px #c9c0fb; border-radius: 12px; }
+}
