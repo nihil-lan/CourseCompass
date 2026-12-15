@@ -2061,33 +2061,6 @@
     ]
   },
   {
-    "Id": 55,
-    "Degree": "Bachelor of Science in",
-    "Course_Name": "Nursing",
-    "Course_Code": "BSN",
-    "Summary": "A program that prepares students to care for patients.",
-    "Course_Description": "The Bachelor of Science in Nursing (BSN) is a four-year degree course, which prepares students to care for patients. Lectures are paired with supervised practice in hospitals and communities, which make up a large part of the program. Coursework includes anatomy and physiology; microbiology; pharmacology; health assessment; fundamentals of nursing; care of adults, mothers, children, and mental health patients; community health nursing; and nursing leadership. Students build skills in patient assessment, medication administration, clinical procedures, and communicating with patients and families. Graduates may take the Philippine Nursing Licensure Examination, given by the PRC. The program suits caring students who can handle long shifts and stay calm in stressful situations.",
-    "Category": "Health & medicine",
-    "Duration": "4 years",
-    "Icon": "+",
-    "Color": "mint",
-    "Strand": [
-      "STEM"
-    ],
-    "Careers": [
-      "Staff nurse",
-      "Community health nurse",
-      "School nurse",
-      "Occupational health nurse",
-      "Nurse educator"
-    ],
-    "Colleges": [
-      "University of the Philippines Manila",
-      "University of Santo Tomas",
-      "Far Eastern University – Nicanor Reyes Medical Foundation"
-    ]
-  },
-  {
     "Id": 56,
     "Degree": "Bachelor of Science in",
     "Course_Name": "Medical Technology (Medical Laboratory Science)",

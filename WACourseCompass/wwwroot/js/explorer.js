@@ -25,7 +25,6 @@
   const writeSet = (key, values) => localStorage.setItem(key, JSON.stringify([...values]));
   let saved = readSet(savedKey);
 
-  // Which sidebar link is lit: "find", "careers", "strand" or "saved"
   const navParams = new URLSearchParams(location.search);
   let activeNav = navParams.get("nav") === "strand" ? "strand" : (navParams.has("careers") ? "careers" : null);
   const syncNav = () => {
@@ -36,7 +35,6 @@
   };
 
   const updateSavedCount = () => {
-    // count only bookmarks that still match a course on the page (ignores old or deleted ones)
     savedCount.textContent = String([...saved].filter((id) => cards.some((c) => c.dataset.id === id)).length);
   };
 
@@ -44,6 +42,9 @@
   [card.dataset.degree, card.dataset.title, card.dataset.code, card.dataset.school,
    card.dataset.strand, card.dataset.category, card.dataset.careers,
    card.dataset.summary, card.dataset.description].join(" ").toLocaleLowerCase()]));
+
+  const icons = new Map(cards.map((card) => [card, card.querySelector(".cover-symbol")?.textContent.trim() || ""]));
+  const selectedIcons = new Set();
 
   const filterCourses = () => {
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
@@ -55,7 +56,8 @@
       const matchesStrand = !strand.value || card.dataset.strand.split(",").includes(strand.value);
       const matchesCategories = !selectedCategories.length || selectedCategories.includes(card.dataset.category);
       const matchesSaved = !showSaved || saved.has(card.dataset.id);
-      const shown = matchesTerms && matchesStrand && matchesCategories && matchesSaved;
+      const matchesIcon = !selectedIcons.size || selectedIcons.has(icons.get(card));
+      const shown = matchesTerms && matchesStrand && matchesCategories && matchesSaved && matchesIcon;
       card.hidden = !shown;
       if (shown) visible++;
     });
@@ -71,7 +73,62 @@
     updateSavedCount();
   };
 
-  let openEdit = () => {};   // set below for editors
+  const iconButtons = new Map();
+  const syncIconButtons = () => iconButtons.forEach((btn, symbol) => {
+    const on = selectedIcons.has(symbol);
+    btn.classList.toggle("is-on", on);
+    btn.setAttribute("aria-pressed", String(on));
+  });
+  const iconNames = {
+    "⌘": "Technology", "+": "Health", "◉": "People & society", "₱": "Business & finance",
+    "⌂": "Design & building", "✳": "Hospitality & media", "⚙": "Engineering", "✎": "Education",
+    "✿": "Agriculture & environment", "§": "Law & public service", "✦": "General"
+  };
+  {
+    const counts = new Map();
+    cards.forEach((card) => {
+      const symbol = icons.get(card);
+      if (symbol) counts.set(symbol, (counts.get(symbol) || 0) + 1);
+    });
+    const after = document.querySelector(".interest-list");
+    if (after && counts.size) {
+      const wrap = document.createElement("div");
+      wrap.className = "icon-filter";
+      wrap.innerHTML = '<div class="icon-filter-list"></div>';
+      const list = wrap.querySelector(".icon-filter-list");
+      [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).forEach(([symbol, n]) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "icon-chip";
+        const label = iconNames[symbol] || "Other";
+        btn.title = `${label}: ${n} course${n === 1 ? "" : "s"}`;
+        btn.setAttribute("aria-label", btn.title);
+        btn.setAttribute("aria-pressed", "false");
+        const sym = document.createElement("span");
+        sym.className = "icon-chip-symbol";
+        sym.textContent = symbol;
+        const name = document.createElement("span");
+        name.className = "icon-chip-name";
+        name.textContent = label;
+        const count = document.createElement("span");
+        count.className = "icon-chip-count";
+        count.textContent = String(n);
+        btn.append(sym, name, count);
+        btn.addEventListener("click", () => {
+          if (selectedIcons.has(symbol)) selectedIcons.delete(symbol);
+          else selectedIcons.add(symbol);
+          activeNav = selectedIcons.size ? "careers" : null;
+          syncIconButtons();
+          filterCourses();
+        });
+        iconButtons.set(symbol, btn);
+        list.append(btn);
+      });
+      after.replaceWith(wrap);
+    }
+  }
+
+  let openEdit = () => {};
 
   const wireCard = (card, index) => {
     const key = card.dataset.id;
@@ -122,7 +179,7 @@
   });
   document.querySelector("#search-button").addEventListener("click", filterCourses);
   strand.addEventListener("change", () => { activeNav = null; filterCourses(); });
-  categoryInputs.forEach((input) => input.addEventListener("change", () => { activeNav = categoryInputs.some((box) => box.checked) ? "careers" : null; filterCourses(); }));
+  categoryInputs.forEach((input) => input.addEventListener("change", () => { activeNav = null; filterCourses(); }));
   sort.addEventListener("change", () => {
     const ordered = [...cards].sort((a, b) => sort.value === "az"
       ? a.dataset.title.localeCompare(b.dataset.title)
@@ -132,6 +189,8 @@
 
   const clearSearchAndFilters = () => {
     activeNav = null;
+    selectedIcons.clear();
+    syncIconButtons();
     search.value = "";
     strand.value = "";
     showSaved = false;
@@ -147,7 +206,6 @@
     filterCourses();
   });
 
-  // On this page the sidebar link switches instantly, with no reload
   document.querySelector("[data-saved-link]")?.addEventListener("click", (event) => {
     event.preventDefault();
     showSaved = true;
@@ -155,13 +213,11 @@
     filterCourses();
     document.querySelector("#courses").scrollIntoView({ behavior: "smooth" });
   });
-  // "Find a course": reset everything and un-light the other sidebar links (no reload needed)
   document.querySelector("[data-find-link]")?.addEventListener("click", (event) => {
     event.preventDefault();
     clearSearchAndFilters();
     document.querySelector("#courses").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  // "Browse by strand": show STEM courses and light up this link (no reload needed)
   document.querySelector("[data-strand-link]")?.addEventListener("click", (event) => {
     event.preventDefault();
     clearSearchAndFilters();
@@ -183,25 +239,23 @@
     filterCourses();
   }));
 
-  // ---- Browse careers: jump to the "Areas of interest" filter (no pop-up) ----
   const browseCareers = document.querySelector("#browse-careers");
-  const interestList = document.querySelector(".interest-list");
-  const focusAreas = () => {
+  const focusIcons = () => {
     activeNav = "careers";
     syncNav();
-    if (!interestList) return;
-    (interestList.closest(".filters") || interestList).scrollIntoView({ behavior: "smooth", block: "start" });
-    interestList.classList.remove("flash");
-    void interestList.offsetWidth;   // restart the animation
-    interestList.classList.add("flash");
-    setTimeout(() => interestList.classList.remove("flash"), 1800);
+    const list = document.querySelector(".icon-filter-list");
+    if (!list) return;
+    (list.closest(".filters") || list).scrollIntoView({ behavior: "smooth", block: "start" });
+    list.classList.remove("flash");
+    void list.offsetWidth;
+    list.classList.add("flash");
+    setTimeout(() => list.classList.remove("flash"), 1800);
   };
   if (browseCareers) browseCareers.addEventListener("click", (event) => {
     event.preventDefault();
-    focusAreas();
+    focusIcons();
   });
 
-  // ---- Add / edit course (editors only: these elements don't exist for other visitors) ----
   const dialog = document.querySelector("#add-course-dialog");
   const form = document.querySelector("#add-course-form");
   const openBtn = document.querySelector("#open-add-course");
@@ -299,7 +353,6 @@
     });
   }
 
-  // Arriving from the Home search or a sidebar shortcut: /Course?q=STEM
   const initialQuery = new URLSearchParams(location.search).get("q");
   if (initialQuery) search.value = initialQuery;
 
@@ -307,10 +360,9 @@
   filterCourses();
   if (initialQuery || showSaved) document.querySelector("#courses").scrollIntoView();
 
-  // Arriving from the sidebar on another page: /Course?careers=1 jumps to the areas of interest
   const params = new URLSearchParams(location.search);
   if (params.get("careers") === "1") {
-    focusAreas();
+    focusIcons();
     params.delete("careers");
     const rest = params.toString();
     history.replaceState(null, "", location.pathname + (rest ? "?" + rest : "") + location.hash);
