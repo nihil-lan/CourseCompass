@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WACourseCompass")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4df325b00bdde88c6119a42315e52139c47bffb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad13c2c9d9d37edc5a12821f825b320bca986b5f")]
 [assembly: System.Reflection.AssemblyProductAttribute("WACourseCompass")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WACourseCompass")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
