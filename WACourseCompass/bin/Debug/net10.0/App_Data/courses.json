@@ -1131,13 +1131,45 @@
     ],
     "Careers": [
       "Paralegal",
-      "Legal researcher",
-      "Compliance officer",
-      "Contracts administrator",
-      "Corporate legal staff"
+      "Legal Assistant",
+      "Legal Officer",
+      "Legal Researcher",
+      "Compliance Specialist",
+      "Compliance Director",
+      "Regulatory Affairs Associate",
+      "Contract Management Specialist",
+      "Corporate Affairs Manager",
+      "Corporate Counsel",
+      "Policy Director",
+      "Public Policy Manager",
+      "Legislative Officer",
+      "Local Government Administrator",
+      "Liaison Officer",
+      "Document Controller",
+      "Claims Analyst",
+      "Human Resources Manager",
+      "Legal Tech Specialist",
+      "Advocacy Lead",
+      "Program Director",
+      "Startup Founder",
+      "Social Enterprise Leader"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "San Beda University",
+      "University of Asia and the Pacific",
+      "Far Eastern University",
+      "Polytechnic University of the Philippines",
+      "De La Salle University - Dasmariñas",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Ateneo de Davao University",
+      "Saint Louis University",
+      "San Beda College Alabang",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Lyceum of the Philippines University"
     ]
   },
   {
@@ -1179,14 +1211,41 @@
       "ABM"
     ],
     "Careers": [
-      "Management accountant",
-      "Cost accountant",
-      "Budget analyst",
-      "Financial analyst",
-      "Finance officer"
+      "Management Accountant",
+      "Cost Accountant",
+      "Financial Analyst",
+      "Budget Analyst",
+      "Financial Planning and Analysis (FP&A) Specialist",
+      "Internal Auditor",
+      "Financial Controller",
+      "Chief Financial Officer (CFO)",
+      "General Accountant",
+      "Corporate Treasurer",
+      "Finance Reporting Analyst",
+      "Business Consultant",
+      "Financial Advisor",
+      "Accounts Payable Specialist",
+      "Accounts Receivable Administrator",
+      "Accounting Associate",
+      "Finance Officer",
+      "Payroll Officer",
+      "Tax Accountant",
+      "Credit Analyst"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "Polytechnic University of the Philippines",
+      "University of the East",
+      "Far Eastern University",
+      "De La Salle University - Dasmariñas",
+      "Southville International School and Colleges",
+      "National University",
+      "University of Asia and the Pacific",
+      "San Beda University",
+      "Saint Louis University"
     ]
   },
   {
@@ -1204,14 +1263,29 @@
       "ABM"
     ],
     "Careers": [
-      "Internal auditor",
-      "Risk analyst",
-      "Compliance officer",
-      "Fraud examiner",
-      "Audit associate"
+      "Internal Auditor",
+      "Risk Analyst",
+      "Compliance Officer",
+      "Fraud Examiner",
+      "Audit Associate",
+      "IT Auditor",
+      "Forensic Accountant",
+      "Internal Control Specialist",
+      "Governance, Risk, and Compliance (GRC) Analyst",
+      "Audit Manager"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Far Eastern University",
+      "Polytechnic University of the Philippines",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "University of the East",
+      "National University",
+      "Centro Escolar University",
+      "San Beda University",
+      "De La Salle University - Dasmariñas",
+      "University of San Carlos",
+      "Saint Louis University"
     ]
   },
   {
@@ -1230,14 +1304,28 @@
       "GAS"
     ],
     "Careers": [
-      "Real estate broker",
-      "Appraiser",
-      "Property manager",
-      "Real estate consultant",
-      "Sales agent"
+      "Real Estate Broker",
+      "Real Estate Appraiser",
+      "Property Manager",
+      "Real Estate Consultant",
+      "Real Estate Sales Agent",
+      "Leasing Manager",
+      "Asset Manager",
+      "Land Development Specialist",
+      "Real Estate Analyst",
+      "Mortgage Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "De La Salle - College of Saint Benilde",
+      "University of Santo Tomas",
+      "Trinity University of Asia",
+      "Lyceum of the Philippines University",
+      "New Era University",
+      "University of the Cordilleras",
+      "University of Cebu",
+      "University of San Jose-Recoletos",
+      "San Beda College Alabang",
+      "Gardner College"
     ]
   },
   {
@@ -1256,14 +1344,28 @@
       "GAS"
     ],
     "Careers": [
-      "Administrative officer",
-      "Executive assistant",
-      "Records officer",
-      "Office manager",
-      "Secretary"
+      "Administrative Officer",
+      "Executive Assistant",
+      "Records Officer",
+      "Office Manager",
+      "Secretary",
+      "Legal Transcriptionist",
+      "Medical Transcriptionist",
+      "Virtual Assistant",
+      "Customer Service Supervisor",
+      "Human Resources Assistant"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Polytechnic University of the Philippines",
+      "Technological University of the Philippines",
+      "University of the East",
+      "Far Eastern University",
+      "Centro Escolar University",
+      "National University",
+      "Rizal Technological University",
+      "Eulogio Amang Rodriguez Institute of Science and Technology",
+      "University of Manila",
+      "Cavite State University"
     ]
   },
   {
@@ -1282,14 +1384,28 @@
       "GAS"
     ],
     "Careers": [
-      "Customs broker",
-      "Import and export documentation officer",
-      "Logistics coordinator",
-      "Freight forwarding officer",
-      "Trade compliance officer"
+      "Licensed Customs Broker",
+      "Import and Export Documentation Officer",
+      "Logistics Coordinator",
+      "Freight Forwarding Officer",
+      "Trade Compliance Officer",
+      "Supply Chain Analyst",
+      "Tariff Analyst",
+      "Port Operations Specialist",
+      "Shipping Coordinator",
+      "Customs Operations Officer"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Lyceum of the Philippines University",
+      "Philippine Maritime Institute (PMI Colleges)",
+      "Adamson University",
+      "De La Salle University - Dasmariñas",
+      "University of Cebu",
+      "University of Luzon",
+      "Asian Institute of Maritime Studies",
+      "John B. Lacson Foundation Maritime University",
+      "Maritime Academy of Asia and the Pacific",
+      "Batangas State University"
     ]
   },
   {
@@ -1308,14 +1424,29 @@
       "GAS"
     ],
     "Careers": [
-      "Elementary school teacher",
-      "Private tutor",
-      "Learning center teacher",
-      "Curriculum assistant",
-      "Education program staff"
+      "Elementary School Teacher",
+      "Private Tutor",
+      "Learning Center Teacher",
+      "Curriculum Assistant",
+      "Education Program Staff",
+      "Instructional Material Developer",
+      "Academic Coordinator",
+      "School Registrar Assistant",
+      "Reading Specialist",
+      "Child Development Worker"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Philippine Normal University",
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "West Visayas State University",
+      "Saint Louis University",
+      "Cebu Normal University",
+      "Silliman University",
+      "Xavier University - Ateneo de Cagayan",
+      "Bulacan State University"
     ]
   },
   {
@@ -1334,14 +1465,29 @@
       "GAS"
     ],
     "Careers": [
-      "High school teacher",
-      "Subject tutor",
-      "Learning facilitator",
-      "Instructional materials writer",
-      "Education program staff"
+      "High School Teacher",
+      "Subject Tutor",
+      "Learning Facilitator",
+      "Instructional Materials Writer",
+      "Education Program Staff",
+      "Academic Coordinator",
+      "Curriculum Developer",
+      "School Administrator",
+      "Online ESL Instructor",
+      "Assessment Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Philippine Normal University",
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "West Visayas State University",
+      "Saint Louis University",
+      "Cebu Normal University",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Polytechnic University of the Philippines"
     ]
   },
   {
@@ -1360,14 +1506,28 @@
       "GAS"
     ],
     "Careers": [
-      "Kindergarten teacher",
-      "Preschool teacher",
-      "Daycare center worker",
-      "Early learning program coordinator",
-      "Children's activity facilitator"
+      "Kindergarten Teacher",
+      "Preschool Teacher",
+      "Daycare Center Worker",
+      "Early Learning Program Coordinator",
+      "Children's Activity Facilitator",
+      "Childcare Center Director",
+      "Early Childhood Curriculum Designer",
+      "Parent Educator",
+      "Montessori Teacher",
+      "Early Literacy Tutor"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Philippine Normal University",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Miriam College",
+      "Trinity University of Asia",
+      "Centro Escolar University",
+      "Far Eastern University",
+      "Silliman University",
+      "University of San Carlos"
     ]
   },
   {
@@ -1386,14 +1546,28 @@
       "GAS"
     ],
     "Careers": [
-      "Special education teacher",
-      "Inclusive classroom teacher",
-      "Learning support aide",
-      "Early intervention facilitator",
-      "Education program staff"
+      "Special Education Teacher",
+      "Inclusive Classroom Teacher",
+      "Learning Support Aide",
+      "Early Intervention Facilitator",
+      "Education Program Staff",
+      "Behavioral Therapist Assistant",
+      "Individualized Education Plan (IEP) Coordinator",
+      "Shadow Teacher",
+      "SPED Center Administrator",
+      "Disability Advocate"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Philippine Normal University",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Miriam College",
+      "University of San Carlos",
+      "Silliman University",
+      "Saint Louis University",
+      "Trinity University of Asia",
+      "Cebu Normal University"
     ]
   },
   {
@@ -1412,14 +1586,28 @@
       "HUMSS"
     ],
     "Careers": [
-      "Physical education teacher",
-      "Sports coach",
-      "Fitness instructor",
-      "Recreation program leader",
-      "Athletic program coordinator"
+      "Physical Education Teacher",
+      "Sports Coach",
+      "Fitness Instructor",
+      "Recreation Program Leader",
+      "Athletic Program Coordinator",
+      "Personal Trainer",
+      "Sports Official or Referee",
+      "Wellness Coach",
+      "Sports Facility Manager",
+      "Dance and Movement Instructor"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "Philippine Normal University",
+      "Polytechnic University of the Philippines",
+      "De La Salle University Manila",
+      "University of the East",
+      "Far Eastern University",
+      "University of Mindanao",
+      "Mindanao State University - Marawi",
+      "West Visayas State University"
     ]
   },
   {
@@ -1438,13 +1626,28 @@
       "GAS"
     ],
     "Careers": [
-      "Technical-vocational teacher",
-      "Skills trainer",
-      "Training center instructor",
-      "Livelihood program facilitator"
+      "Technical-Vocational Teacher",
+      "Skills Trainer",
+      "Training Center Instructor",
+      "Livelihood Program Facilitator",
+      "TESDA Assessor",
+      "Curriculum Specialist for Tech-Voc",
+      "Workshop Supervisor",
+      "Corporate Technical Trainer",
+      "TVET Program Coordinator",
+      "Instructional Lab Manager"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Technological University of the Philippines",
+      "Marikina Polytechnic College",
+      "Polytechnic University of the Philippines",
+      "Don Mariano Marcos Memorial State University",
+      "Batangas State University",
+      "Cebu Technological University",
+      "Cavite State University",
+      "Tarlac State University",
+      "Bicol University",
+      "Nueva Ecija University of Science and Technology"
     ]
   },
   {
@@ -1463,13 +1666,28 @@
       "HUMSS"
     ],
     "Careers": [
-      "Arts teacher",
-      "Music teacher",
-      "Cultural program coordinator",
-      "Community arts facilitator"
+      "Arts Teacher",
+      "Music Teacher",
+      "Cultural Program Coordinator",
+      "Community Arts Facilitator",
+      "Theater Arts Instructor",
+      "Dance Instructor",
+      "Museum Educator",
+      "Arts Events Organizer",
+      "Heritage Conservation Assistant",
+      "Cultural Researcher"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Philippine Normal University",
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "De La Salle - College of Saint Benilde",
+      "St. Scholastica's College Manila",
+      "University of San Carlos",
+      "Silliman University",
+      "Bicol University",
+      "West Visayas State University",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -1488,14 +1706,28 @@
       "GAS"
     ],
     "Careers": [
-      "Librarian",
+      "Licensed Librarian",
       "Archivist",
-      "Records manager",
-      "Information officer",
-      "Digital collections assistant"
+      "Records Manager",
+      "Information Officer",
+      "Digital Collections Assistant",
+      "Cataloger",
+      "Metadata Specialist",
+      "Research Analyst",
+      "Knowledge Manager",
+      "Library Systems Administrator"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "Philippine Normal University",
+      "Polytechnic University of the Philippines",
+      "University of the East",
+      "University of San Carlos",
+      "Saint Louis University",
+      "Xavier University - Ateneo de Cagayan",
+      "Ateneo de Naga University",
+      "Benguet State University"
     ]
   },
   {
@@ -1513,14 +1745,30 @@
       "STEM"
     ],
     "Careers": [
-      "Power systems engineer",
-      "Electrical design engineer",
-      "Plant electrical engineer",
-      "Utility engineer",
-      "Project engineer"
+      "Power Systems Engineer",
+      "Electrical Design Engineer",
+      "Plant Electrical Engineer",
+      "Utility Engineer",
+      "Project Engineer",
+      "Electrical Maintenance Engineer",
+      "Substation Engineer",
+      "Renewable Energy Engineer",
+      "Control Systems Engineer",
+      "Electrical Inspector"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Technological Institute of the Philippines",
+      "Batangas State University",
+      "Polytechnic University of the Philippines",
+      "Technological University of the Philippines",
+      "Saint Louis University",
+      "University of San Carlos",
+      "Cebu Institute of Technology - University",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -1538,14 +1786,30 @@
       "STEM"
     ],
     "Careers": [
-      "Electronics design engineer",
-      "Telecommunications engineer",
-      "Test engineer",
-      "Instrumentation engineer",
-      "Field service engineer"
+      "Electronics Design Engineer",
+      "Telecommunications Engineer",
+      "Test Engineer",
+      "Instrumentation Engineer",
+      "Field Service Engineer",
+      "Broadcast Engineer",
+      "RF (Radio Frequency) Engineer",
+      "Semiconductor Engineer",
+      "Automation Engineer",
+      "Network Systems Engineer"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "De La Salle University Manila",
+      "University of the Philippines Diliman",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "Ateneo de Manila University",
+      "Technological Institute of the Philippines",
+      "Polytechnic University of the Philippines",
+      "Batangas State University",
+      "University of San Carlos",
+      "Saint Louis University",
+      "Don Bosco Technical College",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -1563,14 +1827,30 @@
       "STEM"
     ],
     "Careers": [
-      "Embedded systems engineer",
-      "Network engineer",
-      "Hardware engineer",
-      "Firmware developer",
-      "Systems engineer"
+      "Embedded Systems Engineer",
+      "Network Engineer",
+      "Hardware Engineer",
+      "Firmware Developer",
+      "Systems Engineer",
+      "Software Engineer",
+      "Cybersecurity Engineer",
+      "IoT (Internet of Things) Developer",
+      "Cloud Infrastructure Engineer",
+      "Robotics Engineer"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Mapúa University",
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "Technological Institute of the Philippines",
+      "Polytechnic University of the Philippines",
+      "FEU Institute of Technology",
+      "University of San Carlos",
+      "Batangas State University",
+      "Cebu Institute of Technology - University",
+      "Asia Pacific College"
     ]
   },
   {
@@ -1588,14 +1868,29 @@
       "STEM"
     ],
     "Careers": [
-      "Process engineer",
-      "Production engineer",
-      "Quality control engineer",
-      "Environmental engineer",
-      "Research and development engineer"
+      "Process Engineer",
+      "Production Engineer",
+      "Quality Control Engineer",
+      "Environmental Engineer",
+      "Research and Development Engineer",
+      "Plant Engineer",
+      "Safety Engineer",
+      "Petrochemical Engineer",
+      "Food Processing Engineer",
+      "Materials Engineer"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "University of the Philippines Los Baños",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "Mapúa University",
+      "University of San Carlos",
+      "Batangas State University",
+      "Adamson University",
+      "Saint Louis University",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Cebu Institute of Technology - University"
     ]
   },
   {
@@ -1613,14 +1908,29 @@
       "STEM"
     ],
     "Careers": [
-      "Industrial engineer",
-      "Quality assurance engineer",
-      "Production planner",
-      "Supply chain analyst",
-      "Operations analyst"
+      "Industrial Engineer",
+      "Quality Assurance Engineer",
+      "Production Planner",
+      "Supply Chain Analyst",
+      "Operations Analyst",
+      "Process Improvement Specialist",
+      "Logistics Manager",
+      "Ergonomics Specialist",
+      "Project Manager",
+      "Business Systems Analyst"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "De La Salle University Manila",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "Ateneo de Manila University",
+      "Technological Institute of the Philippines",
+      "Polytechnic University of the Philippines",
+      "University of San Carlos",
+      "Batangas State University",
+      "Saint Louis University",
+      "Adamson University"
     ]
   },
   {
@@ -1638,14 +1948,28 @@
       "STEM"
     ],
     "Careers": [
-      "Sanitary engineer",
-      "Water treatment engineer",
-      "Plumbing designer",
-      "Solid waste management officer",
-      "Environmental compliance officer"
+      "Sanitary Engineer",
+      "Water Treatment Engineer",
+      "Plumbing Designer",
+      "Solid Waste Management Officer",
+      "Environmental Compliance Officer",
+      "Wastewater Systems Engineer",
+      "Public Health Engineer",
+      "Drainage and Flood Control Engineer",
+      "Environmental Consultant",
+      "Water Quality Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Mapúa University",
+      "National University",
+      "Batangas State University",
+      "University of the Cordilleras",
+      "Western Mindanao State University",
+      "University of Baguio",
+      "Saint Louis University",
+      "Technological Institute of the Philippines",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -1663,14 +1987,28 @@
       "STEM"
     ],
     "Careers": [
-      "Geodetic engineer",
-      "Land surveyor",
-      "GIS specialist",
+      "Geodetic Engineer",
+      "Land Surveyor",
+      "GIS Specialist",
       "Cartographer",
-      "Land development officer"
+      "Land Development Officer",
+      "Remote Sensing Analyst",
+      "Photogrammetrist",
+      "Hydrographic Surveyor",
+      "Geospatial Data Analyst",
+      "Topographic Surveyor"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Caraga State University",
+      "University of Southeastern Philippines",
+      "Visayas State University",
+      "Mariano Marcos State University",
+      "University of Saint Louis Tuguegarao",
+      "Bicol University",
+      "Saint Louis University",
+      "Naga College Foundation",
+      "Feati University"
     ]
   },
   {
@@ -1688,14 +2026,28 @@
       "STEM"
     ],
     "Careers": [
-      "Mining engineer",
-      "Mine planner",
-      "Mine safety officer",
-      "Mineral processing engineer",
-      "Exploration geologist's assistant"
+      "Mining Engineer",
+      "Mine Planner",
+      "Mine Safety Officer",
+      "Mineral Processing Engineer",
+      "Exploration Geologist's Assistant",
+      "Geotechnical Engineer",
+      "Quarry Operations Manager",
+      "Mine Ventilation Engineer",
+      "Environmental Reclamation Specialist",
+      "Drilling and Blasting Engineer"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Mapúa University",
+      "Cebu Institute of Technology - University",
+      "Saint Louis University",
+      "Adamson University",
+      "Caraga State University",
+      "University of Southeastern Philippines",
+      "Palawan State University",
+      "Bicol University",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -1713,14 +2065,23 @@
       "STEM"
     ],
     "Careers": [
-      "Metallurgical engineer",
-      "Process metallurgist",
-      "Materials testing engineer",
-      "Quality control engineer",
-      "Foundry engineer"
+      "Metallurgical Engineer",
+      "Process Metallurgist",
+      "Materials Testing Engineer",
+      "Quality Control Engineer",
+      "Foundry Engineer",
+      "Extractive Metallurgist",
+      "Physical Metallurgist",
+      "Corrosion Engineer",
+      "Welding Engineer",
+      "Production Supervisor"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "Batangas State University"
     ]
   },
   {
@@ -1738,14 +2099,24 @@
       "STEM"
     ],
     "Careers": [
-      "Materials engineer",
-      "Quality control engineer",
-      "Materials testing technician",
-      "Research assistant",
-      "Product development engineer"
+      "Materials Engineer",
+      "Quality Control Engineer",
+      "Materials Testing Technician",
+      "Research Assistant",
+      "Product Development Engineer",
+      "Polymer Engineer",
+      "Ceramics Engineer",
+      "Semiconductor Process Engineer",
+      "Failure Analysis Engineer",
+      "Composite Materials Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Mapúa University",
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "University of Santo Tomas"
     ]
   },
   {
@@ -1763,14 +2134,24 @@
       "STEM"
     ],
     "Careers": [
-      "Aerospace engineer",
-      "Aircraft design engineer",
-      "Avionics engineer",
-      "Flight test engineer",
-      "Aircraft systems engineer"
+      "Aerospace Engineer",
+      "Aircraft Design Engineer",
+      "Avionics Engineer",
+      "Flight Test Engineer",
+      "Aircraft Systems Engineer",
+      "Propulsion Engineer",
+      "Aerodynamics Engineer",
+      "Structural Analysis Engineer",
+      "Satellite Systems Engineer",
+      "Aircraft Maintenance Engineer"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "Ateneo de Davao University",
+      "PATTS College of Aeronautics",
+      "Philippine State College of Aeronautics",
+      "WCC Aeronautical & Technological College",
+      "Holy Angel University",
+      "FEATI University"
     ]
   },
   {
@@ -1788,14 +2169,28 @@
       "STEM"
     ],
     "Careers": [
-      "Agricultural engineer",
-      "Irrigation engineer",
-      "Farm machinery designer",
-      "Post-harvest technologist",
-      "Food processing engineer"
+      "Agricultural and Biosystems Engineer",
+      "Irrigation Engineer",
+      "Farm Machinery Designer",
+      "Post-Harvest Technologist",
+      "Food Processing Engineer",
+      "Agricultural Structures Engineer",
+      "Renewable Energy Systems Engineer",
+      "Soil and Water Conservation Engineer",
+      "Aquaculture Engineer",
+      "Agro-Industrial Project Manager"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Los Baños",
+      "Central Luzon State University",
+      "Visayas State University",
+      "Benguet State University",
+      "Mariano Marcos State University",
+      "Central Mindanao University",
+      "University of Southeastern Philippines",
+      "Cavite State University",
+      "Bicol University",
+      "University of Southern Mindanao"
     ]
   },
   {
@@ -1814,14 +2209,28 @@
       "STEM"
     ],
     "Careers": [
-      "Interior designer",
-      "Space planner",
-      "Furniture and lighting designer",
-      "Set and exhibit designer",
-      "Design consultant"
+      "Licensed Interior Designer",
+      "Space Planner",
+      "Furniture and Lighting Designer",
+      "Set and Exhibit Designer",
+      "Design Consultant",
+      "Commercial Interior Designer",
+      "Residential Interior Designer",
+      "Visual Merchandiser",
+      "CAD and 3D Visualization Specialist",
+      "Color and Material Consultant"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
+      "De La Salle - College of Saint Benilde",
+      "Philippine School of Interior Design",
+      "SoFA Design Institute",
+      "Mapúa University",
+      "University of San Carlos",
+      "St. Scholastica's College Manila",
+      "College of the Holy Spirit Manila",
+      "Eulogio Amang Rodriguez Institute of Science and Technology"
     ]
   },
   {
@@ -1840,14 +2249,23 @@
       "STEM"
     ],
     "Careers": [
-      "Landscape architect",
-      "Park and garden designer",
-      "Site planner",
-      "Urban greening specialist",
-      "Landscape contractor"
+      "Licensed Landscape Architect",
+      "Park and Garden Designer",
+      "Site Planner",
+      "Urban Greening Specialist",
+      "Landscape Contractor",
+      "Environmental Design Consultant",
+      "Resort and Hospitality Landscape Designer",
+      "Estate and Subdivision Planner",
+      "Botanical Garden Curator",
+      "Green Roof and Vertical Garden Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Bulacan State University",
+      "University of San Carlos",
+      "Mapúa University",
+      "Technological Institute of the Philippines"
     ]
   },
   {
@@ -1866,14 +2284,24 @@
       "HUMSS"
     ],
     "Careers": [
-      "Environmental planner",
-      "Urban planner",
-      "Local government planning officer",
-      "Housing and land use analyst",
-      "GIS analyst"
+      "Licensed Environmental Planner",
+      "Urban and Regional Planner",
+      "Local Government Planning Officer",
+      "Housing and Land Use Analyst",
+      "GIS Analyst",
+      "Transportation Planner",
+      "Disaster Risk Reduction Planner",
+      "Environmental Policy Analyst",
+      "Real Estate Development Planner",
+      "Community Development Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Miriam College",
+      "University of the Philippines Los Baños",
+      "Ateneo de Manila University",
+      "Pamantasan ng Lungsod ng Maynila",
+      "University of San Carlos"
     ]
   },
   {
@@ -1892,14 +2320,29 @@
       "ABM"
     ],
     "Careers": [
-      "Systems analyst",
-      "Business analyst",
-      "Database administrator",
-      "IT project coordinator",
-      "ERP consultant"
+      "Systems Analyst",
+      "Business Analyst",
+      "Database Administrator",
+      "IT Project Coordinator",
+      "ERP Consultant",
+      "Information Systems Manager",
+      "IT Auditor",
+      "Enterprise Architect",
+      "Quality Assurance Analyst",
+      "Business Intelligence Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "De La Salle University Manila",
+      "Ateneo de Manila University",
+      "University of Santo Tomas",
+      "De La Salle - College of Saint Benilde",
+      "Mapúa University",
+      "University of the Philippines Los Baños",
+      "Technological Institute of the Philippines",
+      "Asia Pacific College",
+      "Polytechnic University of the Philippines",
+      "FEU Institute of Technology",
+      "University of San Carlos"
     ]
   },
   {
@@ -1918,14 +2361,29 @@
       "TVL"
     ],
     "Careers": [
-      "Game developer",
-      "Animator",
-      "Multimedia artist",
-      "Interactive media designer",
-      "Visual effects artist"
+      "Game Developer",
+      "2D and 3D Animator",
+      "Multimedia Artist",
+      "Interactive Media Designer",
+      "Visual Effects (VFX) Artist",
+      "Game Designer",
+      "UI/UX Designer",
+      "3D Modeler and Rigging Artist",
+      "Virtual Reality (VR) / Augmented Reality (AR) Developer",
+      "Video and Post-Production Editor"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "De La Salle - College of Saint Benilde",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "FEU Institute of Technology",
+      "iACADEMY",
+      "CIIT College of Arts and Technology",
+      "Asia Pacific College",
+      "University of the East",
+      "Technological Institute of the Philippines",
+      "University of San Carlos",
+      "University of Cebu"
     ]
   },
   {
@@ -1943,14 +2401,28 @@
       "STEM"
     ],
     "Careers": [
-      "Data scientist",
-      "Data analyst",
-      "Machine learning engineer",
-      "Business intelligence analyst",
-      "Statistician"
+      "Data Scientist",
+      "Data Analyst",
+      "Machine Learning Engineer",
+      "Business Intelligence Analyst",
+      "Statistician",
+      "Data Engineer",
+      "AI Research Scientist",
+      "Quantitative Analyst",
+      "Big Data Architect",
+      "Predictive Modeling Specialist"
     ],
     "Colleges": [
-      "University of the Philippines"
+      "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "Mapúa University",
+      "University of Santo Tomas",
+      "Asian Institute of Management",
+      "Technological Institute of the Philippines",
+      "FEU Institute of Technology",
+      "University of San Carlos",
+      "National University"
     ]
   },
   {
@@ -1968,15 +2440,25 @@
       "STEM"
     ],
     "Careers": [
-      "Geologist",
-      "Exploration geologist",
-      "Hazard assessment specialist",
-      "Environmental geologist",
-      "Groundwater specialist"
+      "Licensed Geologist",
+      "Exploration Geologist",
+      "Hazard Assessment Specialist",
+      "Environmental Geologist",
+      "Groundwater Specialist (Hydrogeologist)",
+      "Volcanologist",
+      "Seismologist",
+      "Mining Geologist",
+      "Geotechnical Consultant",
+      "Petroleum Geologist"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "Adamson University"
+      "Adamson University",
+      "Mapúa University",
+      "University of Southeastern Philippines",
+      "Partido State University",
+      "Negros Oriental State University",
+      "Saint Louis University"
     ]
   },
   {
@@ -1995,13 +2477,22 @@
     ],
     "Careers": [
       "Meteorologist",
-      "Weather forecaster",
-      "Climate analyst",
-      "Atmospheric data analyst",
-      "Research assistant"
+      "Weather Forecaster",
+      "Climate Analyst",
+      "Atmospheric Data Analyst",
+      "Research Assistant",
+      "Climatologist",
+      "Broadcast Meteorologist",
+      "Aviation Weather Briefer",
+      "Disaster Risk and Weather Modeler",
+      "Hydrometeorologist"
     ],
     "Colleges": [
-      "University of the Philippines Diliman"
+      "University of the Philippines Diliman",
+      "Mariano Marcos State University",
+      "Visayas State University",
+      "Bicol University",
+      "Central Luzon State University"
     ]
   },
   {
@@ -2020,16 +2511,28 @@
       "GAS"
     ],
     "Careers": [
-      "Environmental scientist",
-      "Environmental compliance officer",
-      "Environmental impact assessment analyst",
-      "Sustainability officer",
-      "Natural resource planner"
+      "Environmental Scientist",
+      "Environmental Compliance Officer",
+      "Environmental Impact Assessment (EIA) Analyst",
+      "Sustainability Officer",
+      "Natural Resource Planner",
+      "Ecology Researcher",
+      "Pollution Control Officer",
+      "Wildlife Conservationist",
+      "Waste Management Specialist",
+      "Environmental Consultant"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "University of the Philippines Los Baños",
-      "Ateneo de Manila University"
+      "Ateneo de Manila University",
+      "Miriam College",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Silliman University",
+      "Central Luzon State University",
+      "Visayas State University",
+      "University of San Carlos"
     ]
   },
   {
@@ -2048,16 +2551,28 @@
       "TVL"
     ],
     "Careers": [
-      "Food technologist",
-      "Quality assurance officer",
-      "Product development specialist",
-      "Food safety auditor",
-      "Production supervisor"
+      "Food Technologist",
+      "Quality Assurance Officer",
+      "Product Development Specialist",
+      "Food Safety Auditor",
+      "Production Supervisor",
+      "Research and Development (R&D) Scientist",
+      "Sensory Evaluation Specialist",
+      "Regulatory Affairs Officer",
+      "Microbiologist (Food Industry)",
+      "Packaging Technologist"
     ],
     "Colleges": [
       "University of the Philippines Los Baños",
+      "University of the Philippines Diliman",
+      "University of Santo Tomas",
       "Central Luzon State University",
-      "University of Santo Tomas"
+      "De La Salle University Manila",
+      "Philippine Women's University",
+      "Polytechnic University of the Philippines",
+      "Visayas State University",
+      "University of San Carlos",
+      "Silliman University"
     ]
   },
   {
@@ -2075,16 +2590,29 @@
       "STEM"
     ],
     "Careers": [
-      "Medical technologist",
-      "Clinical laboratory scientist",
-      "Blood bank technologist",
-      "Laboratory quality officer",
-      "Research laboratory analyst"
+      "Licensed Medical Technologist",
+      "Clinical Laboratory Scientist",
+      "Blood Bank Technologist",
+      "Laboratory Quality Officer",
+      "Research Laboratory Analyst",
+      "Histotechnologist",
+      "Phlebotomist",
+      "Clinical Microbiology Specialist",
+      "Molecular Diagnostics Specialist",
+      "Hospital Laboratory Manager"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of Santo Tomas",
-      "Centro Escolar University"
+      "Centro Escolar University",
+      "Far Eastern University",
+      "Trinity University of Asia",
+      "Saint Louis University",
+      "Velez College",
+      "Silliman University",
+      "University of San Carlos",
+      "Angeles University Foundation",
+      "Cebu Doctors' University"
     ]
   },
   {
@@ -2102,16 +2630,29 @@
       "STEM"
     ],
     "Careers": [
-      "Community pharmacist",
-      "Hospital pharmacist",
-      "Pharmaceutical quality control analyst",
-      "Drug regulatory affairs officer",
-      "Pharmaceutical sales representative"
+      "Community Pharmacist",
+      "Hospital Pharmacist",
+      "Pharmaceutical Quality Control Analyst",
+      "Drug Regulatory Affairs Officer",
+      "Pharmaceutical Sales Representative",
+      "Industrial Pharmacist",
+      "Clinical Pharmacist",
+      "Toxicologist",
+      "Medical Information Specialist",
+      "Research and Development Pharmacist"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of Santo Tomas",
-      "Centro Escolar University"
+      "Centro Escolar University",
+      "Saint Louis University",
+      "University of San Carlos",
+      "Adamson University",
+      "De La Salle Medical and Health Sciences Institute",
+      "Our Lady of Fatima University",
+      "Angeles University Foundation",
+      "University of the Immaculate Conception",
+      "San Pedro College"
     ]
   },
   {
@@ -2129,16 +2670,29 @@
       "STEM"
     ],
     "Careers": [
-      "Physical therapist",
-      "Rehabilitation therapist",
-      "Sports rehabilitation specialist",
-      "Pediatric therapist",
-      "Wellness program provider"
+      "Licensed Physical Therapist",
+      "Rehabilitation Therapist",
+      "Sports Rehabilitation Specialist",
+      "Pediatric Physical Therapist",
+      "Wellness Program Provider",
+      "Neurological Physical Therapist",
+      "Orthopedic Physical Therapist",
+      "Geriatric Physical Therapist",
+      "Ergonomics Consultant",
+      "Cardiopulmonary Rehabilitation Specialist"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of Santo Tomas",
-      "University of the East Ramon Magsaysay Memorial Medical Center"
+      "University of the East Ramon Magsaysay Memorial Medical Center",
+      "De La Salle Medical and Health Sciences Institute",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Velez College",
+      "Cebu Doctors' University",
+      "Silliman University",
+      "Angeles University Foundation",
+      "Our Lady of Fatima University",
+      "Saint Louis University"
     ]
   },
   {
@@ -2156,16 +2710,28 @@
       "STEM"
     ],
     "Careers": [
-      "Occupational therapist",
-      "Pediatric occupational therapist",
-      "Mental health therapist",
-      "Rehabilitation center staff",
-      "Early intervention specialist"
+      "Licensed Occupational Therapist",
+      "Pediatric Occupational Therapist",
+      "Mental Health Occupational Therapist",
+      "Rehabilitation Center Staff",
+      "Early Intervention Specialist",
+      "Hand Therapist",
+      "Geriatric Occupational Therapist",
+      "Assistive Technology Specialist",
+      "School-Based Occupational Therapist",
+      "Community-Based Rehabilitation Specialist"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of Santo Tomas",
-      "University of Cebu"
+      "De La Salle Medical and Health Sciences Institute",
+      "Velez College",
+      "Cebu Doctors' University",
+      "University of the East Ramon Magsaysay Memorial Medical Center",
+      "University of Cebu",
+      "Angeles University Foundation",
+      "Perpetual Help System DALTA",
+      "Davao Doctors College"
     ]
   },
   {
@@ -2183,16 +2749,29 @@
       "STEM"
     ],
     "Careers": [
-      "Radiologic technologist",
-      "X-ray technologist",
-      "CT and MRI technologist",
-      "Imaging center staff",
-      "Radiation safety assistant"
+      "Licensed Radiologic Technologist",
+      "X-Ray Technologist",
+      "CT and MRI Technologist",
+      "Imaging Center Staff",
+      "Radiation Safety Assistant",
+      "Mammography Technologist",
+      "Ultrasound / Sonography Technologist",
+      "Interventional Radiology Technologist",
+      "Nuclear Medicine Technologist",
+      "PACS Administrator"
     ],
     "Colleges": [
       "University of Santo Tomas",
-      "Far Eastern University – Nicanor Reyes Medical Foundation",
-      "Manila Central University"
+      "Far Eastern University - Nicanor Reyes Medical Foundation",
+      "Manila Central University",
+      "De La Salle Medical and Health Sciences Institute",
+      "Cebu Doctors' University",
+      "Saint Louis University",
+      "Angeles University Foundation",
+      "Our Lady of Fatima University",
+      "St. Jude College",
+      "Emilio Aguinaldo College",
+      "Davao Doctors College"
     ]
   },
   {
@@ -2210,16 +2789,28 @@
       "STEM"
     ],
     "Careers": [
-      "Respiratory therapist",
-      "Critical care therapist",
-      "Pulmonary function technician",
-      "Home respiratory care provider",
-      "Hospital respiratory department staff"
+      "Licensed Respiratory Therapist",
+      "Critical Care Therapist",
+      "Pulmonary Function Technician",
+      "Home Respiratory Care Provider",
+      "Hospital Respiratory Department Staff",
+      "Cardiopulmonary Rehabilitation Specialist",
+      "Sleep Study (Polysomnography) Technologist",
+      "Asthma and COPD Educator",
+      "Neonatal and Pediatric Respiratory Therapist",
+      "Medical Equipment Specialist (Respiratory)"
     ],
     "Colleges": [
       "University of Santo Tomas",
-      "Far Eastern University – Nicanor Reyes Medical Foundation",
-      "University of Cebu"
+      "Far Eastern University - Nicanor Reyes Medical Foundation",
+      "University of Cebu",
+      "Cebu Doctors' University",
+      "Lorma Colleges",
+      "Perpetual Help System DALTA",
+      "Davao Doctors College",
+      "Saint Jude College",
+      "Emilio Aguinaldo College",
+      "Lyceum of the Philippines University - Batangas"
     ]
   },
   {
@@ -2238,16 +2829,28 @@
       "GAS"
     ],
     "Careers": [
-      "Midwife",
-      "Community health worker",
-      "Birthing clinic staff",
-      "Rural health unit midwife",
-      "Maternal health program assistant"
+      "Licensed Midwife",
+      "Community Health Worker",
+      "Birthing Clinic Staff",
+      "Rural Health Unit Midwife",
+      "Maternal Health Program Assistant",
+      "Labor and Delivery Assistant",
+      "Newborn Care Specialist",
+      "Family Planning Counselor",
+      "Health Center Supervisor",
+      "Midwifery Instructor"
     ],
     "Colleges": [
       "Manila Central University",
       "Our Lady of Fatima University",
-      "Davao Doctors College"
+      "Davao Doctors College",
+      "Cavite State University",
+      "Bicol University",
+      "University of Northern Philippines",
+      "West Visayas State University",
+      "Cebu Normal University",
+      "Saint Louis University",
+      "Angeles University Foundation"
     ]
   },
   {
@@ -2265,16 +2868,28 @@
       "STEM"
     ],
     "Careers": [
-      "Nutritionist-dietitian",
-      "Clinical dietitian",
-      "Community nutrition worker",
-      "Food service manager",
-      "Wellness consultant"
+      "Licensed Nutritionist-Dietitian",
+      "Clinical Dietitian",
+      "Community Nutrition Worker",
+      "Food Service Manager",
+      "Wellness Consultant",
+      "Sports Nutritionist",
+      "Public Health Nutritionist",
+      "Pediatric Dietitian",
+      "Food and Beverage R&D Specialist",
+      "Corporate Wellness Coordinator"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "University of the Philippines Los Baños",
-      "University of Santo Tomas"
+      "University of Santo Tomas",
+      "Centro Escolar University",
+      "Philippine Women's University",
+      "Polytechnic University of the Philippines",
+      "Trinity University of Asia",
+      "Saint Louis University",
+      "Silliman University",
+      "University of San Carlos"
     ]
   },
   {
@@ -2293,15 +2908,22 @@
       "HUMSS"
     ],
     "Careers": [
-      "Speech-language pathologist",
-      "Speech therapist",
-      "Early intervention specialist",
-      "Rehabilitation center staff",
-      "Special education support staff"
+      "Licensed Speech-Language Pathologist",
+      "Speech Therapist",
+      "Early Intervention Specialist",
+      "Rehabilitation Center Staff",
+      "Special Education Support Staff",
+      "Pediatric Speech Therapist",
+      "Dysphagia (Swallowing) Specialist",
+      "Voice Therapist",
+      "Augmentative and Alternative Communication (AAC) Specialist",
+      "School-Based Speech Therapist"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of Santo Tomas",
+      "De La Salle Medical and Health Sciences Institute",
+      "Cebu Doctors' University",
       "University of Cebu"
     ]
   },
@@ -2321,15 +2943,27 @@
       "HUMSS"
     ],
     "Careers": [
-      "Public health officer",
-      "Epidemiology assistant",
-      "Health educator",
-      "Community health program coordinator",
-      "Health policy assistant"
+      "Public Health Officer",
+      "Epidemiology Assistant",
+      "Health Educator",
+      "Community Health Program Coordinator",
+      "Health Policy Assistant",
+      "Disease Surveillance Officer",
+      "Biostatistician",
+      "Environmental Health Specialist",
+      "Global Health Researcher",
+      "Occupational Health Officer"
     ],
     "Colleges": [
       "University of the Philippines Manila",
-      "University of the Philippines Visayas"
+      "University of the Philippines Visayas",
+      "University of Santo Tomas",
+      "Angeles University Foundation",
+      "Adventist University of the Philippines",
+      "Velez College",
+      "Cebu Doctors' University",
+      "Saint Louis University",
+      "Silliman University"
     ]
   },
   {
@@ -2347,16 +2981,26 @@
       "STEM"
     ],
     "Careers": [
-      "Optometrist",
-      "Eye clinic staff",
-      "Contact lens specialist",
-      "Vision screening provider",
-      "Optical shop manager"
+      "Licensed Optometrist",
+      "Eye Clinic Staff",
+      "Contact Lens Specialist",
+      "Vision Screening Provider",
+      "Optical Shop Manager",
+      "Pediatric Optometrist",
+      "Low Vision Specialist",
+      "Ocular Disease Management Specialist",
+      "Optical Equipment Consultant",
+      "Vision Therapy Specialist"
     ],
     "Colleges": [
       "Centro Escolar University",
       "Manila Central University",
-      "Emilio Aguinaldo College"
+      "Emilio Aguinaldo College",
+      "Cebu Doctors' University",
+      "Davao Doctors College",
+      "Mindanao Medical Foundation College",
+      "Southwestern University PHINMA",
+      "Lyceum-Northwestern University"
     ]
   },
   {
@@ -2375,16 +3019,29 @@
       "STEM"
     ],
     "Careers": [
-      "Psychometrician",
-      "Human resource staff",
-      "Guidance associate",
-      "Research assistant",
-      "Community program worker"
+      "Licensed Psychometrician",
+      "Human Resource Staff",
+      "Guidance Associate",
+      "Research Assistant",
+      "Community Program Worker",
+      "Talent Acquisition Specialist",
+      "Organizational Development Specialist",
+      "Mental Health Support Worker",
+      "Training and Development Coordinator",
+      "Behavioral Analyst"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "De La Salle University"
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "Miriam College",
+      "Far Eastern University",
+      "Polytechnic University of the Philippines",
+      "Saint Louis University",
+      "Silliman University",
+      "University of San Carlos",
+      "Pamantasan ng Lungsod ng Maynila"
     ]
   },
   {
@@ -2403,16 +3060,28 @@
       "GAS"
     ],
     "Careers": [
-      "Social researcher",
-      "Community development worker",
-      "Policy analyst",
-      "Program coordinator",
-      "Non-government organization staff"
+      "Social Researcher",
+      "Community Development Worker",
+      "Policy Analyst",
+      "Program Coordinator",
+      "Non-Government Organization (NGO) Staff",
+      "Market Research Analyst",
+      "Human Rights Advocate",
+      "Demographer",
+      "Social Impact Consultant",
+      "Public Relations Specialist"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "De La Salle University"
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "University of the Philippines Los Baños",
+      "Polytechnic University of the Philippines",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Silliman University",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -2431,16 +3100,29 @@
       "GAS"
     ],
     "Careers": [
-      "Policy analyst",
-      "Legislative staff",
-      "Government officer",
-      "Political researcher",
-      "Campaign or advocacy staff"
+      "Policy Analyst",
+      "Legislative Staff",
+      "Government Officer",
+      "Political Researcher",
+      "Campaign or Advocacy Staff",
+      "Foreign Service Officer",
+      "Public Affairs Consultant",
+      "Legal Assistant / Paralegal",
+      "Intelligence Analyst",
+      "Diplomatic Attaché Assistant"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "De La Salle University"
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "San Beda University",
+      "Polytechnic University of the Philippines",
+      "Far Eastern University",
+      "University of the Philippines Manila",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Saint Louis University"
     ]
   },
   {
@@ -2460,15 +3142,27 @@
     ],
     "Careers": [
       "Economist",
-      "Economic research analyst",
-      "Policy analyst",
-      "Financial analyst",
-      "Bank analyst"
+      "Economic Research Analyst",
+      "Policy Analyst",
+      "Financial Analyst",
+      "Bank Analyst",
+      "Data Analyst",
+      "Market Strategist",
+      "Actuarial Analyst",
+      "Corporate Planning Officer",
+      "Development Economist"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "De La Salle University"
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "University of Asia and the Pacific",
+      "University of the Philippines Los Baños",
+      "Polytechnic University of the Philippines",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Silliman University"
     ]
   },
   {
@@ -2487,15 +3181,24 @@
       "GAS"
     ],
     "Careers": [
-      "Cultural researcher",
-      "Museum staff",
-      "Heritage conservation assistant",
-      "Community development worker",
-      "Research assistant"
+      "Cultural Researcher",
+      "Museum Staff",
+      "Heritage Conservation Assistant",
+      "Community Development Worker",
+      "Research Assistant",
+      "Ethnographer",
+      "Archaeologist Assistant",
+      "Indigenous Peoples Rights Advocate",
+      "UX Researcher (User Experience)",
+      "Cultural Consultant"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "Ateneo de Manila University"
+      "Ateneo de Manila University",
+      "University of San Carlos",
+      "University of the Philippines Mindanao",
+      "Silliman University",
+      "Xavier University - Ateneo de Cagayan"
     ]
   },
   {
@@ -2515,15 +3218,26 @@
     ],
     "Careers": [
       "Historian",
-      "Museum curator",
+      "Museum Curator",
       "Archivist",
-      "History teacher (with education units)",
-      "Researcher"
+      "History Teacher (with education units)",
+      "Researcher",
+      "Historical Preservation Officer",
+      "Documentary Researcher",
+      "Writer and Editor",
+      "Cultural Heritage Manager",
+      "Policy Researcher"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "University of Santo Tomas"
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Polytechnic University of the Philippines",
+      "University of the Philippines Baguio",
+      "University of San Carlos",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Silliman University"
     ]
   },
   {
@@ -2545,13 +3259,24 @@
       "Researcher",
       "Writer",
       "Teacher (with education units)",
-      "Policy analyst",
-      "Ethics and compliance staff"
+      "Policy Analyst",
+      "Ethics and Compliance Staff",
+      "Bioethics Consultant",
+      "Legal Assistant / Paralegal",
+      "Editor",
+      "Corporate Communications Specialist",
+      "Public Relations Officer"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "University of Santo Tomas"
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "San Beda University",
+      "University of San Carlos",
+      "Ateneo de Davao University",
+      "Xavier University - Ateneo de Cagayan",
+      "Polytechnic University of the Philippines"
     ]
   },
   {
@@ -2570,16 +3295,28 @@
       "GAS"
     ],
     "Careers": [
-      "Foreign affairs staff",
-      "International organization staff",
-      "Policy analyst",
-      "Research analyst",
-      "Cultural exchange coordinator"
+      "Foreign Affairs Staff",
+      "International Organization Staff",
+      "Policy Analyst",
+      "Research Analyst",
+      "Cultural Exchange Coordinator",
+      "Diplomatic Service Officer",
+      "International Trade Specialist",
+      "Immigration Officer",
+      "Global Risk Analyst",
+      "Multilingual Translator or Interpreter"
     ],
     "Colleges": [
-      "De La Salle University",
+      "De La Salle University Manila",
       "Miriam College",
-      "Ateneo de Manila University"
+      "Ateneo de Manila University",
+      "University of Santo Tomas",
+      "De La Salle - College of Saint Benilde",
+      "University of the Philippines Diliman",
+      "Ateneo de Davao University",
+      "Far Eastern University",
+      "Lyceum of the Philippines University",
+      "Xavier University - Ateneo de Cagayan"
     ]
   },
   {
@@ -2598,16 +3335,28 @@
       "ABM"
     ],
     "Careers": [
-      "Government administrator",
-      "Local government staff",
-      "Budget officer",
-      "Policy analyst",
-      "Program manager"
+      "Government Administrator",
+      "Local Government Staff",
+      "Budget Officer",
+      "Policy Analyst",
+      "Program Manager",
+      "Civil Service Officer",
+      "Public Finance Analyst",
+      "Procurement Officer",
+      "Urban Governance Specialist",
+      "Human Resource Officer (Public Sector)"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Polytechnic University of the Philippines",
-      "University of Southeastern Philippines"
+      "University of Southeastern Philippines",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Batangas State University",
+      "Cavite State University",
+      "Bicol University",
+      "Mindanao State University - Marawi",
+      "University of the Cordilleras",
+      "Bulacan State University"
     ]
   },
   {
@@ -2626,16 +3375,28 @@
       "GAS"
     ],
     "Careers": [
-      "Social worker",
-      "Case manager",
-      "Community organizer",
-      "Child welfare worker",
-      "Social welfare officer"
+      "Licensed Social Worker",
+      "Case Manager",
+      "Community Organizer",
+      "Child Welfare Worker",
+      "Social Welfare Officer",
+      "Medical Social Worker",
+      "School Social Worker",
+      "Disaster Relief Coordinator",
+      "Rehabilitation Counselor",
+      "Non-Government Organization (NGO) Program Officer"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Polytechnic University of the Philippines",
-      "University of the Philippines Cebu"
+      "University of the Philippines Cebu",
+      "Pamantasan ng Lungsod ng Maynila",
+      "Centro Escolar University",
+      "Philippine Women's University",
+      "Saint Louis University",
+      "Silliman University",
+      "Xavier University - Ateneo de Cagayan",
+      "Ateneo de Davao University"
     ]
   },
   {
@@ -2654,15 +3415,25 @@
       "GAS"
     ],
     "Careers": [
-      "Development worker",
-      "Project officer",
-      "Community development officer",
-      "Program evaluator",
-      "Non-government organization staff"
+      "Development Worker",
+      "Project Officer",
+      "Community Development Officer",
+      "Program Evaluator",
+      "Non-Government Organization (NGO) Staff",
+      "Sustainability Analyst",
+      "Monitoring and Evaluation (M&E) Specialist",
+      "Social Enterprise Manager",
+      "Grant Writer",
+      "Policy Researcher"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "University of the Philippines Manila"
+      "University of the Philippines Manila",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "Xavier University - Ateneo de Cagayan",
+      "Ateneo de Davao University"
     ]
   },
   {
@@ -2681,16 +3452,28 @@
       "GAS"
     ],
     "Careers": [
-      "Public relations officer",
-      "Content writer",
-      "Social media manager",
-      "Communications officer",
-      "Media producer"
+      "Public Relations Officer",
+      "Content Writer",
+      "Social Media Manager",
+      "Communications Officer",
+      "Media Producer",
+      "Brand Manager",
+      "Corporate Communications Specialist",
+      "Copywriter",
+      "Event Coordinator",
+      "Digital Marketing Specialist"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
       "Polytechnic University of the Philippines",
-      "University of Santo Tomas"
+      "Miriam College",
+      "Far Eastern University",
+      "University of the Philippines Los Baños",
+      "Silliman University",
+      "University of San Carlos"
     ]
   },
   {
@@ -2711,14 +3494,26 @@
     "Careers": [
       "Reporter",
       "Editor",
-      "Broadcast journalist",
+      "Broadcast Journalist",
       "Photojournalist",
-      "Online news producer"
+      "Online News Producer",
+      "Investigative Journalist",
+      "Feature Writer",
+      "Copy Editor",
+      "Fact-Checker",
+      "News Anchor"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
+      "University of Santo Tomas",
       "Polytechnic University of the Philippines",
-      "University of Santo Tomas"
+      "Lyceum of the Philippines University",
+      "University of the Philippines Cebu",
+      "Bulacan State University",
+      "Cavite State University",
+      "University of San Jose-Recoletos",
+      "Silliman University",
+      "Ateneo de Naga University"
     ]
   },
   {
@@ -2737,15 +3532,28 @@
       "GAS"
     ],
     "Careers": [
-      "Radio or TV announcer",
-      "Program producer",
+      "Radio or TV Announcer",
+      "Program Producer",
       "Scriptwriter",
-      "Video editor",
-      "Broadcast production assistant"
+      "Video Editor",
+      "Broadcast Production Assistant",
+      "Floor Director",
+      "Podcast Producer",
+      "Broadcast Engineer Assistant",
+      "Media Planner",
+      "Voice-Over Artist"
     ],
     "Colleges": [
       "Polytechnic University of the Philippines",
-      "University of the East"
+      "University of the Philippines Diliman",
+      "University of the East",
+      "Lyceum of the Philippines University",
+      "Far Eastern University",
+      "Centro Escolar University",
+      "Bulacan State University",
+      "West Visayas State University",
+      "Silliman University",
+      "Bicol University"
     ]
   },
   {
@@ -2767,12 +3575,25 @@
       "Filmmaker",
       "Screenwriter",
       "Cinematographer",
-      "Film editor",
-      "Production assistant"
+      "Film Editor",
+      "Production Assistant",
+      "Film Director",
+      "Sound Designer",
+      "Production Designer",
+      "Colorist",
+      "Film Critic"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "De La Salle-College of Saint Benilde"
+      "De La Salle - College of Saint Benilde",
+      "Mapúa University",
+      "Ateneo de Manila University",
+      "University of San Carlos",
+      "iACADEMY",
+      "CIIT College of Arts and Technology",
+      "Far Eastern University",
+      "Miriam College",
+      "Meridian International Business, Arts & Technology College (MINT)"
     ]
   },
   {
@@ -2793,14 +3614,26 @@
     "Careers": [
       "Writer",
       "Editor",
-      "Publishing assistant",
-      "Content creator",
-      "Teacher (with education units)"
+      "Publishing Assistant",
+      "Content Creator",
+      "Teacher (with education units)",
+      "Literary Critic",
+      "Copywriter",
+      "Editorial Assistant",
+      "Book Reviewer",
+      "Creative Writing Instructor"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "University of Santo Tomas"
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "University of the Philippines Los Baños",
+      "Silliman University",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "Polytechnic University of the Philippines",
+      "Miriam College"
     ]
   },
   {
@@ -2822,13 +3655,25 @@
       "Writer",
       "Editor",
       "Copywriter",
-      "Language trainer",
-      "Communications specialist"
+      "Language Trainer",
+      "Communications Specialist",
+      "Proofreader",
+      "Technical Writer",
+      "Speechwriter",
+      "Online ESL Instructor",
+      "Public Relations Officer"
     ],
     "Colleges": [
       "University of Santo Tomas",
       "University of the Philippines Diliman",
-      "University of the Philippines Mindanao"
+      "University of the Philippines Mindanao",
+      "Ateneo de Manila University",
+      "Polytechnic University of the Philippines",
+      "De La Salle University Manila",
+      "Far Eastern University",
+      "University of San Carlos",
+      "Saint Louis University",
+      "Silliman University"
     ]
   },
   {
@@ -2851,12 +3696,24 @@
       "Editor",
       "Writer",
       "Researcher",
-      "Teacher (with education units)"
+      "Teacher (with education units)",
+      "Filipino Language Specialist",
+      "Cultural Researcher",
+      "Scriptwriter (Filipino Media)",
+      "Broadcast Journalist",
+      "Copy Editor"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Polytechnic University of the Philippines",
-      "University of Santo Tomas"
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Philippine Normal University",
+      "University of the Philippines Los Baños",
+      "Mindanao State University - Iligan Institute of Technology",
+      "Bulacan State University",
+      "Cavite State University",
+      "Batangas State University"
     ]
   },
   {
@@ -2875,15 +3732,25 @@
       "GAS"
     ],
     "Careers": [
-      "Language researcher",
+      "Language Researcher",
       "Translator",
-      "Language program developer",
+      "Language Program Developer",
       "Editor",
-      "Technical writer"
+      "Technical Writer",
+      "Computational Linguist",
+      "Lexicographer",
+      "Interpreter",
+      "Speech Data Analyst",
+      "Foreign Language Instructor"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "University of the Philippines Mindanao"
+      "University of the Philippines Mindanao",
+      "Ateneo de Manila University",
+      "De La Salle University Manila",
+      "University of Santo Tomas",
+      "University of San Carlos",
+      "Mindanao State University - Iligan Institute of Technology"
     ]
   },
   {
@@ -2901,16 +3768,28 @@
       "Arts and Design"
     ],
     "Careers": [
-      "Visual artist",
-      "Graphic designer",
+      "Visual Artist",
+      "Graphic Designer",
       "Illustrator",
-      "Art director",
-      "Advertising artist"
+      "Art Director",
+      "Advertising Artist",
+      "Painter or Sculptor",
+      "Concept Artist",
+      "Art Gallery Curator",
+      "Art Teacher",
+      "Brand Identity Designer"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "University of Santo Tomas",
-      "Far Eastern University"
+      "Far Eastern University",
+      "De La Salle - College of Saint Benilde",
+      "University of the East",
+      "Technological University of the Philippines",
+      "University of San Carlos",
+      "Silliman University",
+      "University of the Philippines Cebu",
+      "Eulogio Amang Rodriguez Institute of Science and Technology"
     ]
   },
   {
@@ -2928,16 +3807,28 @@
       "Arts and Design"
     ],
     "Careers": [
-      "Performing musician",
+      "Performing Musician",
       "Composer",
-      "Music teacher (with education units)",
-      "Choir director",
-      "Sound production assistant"
+      "Music Teacher (with education units)",
+      "Choir Director",
+      "Sound Production Assistant",
+      "Music Arranger",
+      "Session Musician",
+      "Music Producer",
+      "Orchestra Conductor",
+      "Audio Engineer"
     ],
     "Colleges": [
-      "University of the Philippines College of Music",
+      "University of the Philippines Diliman",
       "University of Santo Tomas",
-      "De La Salle-College of Saint Benilde"
+      "De La Salle - College of Saint Benilde",
+      "St. Scholastica's College Manila",
+      "Philippine Women's University",
+      "Silliman University",
+      "University of San Carlos",
+      "Adventist University of the Philippines",
+      "University of the Philippines Los Baños",
+      "Centro Escolar University"
     ]
   },
   {
@@ -2957,14 +3848,26 @@
     ],
     "Careers": [
       "Actor",
-      "Stage director",
-      "Stage manager",
+      "Stage Director",
+      "Stage Manager",
       "Playwright",
-      "Theater production crew"
+      "Theater Production Crew",
+      "Set Designer",
+      "Lighting Designer",
+      "Dramaturg",
+      "Acting Coach",
+      "Events and Show Producer"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "De La Salle-College of Saint Benilde"
+      "De La Salle - College of Saint Benilde",
+      "Ateneo de Manila University",
+      "Miriam College",
+      "University of Santo Tomas",
+      "Polytechnic University of the Philippines",
+      "Silliman University",
+      "University of San Carlos",
+      "Philippine Normal University"
     ]
   },
   {
@@ -2984,15 +3887,27 @@
     ],
     "Careers": [
       "Animator",
-      "Graphic designer",
-      "Motion graphics artist",
-      "Video editor",
-      "Digital illustrator"
+      "Graphic Designer",
+      "Motion Graphics Artist",
+      "Video Editor",
+      "Digital Illustrator",
+      "UI/UX Designer",
+      "3D Artist",
+      "Creative Director",
+      "Social Media Content Creator",
+      "Multimedia Producer"
     ],
     "Colleges": [
-      "De La Salle-College of Saint Benilde",
+      "De La Salle - College of Saint Benilde",
       "CIIT College of Arts and Technology",
-      "Mapúa University"
+      "Mapúa University",
+      "iACADEMY",
+      "University of Santo Tomas",
+      "FEU Institute of Technology",
+      "Asia Pacific College",
+      "Lyceum of the Philippines University",
+      "University of San Carlos",
+      "University of Cebu"
     ]
   },
   {
@@ -3011,16 +3926,25 @@
       "STEM"
     ],
     "Careers": [
-      "Industrial designer",
-      "Product designer",
-      "Packaging designer",
-      "Furniture designer",
-      "Design researcher"
+      "Industrial Designer",
+      "Product Designer",
+      "Packaging Designer",
+      "Furniture Designer",
+      "Design Researcher",
+      "CAD Modeler",
+      "Prototype Specialist",
+      "Ergonomics Consultant",
+      "Toy and Merchandise Designer",
+      "Manufacturing Design Engineer"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "University of Santo Tomas",
-      "De La Salle-College of Saint Benilde"
+      "De La Salle - College of Saint Benilde",
+      "Mapúa University",
+      "Technological University of the Philippines",
+      "University of San Carlos",
+      "Pamantasan ng Lungsod ng Maynila"
     ]
   },
   {
@@ -3039,16 +3963,26 @@
       "TVL"
     ],
     "Careers": [
-      "Fashion designer",
-      "Pattern maker",
-      "Garment technician",
-      "Costume designer",
-      "Fashion merchandiser"
+      "Fashion Designer",
+      "Pattern Maker",
+      "Garment Technician",
+      "Costume Designer",
+      "Fashion Merchandiser",
+      "Fashion Stylist",
+      "Textile Designer",
+      "Fashion Buyer",
+      "Apparel Production Manager",
+      "Creative Director (Fashion)"
     ],
     "Colleges": [
-      "De La Salle-College of Saint Benilde",
+      "De La Salle - College of Saint Benilde",
       "SoFA Design Institute",
-      "iAcademy"
+      "iACADEMY",
+      "Philippine Women's University",
+      "University of the Philippines Diliman",
+      "Slim's Fashion & Arts School",
+      "Fashion Institute of the Philippines",
+      "University of San Carlos"
     ]
   },
   {
@@ -3067,16 +4001,28 @@
       "GAS"
     ],
     "Careers": [
-      "Religious educator",
-      "Pastoral worker",
-      "Campus ministry staff",
-      "Church program coordinator",
-      "Writer"
+      "Religious Educator",
+      "Pastoral Worker",
+      "Campus Ministry Staff",
+      "Church Program Coordinator",
+      "Writer",
+      "Chaplaincy Assistant",
+      "Interfaith Dialogue Coordinator",
+      "Non-Government Organization (NGO) Worker",
+      "Ethics Consultant",
+      "Community Outreach Officer"
     ],
     "Colleges": [
       "University of Santo Tomas",
       "Ateneo de Manila University",
-      "Divine Word Seminary"
+      "Divine Word Seminary",
+      "De La Salle University Manila",
+      "Loyola School of Theology",
+      "San Beda University",
+      "Saint Louis University",
+      "Xavier University - Ateneo de Cagayan",
+      "University of San Carlos",
+      "Silliman University"
     ]
   },
   {
@@ -3095,16 +4041,28 @@
       "TVL"
     ],
     "Careers": [
-      "Agriculturist",
-      "Farm manager",
-      "Crop or livestock technician",
-      "Agricultural extension worker",
-      "Agricultural supply representative"
+      "Licensed Agriculturist",
+      "Farm Manager",
+      "Crop or Livestock Technician",
+      "Agricultural Extension Worker",
+      "Agricultural Supply Representative",
+      "Soil Scientist",
+      "Plant Breeder",
+      "Animal Nutritionist",
+      "Agronomist",
+      "Pest Management Specialist"
     ],
     "Colleges": [
       "University of the Philippines Los Baños",
       "Central Luzon State University",
-      "Visayas State University"
+      "Visayas State University",
+      "Central Mindanao University",
+      "Benguet State University",
+      "University of Southern Mindanao",
+      "Cavite State University",
+      "Mariano Marcos State University",
+      "Bicol University",
+      "Isabela State University"
     ]
   },
   {
@@ -3123,16 +4081,28 @@
       "TVL"
     ],
     "Careers": [
-      "Agribusiness manager",
-      "Farm enterprise manager",
-      "Agricultural marketing officer",
-      "Cooperative staff",
-      "Agricultural loan officer"
+      "Agribusiness Manager",
+      "Farm Enterprise Manager",
+      "Agricultural Marketing Officer",
+      "Cooperative Staff",
+      "Agricultural Loan Officer",
+      "Supply Chain Coordinator (Agriculture)",
+      "Commodity Trader",
+      "Food and Beverage Account Manager",
+      "Rural Development Specialist",
+      "Agri-Entrepreneur"
     ],
     "Colleges": [
       "University of the Philippines Los Baños",
       "Central Luzon State University",
-      "Xavier University – Ateneo de Cagayan"
+      "Xavier University - Ateneo de Cagayan",
+      "Visayas State University",
+      "Central Mindanao University",
+      "Benguet State University",
+      "De La Salle University Manila",
+      "University of Southern Mindanao",
+      "Cavite State University",
+      "Bicol University"
     ]
   },
   {
@@ -3151,16 +4121,28 @@
       "STEM"
     ],
     "Careers": [
-      "Agricultural technologist",
-      "Farm supervisor",
-      "Agricultural extension worker",
-      "Farm entrepreneur",
-      "Production technician"
+      "Agricultural Technologist",
+      "Farm Supervisor",
+      "Agricultural Extension Worker",
+      "Farm Entrepreneur",
+      "Production Technician",
+      "Livestock Farm Technician",
+      "Agri-Machinery Operator",
+      "Greenhouse Manager",
+      "Post-Harvest Technician",
+      "Agri-Input Sales Specialist"
     ],
     "Colleges": [
       "Central Luzon State University",
       "Isabela State University",
-      "University of the Philippines Los Baños"
+      "University of the Philippines Los Baños",
+      "Visayas State University",
+      "Cavite State University",
+      "Mariano Marcos State University",
+      "Tarlac Agricultural University",
+      "Bicol University",
+      "Capiz State University",
+      "Mindanao State University - Maguindanao"
     ]
   },
   {
@@ -3179,16 +4161,28 @@
       "GAS"
     ],
     "Careers": [
-      "Forester",
-      "Forest ranger",
-      "Environmental officer",
-      "Conservation project staff",
-      "Watershed management staff"
+      "Licensed Forester",
+      "Forest Ranger",
+      "Environmental Officer",
+      "Conservation Project Staff",
+      "Watershed Management Staff",
+      "Timber and Wood Products Specialist",
+      "Wildlife Sanctuary Manager",
+      "Reforestation Coordinator",
+      "Forest Fire Protection Officer",
+      "Agroforestry Specialist"
     ],
     "Colleges": [
       "University of the Philippines Los Baños",
       "Visayas State University",
-      "Central Mindanao University"
+      "Central Mindanao University",
+      "Benguet State University",
+      "Isabela State University",
+      "Mariano Marcos State University",
+      "Nueva Vizcaya State University",
+      "Caraga State University",
+      "Mindanao State University - Marawi",
+      "University of Southern Mindanao"
     ]
   },
   {
@@ -3207,16 +4201,28 @@
       "TVL"
     ],
     "Careers": [
-      "Fisheries technologist",
+      "Licensed Fisheries Professional",
+      "Fisheries Technologist",
       "Aquaculturist",
-      "Fish farm manager",
-      "Fish processing supervisor",
-      "Coastal resource management staff"
+      "Fish Farm Manager",
+      "Fish Processing Supervisor",
+      "Coastal Resource Management Staff",
+      "Marine Biologist Assistant",
+      "Hatchery Manager",
+      "Seafood Quality Control Officer",
+      "Fisheries Extension Worker"
     ],
     "Colleges": [
       "University of the Philippines Visayas",
       "Bicol University",
-      "Mindanao State University – Tawi-Tawi College of Technology and Oceanography"
+      "Mindanao State University - Tawi-Tawi College of Technology and Oceanography",
+      "Central Luzon State University",
+      "Zamboanga State College of Marine Sciences and Technology",
+      "Cagayan State University",
+      "Mariano Marcos State University",
+      "Iloilo State University of Fisheries Science and Technology",
+      "Samar State University",
+      "Mindanao State University - Naawan"
     ]
   },
   {
@@ -3235,16 +4241,28 @@
       "ABM"
     ],
     "Careers": [
-      "Hotel front office staff",
-      "Restaurant supervisor",
-      "Events coordinator",
-      "Food and beverage manager",
-      "Housekeeping supervisor"
+      "Hotel Front Office Staff",
+      "Restaurant Supervisor",
+      "Events Coordinator",
+      "Food and Beverage Manager",
+      "Housekeeping Supervisor",
+      "Hotel General Manager",
+      "Guest Relations Officer",
+      "Cruise Ship Hospitality Staff",
+      "Banquet Manager",
+      "Resort Operations Manager"
     ],
     "Colleges": [
       "Polytechnic University of the Philippines",
       "Lyceum of the Philippines University",
-      "University of Santo Tomas"
+      "University of Santo Tomas",
+      "De La Salle - College of Saint Benilde",
+      "Enderun Colleges",
+      "Far Eastern University",
+      "Centro Escolar University",
+      "University of San Carlos",
+      "Xavier University - Ateneo de Cagayan",
+      "San Sebastian College - Recoletos"
     ]
   },
   {
@@ -3263,16 +4281,28 @@
       "ABM"
     ],
     "Careers": [
-      "Tour operator",
-      "Tour guide",
-      "Travel consultant",
-      "Tourism officer",
-      "Destination marketing staff"
+      "Tour Operator",
+      "Tour Guide",
+      "Travel Consultant",
+      "Tourism Officer",
+      "Destination Marketing Staff",
+      "Flight Attendant / Cabin Crew",
+      "Travel Agency Manager",
+      "Airline Ground Staff",
+      "Hospitality and Tourism Researcher",
+      "Ecotourism Coordinator"
     ],
     "Colleges": [
-      "Polytechnic University of the Philippines",
+      "University of the Philippines Diliman",
       "Lyceum of the Philippines University",
-      "University of the Philippines Asian Institute of Tourism"
+      "Polytechnic University of the Philippines",
+      "University of Santo Tomas",
+      "Far Eastern University",
+      "De La Salle - College of Saint Benilde",
+      "Enderun Colleges",
+      "Centro Escolar University",
+      "University of San Carlos",
+      "Holy Angel University"
     ]
   },
   {
@@ -3291,16 +4321,28 @@
       "ABM"
     ],
     "Careers": [
-      "Cook or chef",
-      "Pastry cook",
-      "Kitchen supervisor",
-      "Food service manager",
-      "Restaurant owner"
+      "Cook or Chef",
+      "Pastry Cook",
+      "Kitchen Supervisor",
+      "Food Service Manager",
+      "Restaurant Owner",
+      "Executive Chef",
+      "Sous Chef",
+      "Menu Developer",
+      "Catering Manager",
+      "Food Stylist"
     ],
     "Colleges": [
-      "De La Salle-College of Saint Benilde",
+      "De La Salle - College of Saint Benilde",
       "Enderun Colleges",
-      "Lyceum of the Philippines University"
+      "Lyceum of the Philippines University",
+      "Center for Culinary Arts (CCA) Manila",
+      "University of Santo Tomas",
+      "Polytechnic University of the Philippines",
+      "Philippine Women's University",
+      "Southville International School and Colleges",
+      "University of San Carlos",
+      "LPU - Batangas"
     ]
   },
   {
@@ -3319,16 +4361,28 @@
       "ABM"
     ],
     "Careers": [
-      "Travel agent",
-      "Ticketing officer",
-      "Tour coordinator",
-      "Reservations staff",
-      "Travel consultant"
+      "Travel Agent",
+      "Ticketing Officer",
+      "Tour Coordinator",
+      "Reservations Staff",
+      "Travel Consultant",
+      "Airline Ground Staff",
+      "Flight Attendant / Cabin Crew",
+      "Travel Agency Manager",
+      "Destination Marketing Specialist",
+      "Corporate Travel Planner"
     ],
     "Colleges": [
+      "University of the Philippines Asian Institute of Tourism",
       "Polytechnic University of the Philippines",
       "Lyceum of the Philippines University",
-      "University of the Philippines Asian Institute of Tourism"
+      "University of Santo Tomas",
+      "Far Eastern University",
+      "De La Salle - College of Saint Benilde",
+      "Enderun Colleges",
+      "Centro Escolar University",
+      "University of San Carlos",
+      "Holy Angel University"
     ]
   },
   {
@@ -3347,16 +4401,28 @@
       "TVL"
     ],
     "Careers": [
-      "Deck officer",
-      "Third mate",
-      "Ship's navigator",
-      "Port operations staff",
-      "Shipping company staff"
+      "Deck Officer",
+      "Third Mate",
+      "Ship's Navigator",
+      "Port Operations Staff",
+      "Shipping Company Staff",
+      "Second Mate",
+      "Chief Mate",
+      "Master Mariner / Ship Captain",
+      "Maritime Safety Officer",
+      "Marine Superintendent"
     ],
     "Colleges": [
+      "Palompon Institute of Technology",
       "Maritime Academy of Asia and the Pacific",
+      "University of Cebu - Maritime Education and Training Center",
+      "University of Cebu in Lapu-Lapu and Mandaue",
       "John B. Lacson Foundation Maritime University",
-      "NYK-TDG Maritime Academy"
+      "Asian Institute of Maritime Studies",
+      "Philippine Merchant Marine Academy",
+      "NYK-TDG Maritime Academy",
+      "Lyceum of the Philippines University - Batangas",
+      "Capitol University"
     ]
   },
   {
@@ -3375,16 +4441,28 @@
       "TVL"
     ],
     "Careers": [
-      "Marine engineer officer",
-      "Third engineer",
-      "Ship maintenance engineer",
-      "Port engineer",
-      "Shipyard staff"
+      "Marine Engineer Officer",
+      "Third Engineer",
+      "Ship Maintenance Engineer",
+      "Port Engineer",
+      "Shipyard Staff",
+      "Second Engineer",
+      "Chief Marine Engineer",
+      "Electro-Technical Officer",
+      "Marine Surveyor",
+      "Ship Propulsion Technician"
     ],
     "Colleges": [
+      "Palompon Institute of Technology",
+      "University of Cebu in Lapu-Lapu and Mandaue",
+      "Cebu Technological University",
       "Maritime Academy of Asia and the Pacific",
       "John B. Lacson Foundation Maritime University",
-      "NYK-TDG Maritime Academy"
+      "Technological Institute of the Philippines",
+      "NYK-TDG Maritime Academy",
+      "Philippine Merchant Marine Academy",
+      "Asian Institute of Maritime Studies",
+      "University of Cebu - Maritime Education and Training Center"
     ]
   },
   {
@@ -3402,15 +4480,23 @@
       "STEM"
     ],
     "Careers": [
-      "Naval architect",
-      "Ship designer",
-      "Shipyard engineer",
-      "Marine surveyor",
-      "Marine design draftsperson"
+      "Naval Architect",
+      "Ship Designer",
+      "Shipyard Engineer",
+      "Marine Surveyor",
+      "Marine Design Draftsperson",
+      "Hull Structural Engineer",
+      "Marine Safety Inspector",
+      "Offshore Structural Engineer",
+      "Ship Repair Manager",
+      "Hydrodynamics Analyst"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
-      "Maritime Academy of Asia and the Pacific"
+      "Maritime Academy of Asia and the Pacific",
+      "University of Cebu",
+      "Naval State University",
+      "Mapúa University"
     ]
   },
   {
@@ -3429,16 +4515,24 @@
       "TVL"
     ],
     "Careers": [
-      "Commercial pilot",
-      "First officer",
-      "Flight instructor",
-      "Aviation operations staff",
-      "Air traffic-related roles after further training"
+      "Commercial Pilot",
+      "First Officer",
+      "Flight Instructor",
+      "Aviation Operations Staff",
+      "Air Traffic Controller (after further training)",
+      "Flight Dispatcher",
+      "Charter Pilot",
+      "Airline Safety Officer",
+      "Ground Operations Manager",
+      "Airport Operations Officer"
     ],
     "Colleges": [
       "Philippine State College of Aeronautics",
       "PATTS College of Aeronautics",
-      "Airlink International Aviation College"
+      "Airlink International Aviation College",
+      "WCC Aeronautical & Technological College",
+      "Holy Angel University",
+      "Omni Aviation Corporation"
     ]
   },
   {
@@ -3457,16 +4551,25 @@
       "TVL"
     ],
     "Careers": [
-      "Aircraft maintenance technician",
-      "Aircraft inspector",
-      "Avionics technician",
-      "Maintenance planner",
-      "Quality assurance staff"
+      "Aircraft Maintenance Technician",
+      "Aircraft Inspector",
+      "Avionics Technician",
+      "Maintenance Planner",
+      "Quality Assurance Staff",
+      "Airframe and Powerplant Mechanic",
+      "Line Maintenance Engineer",
+      "Hangar Maintenance Supervisor",
+      "Aircraft Structural Repair Specialist",
+      "Non-Destructive Testing (NDT) Technician"
     ],
     "Colleges": [
       "Philippine State College of Aeronautics",
       "PATTS College of Aeronautics",
-      "Airlink International Aviation College"
+      "Airlink International Aviation College",
+      "WCC Aeronautical & Technological College",
+      "Holy Angel University",
+      "FEATI University",
+      "Indiana Aerospace University"
     ]
   },
   {
@@ -3485,16 +4588,28 @@
       "GAS"
     ],
     "Careers": [
-      "Police officer (after meeting entry requirements)",
-      "Criminologist",
+      "Police Officer (after meeting entry requirements)",
+      "Licensed Criminologist",
       "Investigator",
-      "Corrections officer",
-      "Security consultant"
+      "Corrections Officer",
+      "Security Consultant",
+      "Fire Officer (BFP)",
+      "Jail Officer (BJMP)",
+      "Forensic Specialist",
+      "NBI Agent (after meeting entry requirements)",
+      "Private Detective"
     ],
     "Colleges": [
       "Philippine College of Criminology",
       "University of the Cordilleras",
-      "Lyceum of the Philippines University"
+      "Lyceum of the Philippines University",
+      "Holy Angel University",
+      "University of Baguio",
+      "University of Cebu",
+      "Universidad de Manila",
+      "University of Mindanao",
+      "Central Luzon State University",
+      "Tarlac State University"
     ]
   },
   {
@@ -3512,15 +4627,24 @@
       "STEM"
     ],
     "Careers": [
-      "Forensic analyst",
-      "Crime laboratory technician",
-      "Fingerprint examiner",
-      "Document examiner",
-      "Evidence custodian"
+      "Forensic Analyst",
+      "Crime Laboratory Technician",
+      "Fingerprint Examiner",
+      "Document Examiner",
+      "Evidence Custodian",
+      "Forensic Toxicologist",
+      "DNA Analyst",
+      "Ballistics Examiner",
+      "Crime Scene Investigator (CSI)",
+      "Digital Forensics Analyst"
     ],
     "Colleges": [
       "University of Baguio",
-      "University of the Cordilleras"
+      "University of the Cordilleras",
+      "Holy Angel University",
+      "University of the Philippines Manila",
+      "University of the Philippines Diliman",
+      "Lyceum of the Philippines University"
     ]
   },
   {
@@ -3539,15 +4663,23 @@
       "GAS"
     ],
     "Careers": [
-      "Security manager",
-      "Security supervisor",
-      "Loss prevention officer",
-      "Safety officer",
-      "Security consultant"
+      "Security Manager",
+      "Security Supervisor",
+      "Loss Prevention Officer",
+      "Safety Officer",
+      "Security Consultant",
+      "Corporate Security Director",
+      "Risk Assessment Specialist",
+      "Crisis Management Coordinator",
+      "Facility Protection Officer",
+      "Security Operations Analyst"
     ],
     "Colleges": [
       "Emilio Aguinaldo College",
-      "Philippine College of Criminology"
+      "Philippine College of Criminology",
+      "Cavite State University",
+      "King's College of the Philippines",
+      "University of the Cordilleras"
     ]
   },
   {
@@ -3566,16 +4698,26 @@
       "STEM"
     ],
     "Careers": [
-      "Fitness trainer",
-      "Strength and conditioning coach",
-      "Sports coach",
-      "Wellness program staff",
-      "Sports program coordinator"
+      "Fitness Trainer",
+      "Strength and Conditioning Coach",
+      "Sports Coach",
+      "Wellness Program Staff",
+      "Sports Program Coordinator",
+      "Exercise Physiologist",
+      "Biomechanist",
+      "Sports Rehabilitation Assistant",
+      "Athletic Director",
+      "Personal Trainer"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "University of Santo Tomas",
-      "University of the Philippines Mindanao"
+      "University of the Philippines Mindanao",
+      "De La Salle University Manila",
+      "University of the Philippines Manila",
+      "Philippine Normal University",
+      "Silliman University",
+      "University of Mindanao"
     ]
   },
   {
@@ -3593,16 +4735,28 @@
       "STEM"
     ],
     "Careers": [
-      "Physician",
-      "Medical specialist (after residency)",
-      "Public health physician",
-      "Medical researcher",
-      "Medical educator"
+      "Licensed Physician",
+      "Medical Specialist (after residency)",
+      "Public Health Physician",
+      "Medical Researcher",
+      "Medical Educator",
+      "Hospital Medical Director",
+      "Surgeon (after residency)",
+      "Clinical Trial Investigator",
+      "Medical Consultant",
+      "Occupational Health Physician"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of Santo Tomas",
-      "Ateneo School of Medicine and Public Health"
+      "Ateneo School of Medicine and Public Health",
+      "University of the East Ramon Magsaysay Memorial Medical Center",
+      "Pamantasan ng Lungsod ng Maynila",
+      "De La Salle Medical and Health Sciences Institute",
+      "Cebu Institute of Medicine",
+      "West Visayas State University",
+      "Saint Louis University",
+      "Far Eastern University - Nicanor Reyes Medical Foundation"
     ]
   },
   {
@@ -3621,16 +4775,28 @@
       "ABM"
     ],
     "Careers": [
-      "Lawyer",
-      "Corporate counsel",
-      "Government attorney",
-      "Legal researcher",
-      "Judge (after years of practice)"
+      "Lawyer / Attorney",
+      "Corporate Counsel",
+      "Government Attorney",
+      "Legal Researcher",
+      "Judge (after years of practice)",
+      "Public Prosecutor",
+      "Public Attorney",
+      "Law Professor",
+      "Legal Consultant",
+      "Compliance and Regulatory Counsel"
     ],
     "Colleges": [
       "University of the Philippines Diliman",
       "Ateneo de Manila University",
-      "San Beda University"
+      "San Beda University",
+      "University of Santo Tomas",
+      "De La Salle University Manila",
+      "Arellano University School of Law",
+      "University of San Carlos",
+      "Far Eastern University",
+      "University of Cebu",
+      "Xavier University - Ateneo de Cagayan"
     ]
   },
   {
@@ -3648,16 +4814,28 @@
       "STEM"
     ],
     "Careers": [
-      "Dentist",
+      "Licensed Dentist",
       "Orthodontist (after specialization)",
-      "Dental clinic owner",
-      "Public health dentist",
-      "Dental educator"
+      "Dental Clinic Owner",
+      "Public Health Dentist",
+      "Dental Educator",
+      "Endodontist (after specialization)",
+      "Periodontist (after specialization)",
+      "Oral and Maxillofacial Surgeon (after specialization)",
+      "Pediatric Dentist (after specialization)",
+      "Prosthodontist (after specialization)"
     ],
     "Colleges": [
       "University of the Philippines Manila",
       "University of the East",
-      "Centro Escolar University"
+      "Centro Escolar University",
+      "Manila Central University",
+      "National University",
+      "Cebu Doctors' University",
+      "Southwestern University PHINMA",
+      "Davao Medical School Foundation",
+      "University of Baguio",
+      "Emilio Aguinaldo College"
     ]
   },
   {
@@ -3675,16 +4853,28 @@
       "STEM"
     ],
     "Careers": [
-      "Veterinarian",
-      "Livestock veterinarian",
-      "Animal quarantine officer",
-      "Veterinary clinic owner",
-      "Veterinary researcher"
+      "Licensed Veterinarian",
+      "Livestock Veterinarian",
+      "Animal Quarantine Officer",
+      "Veterinary Clinic Owner",
+      "Veterinary Researcher",
+      "Small Animal Clinician",
+      "Wildlife Veterinarian",
+      "Veterinary Surgeon",
+      "Food Safety and Meat Inspector",
+      "Veterinary Pharmaceutical Specialist"
     ],
     "Colleges": [
       "University of the Philippines Los Baños",
       "Central Luzon State University",
-      "Cagayan State University"
+      "Cagayan State University",
+      "Central Mindanao University",
+      "Cavite State University",
+      "Benguet State University",
+      "Visayas State University",
+      "University of Southern Mindanao",
+      "Isabela State University",
+      "De La Salle Araneta University"
     ]
   }
 ]

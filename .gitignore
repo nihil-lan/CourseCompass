@@ -1,2 +1,3 @@
-WACourseCompass/bin
-WACourseCompass/obj
+**/bin/
+**/obj/
+.vs/
