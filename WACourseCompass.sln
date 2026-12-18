@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WACourseCompass", "WACourseCompass\WACourseCompass.csproj", "{D5016670-6498-422E-9956-8B93E1E1A538}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WACourseCompass.Tests", "WACourseCompass.Tests\WACourseCompass.Tests.csproj", "{925A3C61-AB28-4BCB-9287-36D27D892794}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{D5016670-6498-422E-9956-8B93E1E1A538}.Release|x64.Build.0 = Release|Any CPU
 		{D5016670-6498-422E-9956-8B93E1E1A538}.Release|x86.ActiveCfg = Release|Any CPU
 		{D5016670-6498-422E-9956-8B93E1E1A538}.Release|x86.Build.0 = Release|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Debug|x64.Build.0 = Debug|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Debug|x86.Build.0 = Debug|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Release|Any CPU.Build.0 = Release|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Release|x64.ActiveCfg = Release|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Release|x64.Build.0 = Release|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Release|x86.ActiveCfg = Release|Any CPU
+		{925A3C61-AB28-4BCB-9287-36D27D892794}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

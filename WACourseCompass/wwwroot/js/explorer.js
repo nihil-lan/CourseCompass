@@ -288,10 +288,11 @@
       form.elements.title.value = c.Course_Name ?? "";
       form.elements.colleges.value = (c.Colleges || []).join("\n");
       form.querySelectorAll('input[name="strand"]').forEach((box) => { box.checked = (c.Strand || []).includes(box.value); });
-      form.elements.category.value = c.Category ?? "";
+      form.elements.category.value = Array.from(form.elements.category.options)
+        .find(option => option.value.toLowerCase() === c.Category?.toLowerCase())?.value ?? "";
       form.elements.summary.value = c.Summary ?? "";
       form.elements.description.value = c.Course_Description ?? "";
-      form.elements.careers.value = (c.Careers || []).join(", ");
+      form.elements.careers.value = (c.Careers || []).join("\n");
       form.elements.duration.value = c.Duration ?? "4 years";
       form.elements.icon.value = c.Icon ?? "✳";
       form.elements.color.value = c.Color ?? "violet";
@@ -323,6 +324,7 @@
         summary: String(data.get("summary")).trim(),
         description: String(data.get("description")).trim(),
         careers: String(data.get("careers")).trim(),
+        careersByLine: true,
         duration: String(data.get("duration") || "4 years").trim(),
         icon: String(data.get("icon") || "✳"),
         color: String(data.get("color") || "violet")

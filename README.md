@@ -4,14 +4,30 @@ CourseCompass helps students explore college courses by strand, area of interest
 
 ## Run the project
 
+Use .NET 10 and SQL Server Express 2022 or later. On a new Windows machine with an empty local SQL Express instance, run `./Database/CreateDatabase.ps1` from PowerShell in the repository root once. This creates the CourseCompass database and imports the bundled catalog. Skip this step if the database already exists.
+
+The default connection uses Windows authentication on `.\SQLEXPRESS` and trusts the local development certificate. To use another instance, set `ConnectionStrings__CourseCompass` to a connection string for a database with the same schema. Use a validated server certificate outside local development.
+
 Open `WACourseCompass.sln` in Visual Studio and run the project with **F5** or **Ctrl+F5**. You can also run it from the project folder with:
 
 ```powershell
 dotnet run --project WACourseCompass/WACourseCompass.csproj
 ```
 
+## Follow a course edit
+
+1. The browser sends the form to `CourseController.Edit`. ASP.NET checks the editor role, anti-forgery token and validation attributes.
+2. `CourseInput.ToCourse()` checks the lists and converts the form to a course. The controller keeps its original ID and course code.
+3. `EfCourseRepository.UpdateCourseAsync()` checks the new title and saves the course with its lists. A transaction keeps the changes together if a save fails.
+4. `ApplicationDbContext` maps the four tables. For example, a course with three careers has three rows in CourseCareers with the same CourseId and positions 0, 1 and 2.
+
+## Run the NUnit tests
+
+Open **Test → Test Explorer → Run All** in Visual Studio or run `dotnet test WACourseCompass.sln`. The form tests use sample data and do not need a database.
+
 ## Data
-- Courses are saved in `WACourseCompass/App_Data/courses.json`, so editor changes are kept for all visitors.
+- EF Core 10 Code First uses `ApplicationDbContext` and the migrations in `WACourseCompass/Migrations`. The setup script runs the migrations before importing the initial catalog. For an existing EF-managed database, run `dotnet tool restore` and `dotnet ef database update --project WACourseCompass` from the repository root. Never run the initial migration directly against a populated pre-EF database. Back it up, compare its schema with a fresh migration, and baseline it first.
+- The app reads and writes courses, colleges, careers and strands in SQL Server. `WACourseCompass/App_Data/courses.json` is only the initial import source. Back up SQL Server to preserve later edits.
 - Bookmarks are stored in the visitor's browser (local storage) and are not synced between browsers or devices.
 
 ---
